@@ -1,0 +1,28 @@
+---
+title: Workshops
+subtitle: |
+  Select workshops are given below. A full listing is available on my
+  **[CV](/content/CV.pdf)**.
+listing:
+  sort: "date desc"
+  feed: true
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  max-description-length: 200
+  fields: [image, title, description, categories]
+  contents:
+    - path: https://salernos.github.io/ipdworkshop/
+      title: "Inference with Predicted Data (IPD) Workshop"
+      date: 2025-06-07
+      categories:
+        - Inference with Predicted Data
+        - Machine Learning
+        - R
+      image: /content/images/workshops/ipdworkshop.png
+      description: |
+        In this workshop, we explore the consequences of inference with 
+        predicted data across several biomedical applications.
+page-layout: full
+search: true
+---

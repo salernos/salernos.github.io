@@ -1,0 +1,15 @@
+---
+title: Presentations
+subtitle: |
+  Select presentations are given below. A full listing is available on my
+  **[CV](/content/CV.pdf)**.
+listing:
+  contents: "talks"
+  feed: true
+  sort: "date desc"
+  categories: true
+  sort-ui: true
+  filter-ui: true
+page-layout: full
+search: true
+---
