@@ -1,0 +1,45 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2025wayne
+title: 'Inference with Predicted Data: What Do We Do after We Have Machine Learned
+  (or AI’d?) Everything?'
+author:
+- Stephen Salerno
+description: Computation, AI, and Data Science Seminar Series, Wayne State University
+date: '2025-10-15'
+presentation-sort: '2025-10-15'
+presentation-year: 2025
+presentation-date: Oct 15, 2025
+categories:
+- Inference with Predicted Data
+- Machine Learning
+- R
+editor: source
+image: img.png
+aliases:
+- /content/presentations/talks/2025.10.15-Wayne/index.html
+- /pages/presentations/talks/2025.10.15-Wayne/index.html
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2025-10-15_Wayne/2025-10-15_Wayne.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2025-10-15_Wayne/2025-10-15_Wayne.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Inference with Predicted Data: What Do We Do after We Have Machine Learned (or AI’d?) Everything?" data-pdf-src="/content/presentations/talks/2025-10-15_Wayne/2025-10-15_Wayne.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

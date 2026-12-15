@@ -1,0 +1,30 @@
+schema_version: 1
+records: []
+
+# CAIA is parked here as a research project; keep commented until ready to include.
+# - id: project-caia-2025
+#   title: The Cancer AI Alliance (CAIA)
+#   activity_type: research
+#   start_date: 2025-08
+#   end_date: null
+#   status: active
+#   role: postdoctoral-researcher
+#   project_pi: Leek
+#   institution: null
+#   description: Collaborating biostatistician on Fred Hutch/Ai2 prioritized use case
+#     implementing and validating DataVoyager for CAIA.
+#   url: https://www.canceralliance.ai/
+
+# Fill-in example (replace values before uncommenting; see the root README.md).
+#   - id: project-example
+#     title: Replace with public project title
+#     activity_type: research
+#     topics: []
+#     collaborators: []
+#     role: Replace with role
+#     description: Replace with public description
+#     start_date: "2025"
+#     end_date: null
+#     status: active
+#     related_publications: []
+#     related_grants: []

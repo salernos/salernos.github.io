@@ -1,0 +1,51 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2018ah
+title: 'Evaluating National Trends in Outcomes after Implementation of a Star Rating
+  System: Results from Dialysis Facility Compare'
+author:
+- Stephen Salerno
+- Claudia Dahlerus
+- Joseph Messana
+- Karen Wisniewski
+- Lan Tong
+- Richard Hirth
+- Jordan Affholter
+- Garrett Gremel
+- YiFan Wu
+- Ji Zhu
+- Elena Balovlenkov
+- Joel Andress
+- Yi Li
+description: The AcademyHealth Annual Research Meeting (Poster)
+presentation-sort: 2018-06
+presentation-year: 2018
+presentation-date: Jun 2018
+categories:
+- Poster
+editor: source
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Posters
+parent-url: /content/presentations/posters.html
+breadcrumb-label: Presentation
+materials-label: Details
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Claudia Dahlerus,
+  Joseph Messana, Karen Wisniewski, Lan Tong, Richard Hirth, Jordan Affholter, Garrett
+  Gremel, YiFan Wu, Ji Zhu, Elena Balovlenkov, Joel Andress, Yi Li
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+<p class="pub-meta presentation-date">Jun 2018</p>
+
+<p class="pub-meta presentation-materials-note">Materials for this presentation are not publicly available.</p>
+
+[All posters →](/content/presentations/posters.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

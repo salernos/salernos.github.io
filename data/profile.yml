@@ -1,0 +1,68 @@
+schema_version: 1
+profile:
+  id: person-stephen-salerno
+  name: Stephen Salerno Jr.
+  credentials: PhD
+  current_appointment: appointment-wustl
+  work_address: Bursky School of Public Health, Washington University in St. Louis
+  email: salerno.s@wustl.edu
+  photo: content/cv/source/latex/pic.jpg
+  links:
+  - label: Website
+    url: https://salernos.github.io/
+  - label: GitHub
+    url: https://github.com/salernos
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/stephen-salerno-90855563
+  - label: Twitter
+    url: https://twitter.com/StephenSalerno4
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=XUH1C6YAAAAJ&hl=en
+  research_interests: My research focuses on statistical methodology and machine learning
+    for biomedical and population health data, including inference with predicted
+    data, deep learning for high-dimensional and complex time-to-event outcomes, and
+    causal inference in complex sampling settings. I am interested in
+    the development, evaluation, and responsible and ethical use of artificial intelligence
+    in biomedical research and public health. My collaborative research spans oncology,
+    chronic disease, health disparities, and health policy. I develop open-source
+    statistical software and study approaches to statistical and data science pedagogy
+    to advance accessible, reproducible, and responsible research.
+organizations:
+- id: org-wustl
+  name: Washington University in St. Louis
+  url: https://washu.edu/
+- id: org-fred-hutch
+  name: Fred Hutchinson Cancer Center
+  url: https://www.fredhutch.org/en.html
+- id: org-umich
+  name: University of Michigan
+  url: https://www.umich.edu/
+- id: org-cornell
+  name: Cornell University
+  url: https://www.cornell.edu/
+- id: org-weill-cornell
+  name: Weill Cornell Medical College
+  url: http://weill.cornell.edu/
+- id: org-boston
+  name: Boston University
+  url: https://www.bu.edu/
+- id: org-asa
+  name: American Statistical Association
+  url: https://www.amstat.org/
+- id: org-ims
+  name: Institute of Mathematical Statistics
+  url: https://www.imstat.org/
+- id: org-asn
+  name: American Society of Nephrology
+  url: https://www.asn-online.org/
+- id: org-academyhealth
+  name: AcademyHealth
+  url: https://www.academyhealth.org/
+- id: org-ibs-enar
+  name: International Biometric Society · Eastern North American Region
+  url: https://www.enar.org/
+licenses_certifications: []
+release:
+  comprehensive_layout_reviewed: no
+  standardized_layout_reviewed: no
+  original_comparison_reviewed: no

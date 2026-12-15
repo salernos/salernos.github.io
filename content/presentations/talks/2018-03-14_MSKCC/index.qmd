@@ -1,0 +1,44 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/talks/2018.03.14-MSKCC/index.html
+- /pages/presentations/talks/2018.03.14-MSKCC/index.html
+presentation-id: salerno2018mskcc
+title: A Method for Simultaneous Batch Effect Correction and Analysis of Metabolomics
+  Data in the Absence of Internal Standards
+author:
+- Stephen Salerno
+description: Memorial Sloan Kettering Cancer Center
+date: '2018-03-14'
+presentation-sort: '2018-03-14'
+presentation-year: 2018
+presentation-date: Mar 14, 2018
+categories:
+- Batch Effects
+- Factor Models
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2018-03-14_MSKCC/2018-03-14_MSKCC.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2018-03-14_MSKCC/2018-03-14_MSKCC.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="A Method for Simultaneous Batch Effect Correction and Analysis of Metabolomics Data in the Absence of Internal Standards" data-pdf-src="/content/presentations/talks/2018-03-14_MSKCC/2018-03-14_MSKCC.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

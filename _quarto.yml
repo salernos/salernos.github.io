@@ -1,39 +1,61 @@
 project:
   type: website
   output-dir: docs
+  pre-render:
+    - Rscript scripts/build-site.R prepare
+  post-render:
+    - Rscript scripts/build-site.R finalize
 
   resources:
     - "*.png"
+    - "content/images/**"
+    - "content/presentations/**/*.pdf"
+    - "content/presentations/**/*.png"
+    - "content/recipes/**/*.JPG"
+    - "assets/script.js"
+    - "assets/sidebar.js"
+    - "assets/hero-grain.svg"
+    - "assets/arrow-up-right.svg"
+    - "content/cv/SSalerno_CV_Standardized.pdf"
+    - "content/cv.html"
+    - "!content/cv/_build/**"
+    - "!content/cv/source/**"
+    - "!content/activity/**"
+    - "!data/**"
+    - "!scripts/**"
+    - "!screenshots/**"
+    - "!private/**"
+    - "!docs/**"
   render:
     - "*.qmd"
-    - "!content/publications/_template"
+    - "!content/**/_template.qmd"
+    - "!content/cv/_build/**"
+    - "!content/cv/source/**"
+    - "!private/**"
 
 website:
   title: "Stephen Salerno"
   description: "Personal website for Stephen Salerno, PhD"
   site-url: https://salernos.github.io/
   repo-url: https://github.com/salernos/salernos.github.io
-  repo-actions: [edit, issue]
-  favicon: content/images/pic.jpg
-  image: content/images/pic.jpg
-  # google-analytics: NEED
+  repo-actions: none
+  favicon: assets/brand/favicon.svg
+  image: /content/images/portrait-1280.jpg
   twitter-card: true
   page-navigation: true
-  back-to-top-navigation: true
+  back-to-top-navigation: false
   search: true
 
   navbar:
     search: true
-    #background: grey9
-    #foreground: $background-dark
     pinned: true
-    title: "> Stephen Salerno"
-    # logo: content/images/pic.jpg
-    # logo-alt: "Stephen Salerno, PhD"
-    collapse-below: lg
+    title: "Stephen Salerno"
+    collapse-below: xl
 
     right:
       - text: Research
+        href: content/research.qmd
+      - text: Publications
         menu:
           - text: Publications
             href: content/research/publications.qmd
@@ -43,67 +65,70 @@ website:
             href: content/research/editorials.qmd
       - href: content/software.qmd
         text: Software
-      - text: Presentations
+      - text: Talks
         menu:
-          - text: Workshops
-            href: content/presentations/workshops.qmd
           - text: Talks
             href: content/presentations/talks.qmd
           - text: Posters
             href: content/presentations/posters.qmd
+      - href: content/presentations/workshops.qmd
+        text: Teaching
       - href: content/good.qmd
-        text: Data for Good
+        text: Service
       - href: content/recipes.qmd
         text: Recipes
-      - href: content/CV.pdf
+      - href: /content/cv/SSalerno_CV_Standardized.pdf
         text: CV
+        target: _blank
+        rel: noopener
 
   page-footer:
-    #background: $background-dark
-    #foreground: $text-dark
-
     left: |
-      Proudly built with [![](https://quarto.org/quarto.png){fig-alt="Quarto" width=65px}](https://quarto.org/)
-
-    center:
-      - text: © 2025 Stephen Salerno
-
+      **Stephen Salerno**  
+      Biostatistics · AI/ML · Public Health
+    center: |
+      © 2026 Stephen Salerno · Built with [Quarto](https://quarto.org/) and [Codex](https://openai.com/codex/)
+      <span class="site-maintenance"><a href="https://github.com/salernos/salernos.github.io">Site source</a><a href="https://github.com/salernos/salernos.github.io/issues/new">Report an issue</a></span>
     right:
-      - icon: envelope-fill
-        href: mailto:ssalerno@fredhutch.org
-      - icon: twitter
-        href: https://twitter.com/StephenSalerno4
-      - icon: github
+      - text: Email
+        href: mailto:salerno.s@wustl.edu
+      - text: GitHub
         href: https://github.com/salernos
-      - icon: mortarboard-fill
+      - text: Google Scholar
         href: https://scholar.google.com/citations?user=XUH1C6YAAAAJ&hl=en
-      - icon: linkedin
+      - text: LinkedIn
         href: https://www.linkedin.com/in/stephen-salerno-90855563/
-
-  announcement:
-    icon: info-circle
-    dismissable: true
-    content: "This site is currently **under development**! Please check back for regular updates."
-    type: light
-    position: below-navbar
+      - text: Twitter
+        href: https://twitter.com/StephenSalerno4
 
 format:
   html:
     brand: _brand.yml
     theme:
-      - cosmo
+      - default
       - theme.scss
+    template-partials:
+      - assets/title-block.html
     include-in-header:
       - file: "assets/script.html"
-    # mainfont: NEED
-    monofont: Fira Code
-    toc: true
+    include-before-body:
+      - text: '<a class="site-skip-link" href="#quarto-document-content">Skip to content</a>'
+      - file: assets/sidebar.html
+    monofont: "SFMono-Regular, Consolas, monospace"
+    toc: false
     code-overflow: scroll
     link-external-newwindow: true
+    link-external-filter: '^(?:https?://(?:salernos\.github\.io|localhost(?::[0-9]+)?|127\.0\.0\.1(?::[0-9]+)?)/)'
     date-format: "MMM YYYY"
-    smooth-scroll: true
-    linkcolor: "#B8573E"
+    smooth-scroll: false
+    linkcolor: "#315A43"
+    grid:
+      body-width: 1380px
+      margin-width: 0px
+      sidebar-width: 0px
+      gutter-width: 0px
 
-freeze: true
+execute:
+  freeze: auto
 
 editor: source

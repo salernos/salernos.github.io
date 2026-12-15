@@ -1,0 +1,212 @@
+schema_version: 1
+records:
+
+#=== TEMPLATE ==================================================================
+
+# Fill-in example (replace values before uncommenting; see the root README.md).
+#   - id: software-example
+#     title: Replace with software name
+#     description: Replace with public description
+#     authors:
+#       - name: Replace with credited name
+#         roles: [aut, cre]
+#     repository_url: https://example.org/replace-with-real-repository
+#     documentation_url: null
+#     registry_url: null
+#     publication_id: null
+#     doi: null
+#     version: null
+#     release_date: null
+#     citation_year: null
+#     date_label: null
+#     status: active
+#     topics: null
+
+#=== SOFTWARE ==================================================================
+
+- id: software-ipd
+  title: ipd
+  description: |
+    Inference with Predicted Data
+  authors:
+    - name: Stephen Salerno
+      roles: [aut, cre, cph]
+    - name: Jiacheng Miao
+      roles: [aut]
+    - name: Awan Afiaz
+      roles: [aut]
+    - name: Kentaro Hoffman
+      roles: [aut]
+    - name: Jesse Gronsbell
+      roles: [aut]
+    - name: Jianhui Gao
+      roles: [aut]
+    - name: David Cheng
+      roles: [aut]
+    - name: Anna Neufeld
+      roles: [aut]
+    - name: Qiongshi Lu
+      roles: [aut]
+    - name: Tyler H McCormick
+      roles: [aut]
+    - name: Jeffrey T Leek
+      roles: [aut]
+  repository_url: https://github.com/ipd-tools/ipd
+  documentation_url: https://ipd-tools.github.io/ipd/
+  registry_url: https://cran.r-project.org/web/packages/ipd/index.html
+  publication_id: salerno2025ipd
+  doi: 10.32614/CRAN.package.ipd
+  version: "0.4.1"
+  release_date: 2026-03-11
+  citation_year: 2026
+  date_label: 2026
+  status: public
+  topics:
+    - inference-with-predicted-data
+    - statistical-software
+
+- id: software-svycdiff
+  title: svycdiff
+  description: |
+    Controlled Difference Estimation for Complex Surveys
+  authors:
+    - name: Stephen Salerno
+      roles: [aut, cre, cph]
+    - name: Emily K Roberts
+      roles: [aut]
+    - name: Tyler H McCormick
+      roles: [aut]
+    - name: Fan Li
+      roles: [aut]
+    - name: Bhramar Mukherjee
+      roles: [aut]
+    - name: Xu Shi
+      roles: [aut]
+  repository_url: https://github.com/salernos/svycdiff
+  documentation_url: https://salernos.github.io/svycdiff/
+  registry_url: https://cran.r-project.org/web/packages/svycdiff/index.html
+  publication_id: salerno2025whats
+  doi: 10.32614/CRAN.package.svycdiff
+  version: "0.2.0"
+  release_date: 2025-07-22
+  citation_year: 2025
+  date_label: 2025
+  status: public
+  topics:
+    - causal-inference
+    - survey-methods
+    - public-health
+    - statistical-software
+
+- id: software-semicompdnn
+  title: SemiCompDNN
+  description: |
+    Deep Learning of Semi-Competing Risk Data via a New Neural 
+    Expectation-Maximization Algorithm
+  authors:
+    - name: Stephen Salerno
+      roles: [aut, cre, cph]
+    - name: Zhilin Zhang
+      roles: [aut]
+    - name: Yi Li
+      roles: [ths]
+  repository_url: https://github.com/salernos/SemiCompDNN
+  documentation_url: null
+  registry_url: null
+  publication_id: salerno2026deep
+  doi: null
+  version: null
+  release_date: null
+  citation_year: 2025
+  date_label: 2025
+  status: public
+  topics:
+    - deep-learning
+    - survival-analysis
+    - high-dimensional-data
+    - latent-variable-models
+    - biomedical-ai
+    - statistical-software
+
+- id: software-pseudoscr
+  title: pseudoSCR
+  description: |
+    Pseudo-Value Approach to Causal Deep Learning of Semi-Competing Risks
+  authors: 
+    - name: Stephen Salerno
+      roles: [aut, cre, cph]
+    - name: Yi Li
+      roles: [ths]
+  repository_url: https://github.com/salernos/pseudoSCR
+  documentation_url: null
+  registry_url: null
+  publication_id: salerno2025pseudo
+  doi: null
+  version: null
+  release_date: null
+  citation_year: 2024
+  date_label: 2024
+  status: public
+  topics:
+    - deep-learning
+    - causal-inference
+    - survival-analysis
+    - high-dimensional-data
+    - latent-variable-models
+    - biomedical-ai
+    - statistical-software
+
+- id: software-scorcher
+  title: scorcher
+  description: |
+    High-Level API for Torch
+  authors:
+    - name: Stephen Salerno
+      roles: [aut]
+    - name: Awan Afiaz
+      roles: [aut]
+    - name: Jeffrey T Leek
+      roles: [aut, cre, cph]
+  repository_url: https://github.com/jtleek/scorcher
+  documentation_url: null
+  registry_url: null
+  publication_id: null
+  doi: null
+  version: null
+  release_date: null
+  citation_year: 2024
+  date_label: 2024
+  status: public
+  topics:
+    - deep-learning
+    - high-dimensional-data
+    - statistical-software
+
+- id: software-rrmix
+  title: RRmix
+  description: |
+    Model-Based Classification & Simultaneous Adjustment for Unwanted Variation
+  authors:
+    - name: Muting Wan
+      roles: [aut]
+    - name: Martin Wells
+      roles: [aut]
+    - name: James Booth
+      roles: [aut]
+    - name: Stephen Salerno
+      roles: [aut, cre, cph]
+  repository_url: https://github.com/salernos/RRmix
+  documentation_url: >-
+    https://raw.githubusercontent.com/salernos/RRmix/master/RRmix.pdf
+  registry_url: null
+  publication_id: salerno2017rrmix
+  doi: null
+  version: null
+  release_date: null
+  citation_year: 2018
+  date_label: 2018
+  status: public
+  topics:
+    - high-dimensional-data
+    - latent-variable-models
+    - statistical-software

@@ -1,0 +1,336 @@
+schema_version: 2
+collections:
+  education:
+    required:
+    - degree
+    - field
+    - institution
+    - graduation_date
+  training:
+    required:
+    - training_type
+    - title
+    - institution
+    - start_date
+    enums:
+      training_type:
+      - research-fellowship
+      - internship
+      - residency
+      - other
+      status:
+      - current
+      - completed
+  appointments:
+    required:
+    - title
+    - appointment_type
+    - institution
+    - status
+    release_required: start_date
+    enums:
+      appointment_type:
+      - academic
+      - research
+      - visiting
+      - professional
+      - administrative
+      - hospital-affiliated
+      - other-academic
+      status:
+      - current
+      - completed
+  honors:
+    required:
+    - title
+    - organization
+    - award_date
+    - award_category
+    enums:
+      award_category:
+      - honor
+      - scholarship
+      - fellowship
+      - other
+  grants:
+    required:
+    - title
+    - funding_agency
+    - role
+    - status
+    - start_date
+    role_labels:
+      PI: PI
+      MPI: MPI
+      Co-I: Co-I
+      site-PI: Site PI
+      subaward-PI: Subaward PI
+      co-PI: Co-PI
+      key-personnel: Key Personnel
+      postdoctoral-researcher: Postdoctoral Researcher
+      other: Other
+    enums:
+      role:
+      - PI
+      - MPI
+      - Co-I
+      - site-PI
+      - subaward-PI
+      - co-PI
+      - key-personnel
+      - postdoctoral-researcher
+      - other
+      status:
+      - completed
+      - active
+      - pending
+      - past-support
+      - other
+      award_status:
+      - active
+      - completed
+      - pending
+      - unknown
+  teaching:
+    required:
+    - title
+    - activity_type
+    - institution
+    - role
+    - start_date
+    enums:
+      activity_type:
+      - university-course
+      - guest-lecture
+      - short-course
+      - workshop
+      - continuing-education
+      - other-teaching
+      role:
+      - instructor
+      - co-instructor
+      - guest-lecturer
+      - teaching-assistant
+      - tutor
+      - organizer
+      - other
+      status:
+      - current
+      - completed
+      - scheduled
+  mentoring:
+    required:
+    - trainee_name
+    - training_level
+    - institution
+    - start_date
+    enums:
+      role:
+      - primary-adviser
+      - co-adviser
+      - dissertation-committee
+      - qualifying-exam-committee
+      - research-mentor
+      - research-supervisor
+      - undergraduate-research-supervisor
+      - directed-research-instructor
+      - fellowship-sponsor
+      - fellowship-co-sponsor
+      - postdoctoral-mentor
+      - masters-research-mentor
+      - other
+      status:
+      - current
+      - completed
+      relationship:
+      - formal
+      - informal
+      training_level:
+      - postdoctoral
+      - research-staff
+      - doctoral
+      - masters
+      - undergraduate
+      - other
+    role_labels:
+      primary-adviser: Primary Dissertation Advisor
+      co-adviser: Dissertation Co-Advisor
+      dissertation-committee: Dissertation Committee Member
+      qualifying-exam-committee: Qualifying Examination Committee Member
+      research-mentor: Research Mentor
+      research-supervisor: Research Supervisor
+      undergraduate-research-supervisor: Undergraduate Research Mentor
+      directed-research-instructor: Directed Research Instructor
+      fellowship-sponsor: Fellowship Sponsor
+      fellowship-co-sponsor: Fellowship Co-Sponsor
+      postdoctoral-mentor: Postdoctoral Mentor
+      masters-research-mentor: Master's Research Mentor
+      other: Other
+  service:
+    required:
+    - title
+    - organization
+    - role
+    - service_type
+    - start_date
+    enums:
+      service_type:
+      - departmental
+      - school
+      - university
+      - professional-society
+      - editorial
+      - journal-reviewing
+      - grant-review
+      - community
+      - public-service
+      - leadership
+      - membership
+      - other
+      status:
+      - current
+      - completed
+      - historical
+      - inactive
+  software:
+    required:
+    - title
+    - description
+    - authors
+    - repository_url
+    - status
+    author_role_labels:
+      aut: Author
+      cre: Maintainer
+      cph: Copyright holder
+      ctb: Contributor
+      com: Compiler
+      ctr: Contractor
+      dtc: Data contributor
+      fnd: Funder
+      rev: Reviewer
+      ths: Thesis advisor
+      trl: Translator
+    enums:
+      status:
+      - active
+      - maintained
+      - archived
+      - public
+  projects:
+    required:
+    - title
+    - activity_type
+    - role
+    - description
+    - status
+    enums:
+      activity_type:
+      - research
+      - unfunded-project
+      - invention
+      - patent
+      - other
+      status:
+      - active
+      - completed
+      - unfunded
+      - other
+bibliographies:
+  publications:
+  - data/publications.bib
+  - data/conference.bib
+  - data/editorials.bib
+  presentations: data/presentations.bib
+publication_types:
+- journal-article
+- conference-paper
+- editorial
+- book
+- book-chapter
+- educational-material
+- non-print
+- published-abstract
+- other
+bibliography_categories:
+- original-research
+- other-peer-reviewed
+- non-peer-reviewed
+- educational-materials
+- non-print
+- published-abstract
+- unclassified
+- peer-reviewed-conference
+publication_statuses:
+- published
+- accepted
+- in-press
+- preprint
+- submitted
+- in-preparation
+- listed
+presentation_types:
+- invited-talk
+- contributed-talk
+- seminar
+- poster
+- workshop
+- panel
+- webinar
+- guest-lecture
+- oral-presentation
+presentation_statuses:
+- presented
+- scheduled
+- listed
+presentation_materials_statuses:
+- pending
+- not-public
+keywords:
+  areas:
+  - deep-learning
+  - inference-with-predicted-data
+  - causal-inference
+  - survival-analysis
+  - survey-methods
+  - high-dimensional-data
+  - latent-variable-models
+  - biomedical-ai
+  - public-health
+  - statistical-software
+  - education
+  contributions:
+  - original-research
+  - methodological
+  - applied
+  - review
+  - published-abstract
+  - invited-talk
+  - contributed-talk
+  - poster
+  - workshop
+  - software
+  - educational-resource
+  display: featured
+  legacy_aliases:
+  - open-source-software
+  - methodology
+  - applied-research
+  - editorial
+  - teaching
+mentoring_role_statuses:
+- current
+- completed
+- pending
+- scheduled
+research_credit_statuses:
+- pending
+- enrolled
+- completed
+- not-pursued
+fellowship_application_statuses:
+- planned
+- submitted
+- withdrawn
+- declined
+- awarded

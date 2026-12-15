@@ -1,0 +1,13 @@
+schema_version: 1
+records:
+- id: training-fred-hutch-postdoc-2023
+  training_type: research-fellowship
+  title: Postdoctoral Research Fellow
+  institution: org-fred-hutch
+  department: Public Health Sciences, Biostatistics
+  location: Seattle, WA
+  supervisor: Jeffrey T. Leek, PhD
+  start_date: 2023-07
+  end_date: 2026-06
+  date_label: July 2023 -- June 2026
+  status: completed

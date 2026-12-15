@@ -1,0 +1,64 @@
+```{=html}
+<%
+// Quarto supplies all records in date-descending order. Number once per page.
+const groups = new Map();
+items.forEach((item, index) => {
+  const year = String(item['presentation-year'] || item.date || '').match(/\d{4}/)?.[0] || 'n.d.';
+  if (!groups.has(year)) groups.set(year, []);
+  groups.get(year).push({item, number: items.length - index});
+});
+const years = [...groups.keys()];
+const yearHeading = templateParams && Number(templateParams['year-heading']) === 3 ? 'h3' : 'h2';
+const showPosters = !!(templateParams && templateParams['poster-previews']);
+const browseSearch = !!(templateParams && templateParams['browse-search']);
+const searchLabel = showPosters ? 'poster' : 'talk';
+%>
+<div class="publication-years presentation-years<%= browseSearch ? ' filterable-index' : '' %>"<% if (browseSearch) { %> data-index-item=".presentation-entry"<% } %>>
+  <% if (browseSearch) { %>
+  <div class="index-controls">
+    <label for="presentation-search">Find a <%= searchLabel %></label>
+    <input id="presentation-search" type="search" data-index-query="" placeholder="Title, author, venue, or year">
+    <p class="index-count" role="status" aria-live="polite"><%= items.length %> records</p>
+  </div>
+  <% } %>
+  <% if (years.length > 3) { %>
+  <div class="presentation-year-toolbar">
+  <nav class="year-index" aria-label="Browse by year"><% years.forEach(year => { %><a class="no-external" href="#y-<%= year %>"><%= year %></a><% }); %></nav>
+  <div class="year-tools"><button type="button" class="expand-years">Expand all years</button></div>
+  </div>
+  <% } %>
+  <% years.forEach((year, yearIndex) => { %>
+  <details class="year-group" <%= yearIndex < (years.length <= 3 ? 3 : 2) ? 'open' : '' %>>
+    <summary class="pub-year-heading" id="y-<%= year %>">
+      <<%- yearHeading %> class="year-title"><%= year %></<%- yearHeading %>>
+      <span class="year-rule" aria-hidden="true"></span>
+      <span class="year-disclosure" aria-hidden="true"></span>
+    </summary>
+    <div class="year-publications">
+      <% groups.get(year).forEach(({item, number}) => {
+        const label = item['materials-label'] || 'Details';
+        const destination = item['materials-link'] || item.path;
+        const materialExternal = /^https?:\/\//.test(destination);
+        const authors = Array.isArray(item.author) ? item.author.join(', ') : item.author;
+      %>
+      <article class="pub-card presentation-entry" id="presentation-<%= number %>" data-publication-number="<%= number %>"<% if (browseSearch) { %> data-index-search="<%= [item.title, authors, item.description, item.subtitle, item['presentation-date'], year].filter(Boolean).join(' ') %>"<% } %>>
+        <div class="pub-copy">
+          <% if (showPosters && item.image && item['materials-link']) { %><a class="poster-preview" href="<%- item['materials-link'] %>" target="_blank" rel="noopener" aria-label="View poster: <%= item.title %>"><img src="<%- item.image %>" alt="" width="120" height="80" loading="lazy" decoding="async"></a><% } %>
+          <div class="pub-title"><a href="<%- item.path %>"><%= item.title %></a></div>
+          <% if (item.subtitle) { %><div class="presentation-subtitle"><%= item.subtitle %></div><% } %>
+          <div class="pub-meta">
+            <% if (authors) { %><div class="author-list"><% if(item['author-html']) { %><%= item['author-html'] %><% } else { %><%- authors %><% } %></div><% } %>
+            <% if (item.description) { %><div class="presentation-venue"><%= item.description %></div><% } %><span class="presentation-date"><%= item['presentation-date'] || item.date || '' %></span>
+          </div>
+        </div>
+        <div class="pub-actions">
+          <a class="action-link" href="<%- destination %>" <% if (materialExternal) { %>target="_blank" rel="noopener"<% } %>><%= label %> <span class="link-arrow<%= materialExternal ? ' link-arrow--external' : '' %>" aria-hidden="true"><%= materialExternal ? '↗' : '→' %></span></a>
+        </div>
+      </article>
+      <% }); %>
+    </div>
+  </details>
+  <% }); %>
+  <% if (browseSearch) { %><p class="index-empty" hidden>No records match. Try another title, author, venue, or year.</p><% } %>
+</div>
+```

@@ -1,0 +1,15 @@
+```{=html}
+<div class="list recipe-collection">
+<% items.forEach(item => { %>
+<article class="recipe-card">
+  <% if (item.image) { %><a href="<%- item.path %>" class="recipe-card-image"><img src="<%- item.image %>" alt="<%= item.title %>" loading="lazy" decoding="async"></a><% } %>
+  <div class="recipe-card-copy">
+    <h2><a class="listing-title" href="<%- item.path %>"><%= item.title %></a></h2>
+    <% if (item.description) { %><p><%= item.description %></p><% } %>
+    <% if (item.prep || item.cook || item.servings) { %><dl class="recipe-card-facts"><% [['prep','Prep'],['cook','Cook'],['servings','Makes']].forEach(([field,label])=>{if(item[field]) { %><div><dt><%= label %></dt><dd><%= item[field] %></dd></div><% }}); %></dl><% } %>
+    <a class="editorial-link action-link" href="<%- item.path %>">Read the recipe <span class="link-arrow" aria-hidden="true">→</span></a>
+  </div>
+</article>
+<% }); %>
+</div>
+```

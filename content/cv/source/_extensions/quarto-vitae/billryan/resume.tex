@@ -1,0 +1,60 @@
+$resume-preamble.tex()$
+
+\begin{document}
+
+%-------------------------------------------------------------------------------
+%	HEADER
+%-------------------------------------------------------------------------------
+% LOCAL: resume.cls's \name takes one string rather than awesome-cv.cls's
+% \name{firstname}{lastname}, so `surname` (when given) is folded into it here
+% rather than exposed as a second class argument. Documented in the README.
+\name{$name$$if(surname)$ $surname$$endif$}
+
+$if(position)$
+% No upstream equivalent -- upstream's own examples put a role only in
+% \role{} beside an entry, never under the name. Set plainly, the same size as
+% the contact line it sits above, so it reads as a subtitle rather than an entry.
+{\centering\normalsize $position$\par}
+\vspace{0.5ex}
+$endif$
+
+% Built from the normalised `social` list (see the curriculum filter), one
+% \rescontact per item, drawn through resume.cls's fontawesome5-based
+% \ressocial and separated by \rescontactsep. fontawesome5 predates a few
+% icons the filter defaults to, so those are swapped for the nearest it has.
+\basicInfo{%
+$for(social)$
+\rescontact{\ressocial{$if(social.is.address)$map-marker-alt$elseif(social.is.googlescholar)$graduation-cap$elseif(social.is.bluesky)$cloud$elseif(social.is.x)$twitter$else$$social.icon$$endif$}{$social.url$}{$social.label$}}
+$endfor$
+}
+
+%-------------------------------------------------------------------------------
+%	RESUME CONTENT
+%	Each section is written as a heading in the .qmd; resume.cls's own
+%	\titleformat restyles \section/\subsection directly (see README), so no
+%	heading-remapping filter is needed here the way awesome-cv.lua provides one.
+%-------------------------------------------------------------------------------
+$if(linestretch)$
+\setstretch{$linestretch$}
+$endif$
+
+$for(include-before)$
+$include-before$
+$endfor$
+
+$body$
+
+$before-bib.tex()$
+
+$if(nocite-ids)$
+\nocite{$for(nocite-ids)$$it$$sep$, $endfor$}
+$endif$
+$biblio.tex()$
+
+$for(include-after)$
+$include-after$
+$endfor$
+
+$after-body.tex()$
+
+\end{document}

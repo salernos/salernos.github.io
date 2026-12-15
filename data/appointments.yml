@@ -1,0 +1,60 @@
+schema_version: 1
+records:
+- id: appointment-wustl
+  title: Assistant Professor
+  appointment_type: academic
+  institution: org-wustl
+  school: Bursky School of Public Health
+  department: ~
+  location: St. Louis, MO
+  start_date: 2026-07
+  end_date: ~
+  date_label: July 2026 -- Present
+  primary: yes
+  status: current
+  tenure_status: tenure track
+- id: appointment-fred-hutch-staff-scientist-2023
+  title: Staff Scientist
+  appointment_type: research
+  institution: org-fred-hutch
+  department: Public Health Sciences, Biostatistics
+  location: Seattle, WA
+  start_date: 2023-07
+  end_date: 2026-06
+  status: completed
+  concurrent_with: training-fred-hutch-postdoc-2023
+- id: appointment-umich-gsra-2016
+  title: Graduate Student Research Assistant
+  appointment_type: research
+  institution: org-umich
+  department: Kidney Epidemiology and Cost Center
+  advisor: Yi Li
+  location: Ann Arbor, MI
+  start_date: 2016-08
+  end_date: 2023-06
+  status: completed
+- id: appointment-weill-cornell-biostatistician-2016
+  title: Research Biostatistician
+  appointment_type: research
+  institution: org-weill-cornell
+  department: Division of Infectious Diseases
+  location: New York, NY
+  start_date: 2016-05
+  end_date: 2017-08
+  date_label: May 2016 - August 2017
+  status: completed
+  description: 'PI: Kyu Y. Rhee · NIH U19 AI111143-01: Biomarkers of PZA activity
+    and its target populations'
+- id: appointment-cornell-research-assistant-2013
+  title: Undergraduate Research Assistant
+  appointment_type: research
+  institution: org-cornell
+  department: Department of Statistics and Data Science
+  advisors:
+  - Martin T. Wells
+  - James G. Booth
+  location: Ithaca, NY
+  start_date: 2013-08
+  end_date: 2016-05
+  date_label: August 2013 - May 2016
+  status: completed

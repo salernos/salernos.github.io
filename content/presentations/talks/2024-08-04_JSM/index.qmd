@@ -1,0 +1,52 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/talks/2024.08.04-JSM/index.html
+- /pages/presentations/talks/2024.08.04-JSM/index.html
+presentation-id: salerno2024jsm
+title: What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys
+  for Health Disparities Research
+author:
+- Stephen Salerno
+- Emily K Roberts
+- Belinda L Needham
+- Tyler H McCormick
+- Bhramar Mukherjee
+- Xu Shi
+description: Joint Statistical Meetings
+date: '2024-08-04'
+presentation-sort: '2024-08-04'
+presentation-year: 2024
+presentation-date: Aug 4, 2024
+categories:
+- Causal Inference
+- Complex Surveys
+- Average Controlled Difference
+- NHANES
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2024-08-04_JSM/2024-08-04_JSM.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Emily K Roberts,
+  Belinda L Needham, Tyler H McCormick, Bhramar Mukherjee, Xu Shi
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2024-08-04_JSM/2024-08-04_JSM.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys for Health Disparities Research" data-pdf-src="/content/presentations/talks/2024-08-04_JSM/2024-08-04_JSM.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

@@ -1,6 +1,9 @@
 ---
-title: Data for Good
-subtitle: Service, outreach, and community-engaged data science
+title: Service and Community
+description: Stephen Salerno's community partnerships, outreach, and service in statistics and public health.
+body-classes: good-page community-page meta-description-only
+execute:
+  freeze: false
 page-layout: full
 search: false
 toc: false
@@ -8,96 +11,202 @@ format:
   html:
     sidebar: false
     anchor-sections: false
-execute: 
-  echo: false
+aliases:
+  - /pages/good.html
+  - /content/service-and-community.html
+  - /pages/service-and-community.html
 ---
 
-Beyond research, I am deeply committed to data science education and data for good outreach. The following are a few select initiatives that I am passionate about.
+```{r}
+#| include: false
+previous <- getwd()
+setwd(Sys.getenv("QUARTO_PROJECT_DIR", unset = normalizePath("..")))
+source("scripts/site.R")
+good_store <- cv_read_store()
+service_period <- function(id) {
+  r <- Filter(function(r) identical(r$id,id),good_store$records$service)[[1]]
+  paste0(substr(r$start_date,1,4),"–",substr(r$end_date,1,4))
+}
+statcom_role <- Filter(function(r) identical(r$id,"service-statcom-leadership-2016"),good_store$records$service)[[1]]
+setwd(previous)
+```
 
-## Statistics in the Community (STATCOM)
-
-[STATCOM](https://sph.umich.edu/biostat/statcom/) is a volunteer student organization that provides pro bono statistical consulting services to non-profit and community organizations. This work spans projects from understanding community health perceptions after the Flint Water Crisis to supporting trans youth advocacy and improving access to fresh produce in food deserts. As president of STATCOM at the University of Michigan, I helped coordinate teams of student volunteers working on projects with mission-driven organizations. These collaborations often involved:
-
-- Designing and analyzing surveys to understand community needs
-- Building predictive and descriptive models to guide program decisions
-- Creating visualizations and tools that partners could use after our projects ended
-
-This work benefits both **community partners**, who gain access to expertise and resources they might not otherwise have, and our **students**, who gain experience working with real data and collaborators posing meaningful, tangible questions that affect their local communities. 
-
-<br>
-
-::: {.grid}
-::: g-col-4
-{{< video https://www.youtube.com/embed/V3iGTrot7Ig >}}
+::: {.community-lede}
+A few highlights of how I try to use statistics to support communities, educate 
+researchers, and address practical questions
 :::
 
-::: g-col-4
-{{< video https://www.youtube.com/embed/l9SVErXlckA >}}
+<nav class="section-nav" aria-label="Service and community initiatives">
+<a class="no-external" href="#data-science-collaborative">Open data science</a>
+<a class="no-external" href="#cancer-ai-alliance-caia">Research collaboration</a>
+<a class="no-external" href="#statistics-in-the-community-statcom">Community partnerships</a>
+<a class="no-external" href="#midas-student-leadership-team">Education & outreach</a>
+</nav>
+
+:::::: {.community-columns}
+::::: {.community-feature}
+## Data Science Collaborative {#data-science-collaborative}
+
+[Open-source education and training]{.case-period}
+
+:::: {.community-feature-grid}
+::: {.community-feature-media .community-project-logos}
+<!-- Official artwork: datascicollab.github.io/assets/dsc_logo.png and opencasestudies.org/resources/logo.png; repository license notice: /content/images/community/LICENSE.txt. -->
+[![](/content/images/community/data-science-collaborative.png){fig-alt="Data Science Collaborative logo" loading="lazy"}](https://datascicollab.github.io/)
+
+[![](/content/images/community/open-case-studies.png){fig-alt="Open Case Studies logo" loading="lazy"}](https://www.opencasestudies.org/)
 :::
 
-::: g-col-4
-{{< video https://www.youtube.com/embed/hISFahSOhGQ >}}
+::: {.community-feature-copy}
+I am part of the Data Science Collaborative, a multi-institutional group of 
+researchers and educators working to make biomedical data science more 
+accessible. Together, we develop open-source educational resources, software, 
+and training opportunities that help students, educators, and researchers build 
+practical data science skills.
+
+### Open Case Studies
+
+Through the Open Case Studies project, we develop freely available, 
+reproducible case studies that guide learners through the process of answering 
+scientific questions with real-world data.
+
+I am committed to making modern statistical and machine learning methods more 
+accessible to learners across disciplines, from students encountering these 
+methods for the first time to biomedical and public health researchers 
+incorporating them into their own work.
+
+[Data Science Collaborative](https://datascicollab.github.io/) · [Open Case Studies](https://www.opencasestudies.org/) · [BioOCS](https://www.opencasestudies.org/bioocs.html)
 :::
-:::
+::::
+:::::
 
-<br>
-
-### Example Collaboration: Starr Commonwealth
-
-::: {.grid}
-::: g-col-8
-*"[Starr Commonwealth](https://starr.org/) partnered with Statistics in the Community (STATCOM) at the University of Michigan for external validation of its program of work. Starr provides community-based programs and behavioral health services for children, youth, and families as well as professional learning for educators and clinicians in trauma-informed, resilience-focused care. Part of Starr's mission is to increase accessibility to trauma-informed, resilience-focused, evidence-based intervention tools and programs."* 
-
-<br>
-
-[Learn More](https://starr.org/2024/starr-commonwealth-external-validation-statcom-university-michigan/?srsltid=AfmBOoqVRrrOFYKbl01pCVVvIRJklIUD7buRSYz0VuQHxgdM_-2rB0wl){.action-btn role="button"}
-:::
-
-::: g-col-4
-{{< video https://www.youtube.com/embed/hvgobPCsA80?si=ilt0Hyte6Q-2ICGX >}}
-:::
-:::
-
-<!---
-### Data for Public Good Symposium
-
-The **Data for Public Good Symposium** highlights work at the intersection of data science, policy, and community impact. My contributions to this space include:
-
-- Presenting work on community-engaged data science and prediction-powered inference  
-- Serving as a bridge between methodological research and applied, community-driven projects  
-- Helping surface examples where rigorous methods and local expertise come together to inform action
---->
-
-<br>
-
-## MIDAS Student Leadership Team
-
-The **MIDAS Student Leadership Team** (Michigan Institute for Data Science) brings together students from across campus who are interested in data science, outreach, and community-building. As part of this team, I:
-
-- Helped shape student-facing programming, including seminars, workshops, and networking events  
-- Supported initiatives that connect students with real-world, socially impactful data projects  
-- Advocated for inclusive, accessible training and mentorship pathways in data science
-
-This work complements my STATCOM experience by extending data-for-good activities to a broader, cross-disciplinary community and by embedding data science education within a larger institutional ecosystem. As part of the student leadership team, I served on the Data for Good and Women+ Data Science committees.
-
-
-<br>
-
-
+::::: {.community-column}
 ## Cancer AI Alliance (CAIA)
 
-::: {.grid}
-::: g-col-8
-The **Cancer AI Alliance** is a landmark, multi-institutional initiative connecting Fred Hutch, Dana-Farber, Memorial Sloan Kettering, and Sidney Kimmel to enable secure, federated AI model development across more than one million patients. I work collaboratively with faculty and investigators while maintaining an independent research agenda focused on statistical frameworks for inter-institutional, AI-driven studies. I am currently working on a prioritized CAIA project with the Allen Institute for AI, applying AI to real-world NSCLC outcomes. My involvement centers on:
+[Ongoing research collaboration]{.case-period}
 
-- Developing and evaluating AI/ML models for precision oncology
-- Studying how **AI-generated predictions** can be used responsibly in downstream statistical inference  
-- Building infrastructure and workflows so that models are transparent, reproducible, and aligned with real clinical needs
+:::: {.community-initiative-grid}
+::: {.community-initiative-copy}
+I collaborate with faculty and investigators in the **Cancer AI Alliance**. Our 
+ongoing work with the Allen Institute for AI applies AI to real-world non-small 
+cell lung cancer outcomes.
 
-Within CAIA, I view data for good as encompassing not only community-facing outreach, but also responsible deployment of AI in high-stakes settings, ensuring that methods are rigorously validated, interpretable, and equitable.
+CAIA connects Fred Hutch, Dana-Farber, Memorial Sloan Kettering, and Sidney 
+Kimmel to support secure, federated AI model development across more than one
+ million patients.
+
+[Related research: inference with predicted data →](research.qmd#inference-with-predicted-data){.action-link .no-external}
+
+`r site_selected_work("dekker2026enabling", good_store)`
 :::
 
-::: g-col-4
-{{< video https://www.youtube.com/embed/BDGBBUVCouo?si=c3YONj2s98MEQcXy >}}
+::: {.community-column-media}
+`r site_video("BDGBBUVCouo", "Cancer AI Alliance · A shared vision")`
+
+<figure class="community-story">
+<a href="https://www.fredhutch.org/en/news/center-news/2026/03/cancer-ai-alliance-test-projects.html"><img src="/content/images/community/caia-datavoyager-fred-hutch.jpg" alt="Simone Dekker and Stephen Salerno seated together with a laptop" width="1056" height="614" loading="lazy"></a>
+<figcaption>
+<a href="https://www.fredhutch.org/en/news/center-news/2026/03/cancer-ai-alliance-test-projects.html">Fred Hutch researchers test privacy-first AI platform for cancer research</a>
+<span>John Higgins · Fred Hutch News Service · March 4, 2026</span>
+<span>Photo courtesy of Allen Institute for AI (Ai2)</span>
+</figcaption>
+</figure>
 :::
+::::
+:::::
+
+::::: {.community-feature}
+## Statistics in the Community (STATCOM)
+
+[STATCOM service · `r service_period("service-statcom-leadership-2016")` · University of Michigan]{.case-period}
+
+:::: {.community-feature-grid}
+::: {.community-feature-media}
+`r site_video("V3iGTrot7Ig", "STATCOM · Statistics in the Community")`
 :::
+
+::: {.community-feature-copy}
+As president of [STATCOM](https://sph.umich.edu/biostat/statcom/) 
+(`r statcom_role$role_start_date`–`r statcom_role$role_end_date`), I helped 
+coordinate student teams providing pro bono statistical consulting to nonprofit 
+and community organizations. My broader STATCOM service included symposium 
+organization, project leadership, and R workshops.
+
+The work brought student volunteers together with partners asking practical 
+questions on topics such as community health, trans youth advocacy, and access 
+to fresh produce. Our contributions included:
+
+- Designing and analyzing surveys to understand community needs
+- Building predictive and descriptive models to inform program decisions
+- Creating visualizations and tools that partners could continue using
+
+### A community collaboration
+
+[Starr Commonwealth](https://starr.org/) partnered with STATCOM for external 
+validation of its work supporting children, youth, and families through 
+behavioral health services and trauma-informed care.
+
+[Read the collaboration story ↗](https://starr.org/2024/starr-commonwealth-external-validation-statcom-university-michigan/?srsltid=AfmBOoqVRrrOFYKbl01pCVVvIRJklIUD7buRSYz0VuQHxgdM_-2rB0wl){.action-link}
+:::
+
+::::
+
+<details class="case-related"><summary>Related media and collaboration background</summary>
+
+:::: {.related-media-grid}
+::: {}
+`r site_video("l9SVErXlckA", "Emily Morris · STATCOM student experience")`
+:::
+::: {}
+`r site_video("hISFahSOhGQ", "Student organizations · Michigan Public Health")`
+:::
+::: {}
+`r site_video("hvgobPCsA80", "Starr Commonwealth · STATCOM collaboration")`
+:::
+::::
+
+The collaboration story describes the partnership:
+
+> "[Starr Commonwealth](https://starr.org/) partnered with Statistics in the 
+Community (STATCOM) at the University of Michigan for external validation of 
+its program of work. Starr provides community-based programs and behavioral 
+health services for children, youth, and families as well as professional 
+learning for educators and clinicians in trauma-informed, resilience-focused 
+care. Part of Starr's mission is to increase accessibility to trauma-informed, 
+resilience-focused, evidence-based intervention tools and programs."
+
+</details>
+:::::
+
+::::: {.community-column}
+## MIDAS Student Leadership Team
+
+[Completed leadership service · `r service_period("service-midas-leadership-2020")` · University of Michigan]{.case-period}
+
+
+
+:::: {.community-initiative-grid}
+::: {.community-initiative-copy}
+On the **Michigan Institute for Data Science (MIDAS) Student Leadership Team**, 
+I helped plan seminars, workshops, and networking events, supported socially 
+impactful data projects, and advocated for accessible training and mentorship.
+
+I served on the Data for Good and Women+ Data Science committees, extending 
+community-engaged data science education across disciplines. My student 
+leadership work connected outreach, programming, and opportunities to learn 
+from real-world data problems.
+
+### Data Science Journey
+
+My 2022 presentation for the MIDAS Data Science Summer Camp shares my path 
+into data science.
+
+[View the presentation →](presentations/talks/2022-07-15_MIDAS/index.qmd){.action-link .no-external}
+:::
+
+::: {.community-column-media}
+[![](presentations/talks/2022-07-15_MIDAS/img.png){width="1553" height="872" fig-alt="Data Science Journey title slide for the 2022 MIDAS Data Science Summer Camp" loading="lazy"}](presentations/talks/2022-07-15_MIDAS/index.qmd)
+:::
+::::
+:::::
+::::::

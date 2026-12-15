@@ -1,0 +1,57 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2025gbcctalk
+title: 'Inference with Predicted Data: What Do We Do after We Have Machine Learned
+  Everything?'
+author:
+- Stephen Salerno
+- Jiacheng Miao
+- Awan Afiaz
+- Kentaro Hoffman
+- Jesse Gronsbell
+- Jianhui Gao
+- David Cheng
+- Anna Neufeld
+- Qiongshi Lu
+- Tyler H. McCormick
+- Jeffrey T. Leek
+description: Galaxy and Bioconductor Community Conference
+date: '2025-06-26'
+presentation-sort: '2025-06-26'
+presentation-year: 2025
+presentation-date: Jun 26, 2025
+categories:
+- Inference with Predicted Data
+- Machine Learning
+- R
+editor: source
+aliases:
+- /content/presentations/talks/2025.06.26-GBCC/index.html
+- /pages/presentations/talks/2025.06.26-GBCC/index.html
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2025-06-26_GBCC/2025-06-26_GBCC.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Jiacheng Miao, Awan
+  Afiaz, Kentaro Hoffman, Jesse Gronsbell, Jianhui Gao, David Cheng, Anna Neufeld,
+  Qiongshi Lu, Tyler H. McCormick, Jeffrey T. Leek
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2025-06-26_GBCC/2025-06-26_GBCC.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Inference with Predicted Data: What Do We Do after We Have Machine Learned Everything?" data-pdf-src="/content/presentations/talks/2025-06-26_GBCC/2025-06-26_GBCC.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

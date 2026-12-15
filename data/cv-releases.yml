@@ -1,0 +1,8 @@
+schema_version: 1
+documents:
+  standardized:
+    path: content/cv/SSalerno_CV_Standardized.pdf
+    md5: f95bb762b92127a7ec50f435070a83c8
+    data_hash: f90c2fd85b935bf2cfd486c57af469b0
+    code_hash: cc988fb873c2a115a4f3ebaaedff46ac
+    approved: yes

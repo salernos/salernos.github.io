@@ -1,18 +1,24 @@
 ---
 title: "Nana's Italian Wedding Cookies"
-image: img.jpg
+image: img.JPG
 prep: "10 minutes"
 cook: "10 minutes"
 servings: "20–24 cookies"
 description: "One of my favorite family traditions"
+aliases:
+  - /pages/recipes/2025-12-15_Nanas-Cookies/2025-12-15_Nanas-Cookies.html
 ---
 
 These cookies are traditionally served at weddings in many Italian families, but to us they were always just my Nana's cookies. We had them (and made them) whenever we went to her house, for every family gathering. They are a part of so many of my memories, and now they've become a family tradition of our own.
 
+[Jump to recipe ↓](#ingredients){.no-external .action-link} · [All recipes →](/content/recipes.qmd){.no-external .action-link}
+
+<button class="print-recipe" type="button">Print recipe</button>
+
 ::: {.recipe-card}
 
 ::: {.recipe-hero}
-![]({{< meta image >}})
+![](img.JPG){fig-alt="Nana’s Italian wedding cookies"}
 :::
 
 ::: {.recipe-meta-strip}
@@ -40,9 +46,7 @@ These cookies are traditionally served at weddings in many Italian families, but
 - **2 tsp** baking powder
 - **Pinch** of salt
 
-<br>
-
-**For the Icing**
+### For the icing
 
 - Almond extract
 - Milk
@@ -61,9 +65,7 @@ These cookies are traditionally served at weddings in many Italian families, but
 7. Roll dough into **2-tbsp balls** and arrange on an ungreased baking sheet.
 8. Bake for **10 minutes**, or until firm but *before* the bottoms brown.
 
-<br>
-
-**For the Icing**
+### For the icing
 
 9. Mix a small splash of almond extract, a few tbsp of milk, and enough powdered sugar to reach a pourable glaze.
 10. Drizzle the icing over cooled cookies and finish with a dusting of powdered sugar.

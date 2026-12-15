@@ -1,0 +1,46 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/talks/2023.04.11-DaSL/index.html
+- /pages/presentations/talks/2023.04.11-DaSL/index.html
+presentation-id: salerno2023hutch
+title: 'Deep Learning for Semi-Competing Risks and Statistics in the Community: Some
+  Thoughts, Current Work, and Future Directions'
+author:
+- Stephen Salerno
+description: Fred Hutch Data Science Lab Seminar Series
+date: '2023-04-11'
+presentation-sort: '2023-04-11'
+presentation-year: 2023
+presentation-date: Apr 11, 2023
+categories:
+- Deep Learning
+- Semi-Competing Risks
+- Survival Analysis
+- Data for Good
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2023-04-11_DaSL/2023-04-11_DaSL.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2023-04-11_DaSL/2023-04-11_DaSL.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Deep Learning for Semi-Competing Risks and Statistics in the Community: Some Thoughts, Current Work, and Future Directions" data-pdf-src="/content/presentations/talks/2023-04-11_DaSL/2023-04-11_DaSL.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

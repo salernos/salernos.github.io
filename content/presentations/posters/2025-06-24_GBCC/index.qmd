@@ -1,0 +1,56 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/posters/2025.06.24-GBCC/index.html
+- /pages/presentations/posters/2025.06.24-GBCC/index.html
+presentation-id: salerno2025gbccposter
+title: Inference with Predicted Data
+author:
+- Stephen Salerno
+- Jiacheng Miao
+- Awan Afiaz
+- Kentaro Hoffman
+- Jesse Gronsbell
+- Jianhui Gao
+- David Cheng
+- Anna Neufeld
+- Qiongshi Lu
+- Tyler H. McCormick
+- Jeffrey T. Leek
+description: Galaxy and Bioconductor Community Conference
+date: '2025-06-24'
+presentation-sort: '2025-06-24'
+presentation-year: 2025
+presentation-date: Jun 24, 2025
+categories:
+- Inference with Predicted Data
+- Machine Learning
+- R
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Posters
+parent-url: /content/presentations/posters.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/posters/2025-06-24_GBCC/2025-06-24_GBCC.pdf
+materials-label: Poster · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Jiacheng Miao, Awan
+  Afiaz, Kentaro Hoffman, Jesse Gronsbell, Jianhui Gao, David Cheng, Anna Neufeld,
+  Qiongshi Lu, Tyler H. McCormick, Jeffrey T. Leek
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View poster ↗](</content/presentations/posters/2025-06-24_GBCC/2025-06-24_GBCC.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview poster · PDF</summary><iframe title="Inference with Predicted Data" data-pdf-src="/content/presentations/posters/2025-06-24_GBCC/2025-06-24_GBCC.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All posters →](/content/presentations/posters.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

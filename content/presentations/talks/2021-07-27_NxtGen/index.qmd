@@ -1,0 +1,43 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/talks/2021.07.27-NxtGen/index.html
+- /pages/presentations/talks/2021.07.27-NxtGen/index.html
+presentation-id: salerno2021nxtgen
+title: Data Science for Good
+author:
+- Stephen Salerno
+description: NxtGen Summer Academy
+date: '2021-07-27'
+presentation-sort: '2021-07-27'
+presentation-year: 2021
+presentation-date: Jul 27, 2021
+categories:
+- Data for Good
+- Data Science Education
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2021-07-27_NxtGen/2021-07-27_NxtGen.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2021-07-27_NxtGen/2021-07-27_NxtGen.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Data Science for Good" data-pdf-src="/content/presentations/talks/2021-07-27_NxtGen/2021-07-27_NxtGen.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

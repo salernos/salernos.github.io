@@ -1,0 +1,45 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2026enar
+title: 'scorcher: An R Package to Democratize Building and Fitting Torch Deep Learning
+  Models'
+author:
+- Stephen Salerno
+- Awan Afiaz
+- Jeffrey T Leek
+description: The International Biometric Society Eastern North American Region Spring
+  Meeting
+presentation-sort: '2026-03-16'
+presentation-year: 2026
+presentation-date: Mar 16, 2026
+categories:
+- Contributed talk
+editor: source
+aliases:
+- /content/presentations/talks/salerno2026enar/index.html
+date: '2026-03-16'
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: https://salernos.github.io/2026-enar-scorcher/#/title-slide
+materials-label: Web slides
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Awan Afiaz, Jeffrey
+  T Leek
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](<https://salernos.github.io/2026-enar-scorcher/#/title-slide>){.action-link target="_blank"}
+
+[GitHub repository ↗](<https://github.com/salernos/2026-enar-scorcher>){.action-link target="_blank"}
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

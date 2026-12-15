@@ -1,0 +1,211 @@
+schema_version: 1
+records:
+- id: service-jasa-reproducibility-editor-2027
+  title: Associate Editor for Reproducibility
+  organization: Journal of the American Statistical Association
+  role: Associate Editor for Reproducibility
+  service_type: editorial
+  start_date: 2027-01
+  end_date: null
+  status: null
+  open_ended: true
+- id: service-wsc-session-organizer-2027
+  title: 2027 World Statistics Congress
+  organization: 2027 World Statistics Congress
+  role: Session Organizer
+  service_type: professional-society
+  start_date: '2027'
+  status: null
+- id: service-bursky-ai-affinity-group-2026
+  title: Bursky School of Public Health AI Affinity Group
+  organization: Bursky School of Public Health AI Affinity Group
+  institution: org-wustl
+  role: Co-Lead
+  service_type: school
+  start_date: 2026-09
+  end_date: null
+  status: current
+- id: service-statcom-leadership-2016
+  title: Statistics in the Community (STATCOM)
+  organization: Statistics in the Community (STATCOM)
+  institution: org-umich
+  role: President
+  service_type: leadership
+  start_date: 2016-08
+  end_date: 2023-04
+  date_label: August 2016 - April 2023
+  status: completed
+  description: A community outreach program provided by graduate students in data
+    organization, analysis, and interpretation.
+  url: https://sph.umich.edu/biostat/statcom/
+  role_start_date: '2018'
+  role_end_date: '2022'
+  additional_roles:
+  - Data for Public Good Symposium Organizer
+  - Project and R Workshop Lead
+- id: service-midas-leadership-2020
+  title: Michigan Institute for Data Science (MIDAS) Student Leadership Board
+  organization: Michigan Institute for Data Science (MIDAS) Student Leadership Board
+  institution: org-umich
+  role: Doctoral, Public Health, and Biostatistics Representative
+  service_type: leadership
+  start_date: 2020-07
+  end_date: 2022-06
+  date_label: July 2020 - June 2022
+  status: completed
+  description: Member of the Data for Good, Women+ Data Science, Mentoring, and Community
+    Outreach committees.
+  url: https://midas.umich.edu/student-community/
+- id: service-global-statcore-2016
+  title: Core for Global Health (Global STATCORE)
+  organization: Core for Global Health (Global STATCORE)
+  institution: org-umich
+  role: 'Research Biostatistician: West China Hospital Collaboration · Statistical
+    Consultant: Office of Global Public Health'
+  service_type: public-service
+  start_date: 2016-08
+  end_date: 2023-04
+  date_label: August 2016 - April 2023
+  status: completed
+  description: An initiative intended to enhance biostatistical support of global
+    public health research.
+  url: https://sph.umich.edu/global/global-statcore.html
+- id: service-cscu-2016
+  title: Cornell University Statistical Consulting Unit (CSCU)
+  organization: Cornell University Statistical Consulting Unit (CSCU)
+  institution: org-cornell
+  role: 'Undergraduate Consultant: Department of Statistical Science'
+  service_type: university
+  start_date: 2016-01
+  end_date: 2016-05
+  date_label: January 2016 - May 2016
+  status: completed
+  description: A professional service group that aims to strengthen research on campus
+    by assisting with statistical methods.
+  url: https://www.cscu.cornell.edu/
+- id: service-peer-advisor-2013
+  title: Departmental Peer Advisor
+  organization: Department of Biological Statistics and Computational Biology
+  role: Undergraduate Peer Advisor
+  service_type: departmental
+  start_date: '2013'
+  end_date: '2016'
+  status: completed
+  institution: org-cornell
+- id: service-peer-advisor-umich-2018
+  title: Departmental Peer Advisor
+  organization: Department of Biostatistics
+  institution: org-umich
+  role: Graduate Peer Advisor
+  service_type: departmental
+  start_date: '2018'
+  end_date: '2023'
+  status: completed
+- id: service-cornell-admissions-2018
+  title: Admissions Ambassador
+  organization: Cornell Alumni Admissions Ambassador Network
+  institution: org-cornell
+  role: Admissions Ambassador
+  service_type: university
+  start_date: 2018-08
+  end_date: ~
+  date_label: August 2018 - Present
+  status: current
+  url: https://caaan.admissions.cornell.edu/
+- id: service-journal-reviewing-2020
+  title: Ad hoc manuscript reviewing
+  organization: Scientific journals
+  role: Ad hoc reviewer
+  service_type: journal-reviewing
+  start_date: 2020-09
+  end_date: ~
+  date_label: September 2020 - Present
+  status: current
+  journals:
+  - name: The American Journal of the Medical Sciences
+    first_review_year: '2020'
+  - name: Biometrics
+    first_review_year: null
+  - name: Cogent Engineering
+    first_review_year: '2023'
+  - name: Computational and Structural Biotechnology Journal
+    first_review_year: '2023'
+  - name: Epidemiologic Methods
+    first_review_year: null
+  - name: Health Affairs
+    first_review_year: null
+  - name: JAMA Network Open
+    first_review_year: '2021'
+  - name: Journal of the American Statistical Association
+    first_review_year: '2020'
+  - name: 'Journal of the Royal Statistical Society Series B: Statistical Methodology'
+    first_review_year: null
+  - name: Medical Care
+    first_review_year: null
+  - name: PLOS ONE
+    first_review_year: '2023'
+  - name: Public Health Nursing
+    first_review_year: '2022'
+  - name: 'Rapid Reviews: COVID-19'
+    first_review_year: '2021'
+  - name: Statistics & Probability Letters
+    first_review_year: null
+  - name: Statistics in Medicine
+    first_review_year: null
+- id: service-lids-session-organizer-2023
+  title: 2023 Lifetime Data Science Conference
+  organization: 2023 Lifetime Data Science Conference
+  role: Session Organizer, Statistical Conferences
+  service_type: professional-society
+  start_date: 2023-05
+  end_date: 2023-05
+  date_label: May 2023
+  location: Raleigh, NC
+  status: completed
+  description: 'Session 1: Cutting-Edge Methods for Modern Epidemiology Studies; Session
+    2: High Dimensional Methods for Survival Data: Beyond Regularization'
+- id: membership-asa-2014
+  title: Professional Membership
+  organization: org-asa
+  role: Member
+  service_type: membership
+  start_date: '2014'
+  end_date: ~
+  date_label: 2014 - Present
+  status: current
+- id: membership-ims-2016
+  title: Professional Membership
+  organization: org-ims
+  role: Member
+  service_type: membership
+  start_date: '2016'
+  end_date: ~
+  status: inactive
+  cv: no
+- id: membership-asn-2016
+  title: Professional Membership
+  organization: org-asn
+  role: Member
+  service_type: membership
+  start_date: '2016'
+  end_date: ~
+  status: inactive
+  cv: no
+- id: membership-academyhealth-2018
+  title: Professional Membership
+  organization: org-academyhealth
+  role: Member
+  service_type: membership
+  start_date: '2018'
+  end_date: ~
+  status: inactive
+  cv: no
+- id: membership-ibs-enar-2018
+  title: Professional Membership
+  organization: org-ibs-enar
+  role: Member
+  service_type: membership
+  start_date: '2018'
+  end_date: ~
+  date_label: 2018 - Present
+  status: current

@@ -1,0 +1,40 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2026washu
+title: Public Health in a World Where We Can Predict Anything
+author:
+- Stephen Salerno
+description: Talking Public Health, WashU School of Public Health
+presentation-sort: '2026-04-01'
+presentation-year: 2026
+presentation-date: Apr 1, 2026
+categories:
+- Seminar
+editor: source
+aliases:
+- /content/presentations/talks/salerno2026washu/index.html
+date: '2026-04-01'
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: https://salernos.github.io/2026-washu-talking-public-health/#/title-slide
+materials-label: Web slides
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](<https://salernos.github.io/2026-washu-talking-public-health/#/title-slide>){.action-link target="_blank"}
+
+[GitHub repository ↗](<https://github.com/salernos/2026-washu-talking-public-health>){.action-link target="_blank"}
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

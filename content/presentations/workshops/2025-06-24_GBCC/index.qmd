@@ -1,0 +1,52 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2025gbccworkshop
+title: Inference with Predicted Data
+author:
+- Stephen Salerno
+- Jiacheng Miao
+- Awan Afiaz
+- Kentaro Hoffman
+- Jesse Gronsbell
+- Jianhui Gao
+- David Cheng
+- Anna Neufeld
+- Qiongshi Lu
+- Tyler H. McCormick
+- Jeffrey T. Leek
+description: Galaxy and Bioconductor Community Conference
+presentation-sort: '2025-06-24'
+presentation-year: 2025
+presentation-date: Jun 24, 2025
+categories:
+- Workshop
+editor: source
+aliases:
+- /content/presentations/workshops/salerno2025gbccworkshop/index.html
+date: '2025-06-24'
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Workshops
+parent-url: /content/presentations/workshops.html
+breadcrumb-label: Presentation
+materials-link: https://salernos.github.io/ipdworkshop/
+materials-label: Workshop materials
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Jiacheng Miao, Awan
+  Afiaz, Kentaro Hoffman, Jesse Gronsbell, Jianhui Gao, David Cheng, Anna Neufeld,
+  Qiongshi Lu, Tyler H. McCormick, Jeffrey T. Leek
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[Workshop materials ↗](<https://salernos.github.io/ipdworkshop/>){.action-link target="_blank"}
+
+[GitHub repository ↗](<https://github.com/salernos/ipdworkshop/>){.action-link target="_blank"}
+
+[All workshops →](/content/presentations/workshops.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

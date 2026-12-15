@@ -1,22 +1,61 @@
 ---
+# Generated metadata: edit data/software.yml; overview prose below stays editable.
 title: SemiCompDNN
-description: Deep Learning of Semi-Competing Risk Data via a New Neural Expectation-Maximization Algorithm
-date: 2025-11-20
+aliases:
+- /pages/software/semicompdnn.html
+image: /content/images/software/semicompdnn.png
+description: Deep Learning of Semi-Competing Risk Data via a New Neural Expectation-Maximization
+  Algorithm
+software-id: software-semicompdnn
+software-date: '2025'
 categories:
-  - R
-  - Deep Learning
-  - Semi-Competing Risks
-  - EM Algorithm
-image: ../images/software/semicompdnn.png
+- Deep Learning
+- Survival Analysis
+- High Dimensional Data
+- Latent Variable Models
+- Biomedical AI
+- Statistical Software
+repository_url: https://github.com/salernos/SemiCompDNN
+repository-label: GitHub
+related_publication_url: https://doi.org/10.1214/26-aoas2190
+body-classes: software-detail-page
+parent-title: Software
+parent-url: /content/software.html
+breadcrumb-label: SemiCompDNN
+
 ---
 
-### Overview
+<!-- software-header:start -->
+
+::::: {.project-masthead}
+:::: {.project-summary}
+Deep Learning of Semi-Competing Risk Data via a New Neural Expectation-Maximization Algorithm
+
+<p class="project-release">Citation year 2025</p>
+
+::: {.project-resources}
+- [GitHub ↗](<https://github.com/salernos/SemiCompDNN>)
+- [Related paper ↗](<https://doi.org/10.1214/26-aoas2190>)
+:::
+
+<p class="project-topic-preview">Deep Learning · Survival Analysis · High Dimensional Data</p>
+<details class="project-topics"><summary>All 6 research topics</summary><p>Deep Learning · Survival Analysis · High Dimensional Data · Latent Variable Models · Biomedical AI · Statistical Software</p></details>
+::::
+<figure class="project-artwork"><a href="/content/images/software/semicompdnn.png" target="_blank" aria-label="Enlarge SemiCompDNN project image"><img src="/content/images/software/semicompdnn.png" alt="SemiCompDNN project image" width="320" height="240" decoding="async"/></a><figcaption><a href="/content/images/software/semicompdnn.png" target="_blank">Enlarge image ↗</a></figcaption></figure>
+:::::
+
+<!-- software-header:end -->
+
+## About the project
 
 Prognostication for individuals with lung cancer is a complex task, often relying on the use of risk factors and health events spanning their entire life course. One challenge is that an individual's disease course involves non-terminal (e.g., disease progression) and terminal (e.g., death) events, which form *semi-competing* relationships. By semi-competing, we mean that the occurrence of a non-terminal event is subject to the occurrence of a terminal event.  
 
-Following developments in the prediction of time-to-event outcomes with neural networks, deep learning has become a key area of focus for the development of risk prediction methods in survival analysis. However, limited work has been done to predict multi-state or competing risk outcomes, let alone semi-competing outcomes. To address this, we propose a novel neural expectation-maximization algorithm, in which we hope to bridge the gap between classical statistical approaches and machine learning. Our algorithm allows us to estimate the non-parametric baseline hazards of each state transition, risk functions of our predictors, and the degree of dependence among different transitions by utilizing a multi-task deep neural network with transition-specific sub-architectures. As deep learning can recover non-linear risk scores, we test our method by simulating risk surfaces of varying complexity. 
+Following developments in the prediction of time-to-event outcomes with neural networks, deep learning has become a key area of focus for the development of risk prediction methods in survival analysis. However, limited work has been done to predict multi-state or competing risk outcomes, let alone semi-competing outcomes. To address this, we propose a novel neural expectation-maximization algorithm, in which we hope to bridge the gap between classical statistical approaches and machine learning. Our algorithm allows us to estimate the non-parametric baseline hazards of each state transition, risk functions of our predictors, and the degree of dependence among different transitions by utilizing a multi-task deep neural network with transition-specific sub-architectures. As deep learning can recover non-linear risk scores, we test our method by simulating risk surfaces of varying complexity.
 
-::: {.software-links}
-- GitHub: <https://github.com/salernos/SemiCompDNN>
-- Paper: <https://arxiv.org/abs/2212.12028>
-:::
+<!-- software-metadata:start -->
+
+<details class="project-credits"><summary>Authors and contributors (3)</summary><ul><li><span><strong class="owner-name">Stephen Salerno</strong></span><span>Author · Maintainer · Copyright holder</span></li><li><span>Zhilin Zhang</span><span>Author</span></li><li><span>Yi Li</span><span>Thesis advisor</span></li></ul></details>
+
+[All software →](/content/software.qmd){.return-link .no-external}
+
+<!-- software-metadata:end -->

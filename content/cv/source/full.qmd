@@ -1,0 +1,242 @@
+---
+params:
+  include_posters: true
+output-file: SSalerno_CV_Full.pdf
+---
+
+```{r}
+full <- TRUE
+knitr::read_chunk("helpers.R")
+```
+
+```{r}
+#| ref.label: cv-records
+#| results: asis
+```
+
+# Education
+
+```{r}
+#| vitae: {style: detailed}
+education
+```
+
+# Postdoctoral Training
+
+```{r}
+#| vitae: {style: detailed}
+training
+```
+
+# Academic Appointments and Professional Experience
+
+```{r}
+#| vitae: {style: detailed}
+appointments
+```
+
+# Major Research Interests
+
+`r p$research_interests`
+
+# Awards and Achievements
+
+## Honors
+
+```{r}
+#| vitae: {style: brief}
+honors |> filter(category == "honor")
+```
+
+## Scholarships
+
+```{r}
+#| vitae: {style: brief}
+honors |> filter(category == "scholarship")
+```
+
+## Fellowships
+
+```{r}
+#| vitae: {style: brief}
+honors |> filter(category == "fellowship")
+```
+
+# Professional Memberships
+
+```{r}
+#| vitae: {style: brief}
+service |> filter(type %in% c("membership", "professional-society-membership"))
+```
+
+# Leadership
+
+```{r}
+#| vitae: {style: brief}
+service |> filter(type == "leadership")
+```
+
+# Professional Service
+
+```{r}
+#| vitae: {style: brief}
+service |> filter(!type %in% c("membership", "professional-society-membership", "leadership"))
+```
+
+## Journal Review
+
+Ad hoc manuscript reviewer: `r journal_text`.
+
+# Funding Information
+
+```{r}
+#| results: asis
+#| ref.label: cv-funding
+```
+
+# Research Software
+
+```{r}
+#| results: asis
+#| ref.label: cv-software
+```
+
+# Teaching and Training
+
+## `r org("org-umich", FALSE)`
+
+```{r}
+#| vitae: {style: detailed}
+teaching |> filter(institution == "org-umich")
+```
+
+## `r org("org-cornell", FALSE)`
+
+```{r}
+#| vitae: {style: detailed}
+teaching |> filter(institution == "org-cornell")
+```
+
+## Continuing Education and Short Courses
+
+```{=latex}
+\begin{refsection}
+\nocite{*}
+\printbibliography[heading=none,keyword=workshop]
+\end{refsection}
+```
+
+# Advisory and Supervisory Responsibilities
+
+## Doctoral Dissertation and Examination Committees
+
+```{r}
+#| vitae: {style: brief}
+mentoring |> filter(category == "committees")
+```
+
+## Doctoral Research Mentoring
+
+```{r}
+#| vitae: {style: brief}
+mentoring |> filter(category == "doctoral")
+```
+
+## Undergraduate Research Mentoring
+
+```{r}
+#| vitae: {style: brief}
+mentoring |> filter(category == "undergraduate")
+```
+
+# Presentations
+
+```{=latex}
+\begin{refsection}
+\nocite{*}
+```
+
+## Invited Conference Talks
+
+```{=latex}
+\printbibliography[heading=none,keyword=invited-talk]
+```
+
+## Contributed Conference Talks
+
+```{=latex}
+\printbibliography[heading=none,keyword=contributed-talk]
+```
+
+## Seminars
+
+```{=latex}
+\printbibliography[heading=none,keyword=seminar]
+```
+
+## Posters
+
+```{=latex}
+\printbibliography[heading=none,keyword=poster]
+```
+
+## Panels, Webinars and Other Lectures
+
+```{=latex}
+\printbibliography[heading=none,filter=otherlectures]
+```
+
+```{=latex}
+\end{refsection}
+```
+
+# Publications
+
+*\* Authors contributed equally.*
+
+```{=latex}
+\begin{refsection}
+\nocite{*}
+```
+
+## Peer-Reviewed Journal Articles
+
+### Original Research
+
+```{=latex}
+\printbibliography[heading=none,keyword=original-research]
+```
+
+### Reviews, Case Reports, and Other Articles
+
+```{=latex}
+\printbibliography[heading=none,keyword=other-peer-reviewed]
+```
+
+## Peer-Reviewed Conference Papers
+
+```{=latex}
+\printbibliography[heading=none,keyword=peer-reviewed-conference]
+```
+
+## Educational Materials
+
+```{=latex}
+\printbibliography[heading=none,keyword=educational-materials]
+```
+
+## Non-Peer-Reviewed Publications
+
+```{=latex}
+\printbibliography[heading=none,keyword=non-peer-reviewed]
+```
+
+## Published Abstracts
+
+```{=latex}
+\printbibliography[heading=none,keyword=published-abstract]
+```
+
+```{=latex}
+\end{refsection}
+```

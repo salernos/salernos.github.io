@@ -1,0 +1,32 @@
+```{=html}
+<% const order = ['ipd', 'scorcher', 'svycdiff', 'semicompdnn', 'pseudoscr', 'rrmix'];
+const rank = item => { const i = order.indexOf(item.title.toLowerCase()); return i < 0 ? order.length : i; };
+const projects = [...items].sort((a, b) => rank(a) - rank(b) || a.title.localeCompare(b.title, 'en', {sensitivity: 'base'}));
+const projectId = item => 'project-' + item.path.split('/').pop().replace(/\.[^.]+$/, '').toLowerCase(); %>
+<div class="software-portfolio">
+<div class="list software-list software-honeycomb" role="list" aria-label="Software projects">
+<% for (const item of projects) { %>
+<article class="software-project" role="listitem" id="<%- projectId(item) %>" data-project="<%- projectId(item) %>" <%= metadataAttrs(item) %>>
+  <% const sticker = ['ipd','scorcher','svycdiff'].includes(item.title.toLowerCase()); %>
+  <a class="software-hex<%= sticker ? ' software-hex--sticker' : ' software-hex--figure' %>" href="<%- item.path %>" tabindex="-1" aria-label="View <%= item.title %> project notes"><span class="software-hex-artwork"><span class="software-hex-shape"><span class="software-hex-interior"><% if (item.image) { %><img src="<%- item.image %>" alt="" loading="lazy" decoding="async"><% } %></span></span></span></a>
+  <span class="software-connector" aria-hidden="true"></span>
+  <div class="software-body">
+    <div class="software-heading"><h2 class="listing-title no-anchor"><a href="<%- item.path %>"><%= item.title %></a></h2><% if (item.version) { %><span class="software-release">v<%= item.version %></span><% } %></div>
+    <div class="listing-description"><%= item.description %></div>
+    <div class="listing-categories">
+    <% for (const category of (item.categories || []).slice(0, 3)) { %>
+      <span class="listing-category"><%= category %></span>
+    <% } %>
+    </div>
+    <% const resources = [['documentation_url','Documentation'],['repository_url',item['repository-label'] || 'Repository'],['registry_url',item['registry-label'] || 'Registry'],['software_doi_url','Software DOI'],['related_publication_url','Related paper']].filter(([field]) => item[field]); %>
+    <nav class="software-resources" aria-label="<%= item.title %> resources">
+      <% resources.forEach(([field, label]) => { %><a href="<%- item[field] %>" target="_blank" rel="noopener"><%= label %></a><% }); %>
+      <a href="<%- item.path %>">Project notes</a>
+    </nav>
+  </div>
+</article>
+<% } %>
+</div>
+<p class="software-empty" role="status" hidden>No projects match. Try a different search.</p>
+</div>
+```

@@ -1,0 +1,51 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: harvey2016asn
+title: Comparing Original and Updated Dialysis Facility Compare (DFC) Star Ratings
+author:
+- Christopher Harvey
+- Claudia Dahlerus
+- Joseph Messana
+- Ji Zhu
+- Richard Hirth
+- Cindy Liao
+- Jordan Affholter
+- Natalie Scholz
+- Karen Wisniewski
+- Stephen Salerno
+- Elena Balovlenkov
+- Joel Andress
+- Yi Li
+description: '`Kidney Week,'' the Annual Convention of the American Society of Nephrology
+  (Poster)'
+presentation-sort: 2016-11
+presentation-year: 2016
+presentation-date: Nov 2016
+categories:
+- Poster
+editor: source
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Posters
+parent-url: /content/presentations/posters.html
+breadcrumb-label: Presentation
+materials-label: Details
+author-html: Christopher Harvey, Claudia Dahlerus, Joseph Messana, Ji Zhu, Richard
+  Hirth, Cindy Liao, Jordan Affholter, Natalie Scholz, Karen Wisniewski, <strong class="owner-name">Stephen
+  Salerno</strong>, Elena Balovlenkov, Joel Andress, Yi Li
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+<p class="pub-meta presentation-date">Nov 2016</p>
+
+<p class="pub-meta presentation-materials-note">Materials for this presentation are not publicly available.</p>
+
+[All posters →](/content/presentations/posters.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

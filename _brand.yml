@@ -1,23 +1,89 @@
+# Personal website brand
+# Approved type pairing: EB Garamond / Source Sans 3.
+# Keep sidebar geometry, hero photography, layout, and motion in shared SCSS.
+# Identity assets: assets/brand/brand-mark.svg (primary engraved mark),
+# assets/brand/brand-mark-compact.svg (collapsed navigation),
+# assets/brand/favicon.svg (browser icon).
+# Apply the mark explicitly in the sidebar rather than injecting a global logo.
+
+meta:
+  name: Stephen Salerno
+  link: https://salernos.github.io/
+
 color:
   palette:
-    grey1: "#111111"
-    grey9: "#F2F2F2"
-    blue1: "#ddeaf1"
-  background: grey9
-  foreground: grey1
-  primary: black
+    parchment: "#F5F2EB"
+    limestone: "#EAE7DD"
+    cream: "#FFFCF3"
+    ink: "#232D26"
+    forest: "#213F30"
+    fern: "#315A43"
+    olive: "#768568"
+    ochre: "#CB8036"
+    ochre-dark: "#94521E"
+    sage: "#E3E9DF"
+    muted: "#535D54"
+    rule: "#C9C9BC"
+    error: "#A33D38"
 
-logo:
-  medium: logo.png
+  background: parchment
+  foreground: ink
+  primary: forest
+  secondary: muted
+  tertiary: limestone
+  link: fern
+  success: fern
+  info: forest
+  warning: ochre-dark
+  danger: error
+  light: cream
+  dark: ink
 
 typography:
   fonts:
-    - family: Jura
+    - family: EB Garamond
       source: google
-  base: Jura
-  headings: Jura
+      weight: [400, 500, 600]
+      style: [normal, italic]
+      display: swap
+    - family: Source Sans 3
+      source: google
+      weight: [400, 500, 600, 700]
+      style: [normal, italic]
+      display: swap
+    - family: IBM Plex Mono
+      source: google
+      weight: [400, 500]
+      style: normal
+      display: swap
 
-defaults:
-  bootstrap:
-    defaults:
-      navbar-bg: $brand-grey9
+  base:
+    family: Source Sans 3
+    size: 1.0625rem
+    weight: 400
+    line-height: 1.6
+
+  headings:
+    family: EB Garamond
+    weight: 500
+    style: normal
+    line-height: 1.15
+    color: forest
+
+  monospace:
+    family: IBM Plex Mono
+    size: 0.875em
+    weight: 400
+
+  monospace-inline:
+    color: forest
+    background-color: limestone
+
+  monospace-block:
+    background-color: limestone
+    line-height: 1.5
+
+  link:
+    color: fern
+    weight: 400
+    decoration: underline

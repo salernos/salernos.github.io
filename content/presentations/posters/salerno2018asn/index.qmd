@@ -1,0 +1,48 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2018asn
+title: Can Dialysis Facility Compare (DFC) Star Ratings Inform Patient Choice of Dialysis
+  Facility? Geographic Co-Location of Facilities by Star Rating Category
+author:
+- Stephen Salerno
+- Garrett Gremel
+- Richard Hirth
+- Yi Li
+- Ji Zhu
+- Claudia Dahlerus
+- Lan Tong
+- Karen Wisniewski
+- Joseph Messana
+description: '`Kidney Week,'' the Annual Convention of the American Society of Nephrology
+  (Poster)'
+presentation-sort: 2018-10
+presentation-year: 2018
+presentation-date: Oct 2018
+categories:
+- Poster
+editor: source
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Posters
+parent-url: /content/presentations/posters.html
+breadcrumb-label: Presentation
+materials-label: Details
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Garrett Gremel,
+  Richard Hirth, Yi Li, Ji Zhu, Claudia Dahlerus, Lan Tong, Karen Wisniewski, Joseph
+  Messana
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+<p class="pub-meta presentation-date">Oct 2018</p>
+
+<p class="pub-meta presentation-materials-note">Materials for this presentation are not publicly available.</p>
+
+[All posters →](/content/presentations/posters.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

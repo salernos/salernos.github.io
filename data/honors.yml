@@ -1,0 +1,133 @@
+schema_version: 1
+records:
+- id: honor-asa-lids-paper-2023
+  title: Student Paper Competition · Lifetime Data Science Section
+  organization: org-asa
+  award_date: '2023'
+  award_category: honor
+  role: Winner
+  url: https://www.amstat.org/your-career/student-paper-competitions
+- id: honor-umich-citizenship-2021
+  title: Student Citizenship and Outreach Award · Biostatistics
+  organization: org-umich
+  award_date: '2021'
+  award_category: honor
+  role: Recipient
+  url: https://sph.umich.edu/biostat/awards.html
+- id: honor-cornell-teaching-2015
+  title: Outstanding Undergraduate Teaching Assistant · Biometry and Statistics
+  organization: org-cornell
+  award_date: '2015'
+  award_category: honor
+  role: Recipient
+  url: https://bscb.cornell.edu/
+- id: honor-fred-hutch-spac-travel-2025
+  title: Postdoc Travel Award · Student/Postdoc Advisory Committee (SPAC)
+  organization: org-fred-hutch
+  award_date: '2025'
+  award_category: scholarship
+  role: Recipient
+  url: https://centernet.fredhutch.org/u/spac/career/scholarships-travel-awards.html
+- id: honor-fred-hutch-chen-hu-travel-2025
+  title: Chen Hu Family Endowment Trainee Travel Award · Public Health Science Division
+  organization: org-fred-hutch
+  award_date: '2025'
+  award_category: scholarship
+  role: Recipient
+- id: honor-rackham-travel-2023
+  title: Rackham Conference Travel Grant · Rackham Graduate School
+  organization: org-umich
+  award_date: '2023'
+  award_category: scholarship
+  role: Recipient
+  url: https://rackham.umich.edu/funding/funding-types/rackham-conference-travel-grant/
+  display_group: rackham-conference-travel
+  display_title: Rackham Conference Travel Grants · Rackham Graduate School
+- id: honor-rackham-travel-2022
+  title: Rackham Conference Travel Grant · Rackham Graduate School
+  organization: org-umich
+  award_date: '2022'
+  award_category: scholarship
+  role: Recipient
+  url: https://rackham.umich.edu/funding/funding-types/rackham-conference-travel-grant/
+  display_group: rackham-conference-travel
+- id: honor-rackham-travel-2020
+  title: Rackham Conference Travel Grant · Rackham Graduate School
+  organization: org-umich
+  award_date: '2020'
+  award_category: scholarship
+  role: Recipient
+  url: https://rackham.umich.edu/funding/funding-types/rackham-conference-travel-grant/
+  display_group: rackham-conference-travel
+- id: honor-rackham-travel-2019
+  title: Rackham Conference Travel Grant · Rackham Graduate School
+  organization: org-umich
+  award_date: '2019'
+  award_category: scholarship
+  role: Recipient
+  url: https://rackham.umich.edu/funding/funding-types/rackham-conference-travel-grant/
+  display_group: rackham-conference-travel
+- id: honor-rackham-travel-2018
+  title: Rackham Conference Travel Grant · Rackham Graduate School
+  organization: org-umich
+  award_date: '2018'
+  award_category: scholarship
+  role: Recipient
+  url: https://rackham.umich.edu/funding/funding-types/rackham-conference-travel-grant/
+  display_group: rackham-conference-travel
+- id: honor-cornell-murphy-scholarship-2014
+  title: Susan H. Murphy Tradition Scholarship · Cornell Tradition Fellowship
+  organization: org-cornell
+  award_date: '2014'
+  award_category: scholarship
+  role: Fellow
+  url: https://commitment.cornell.edu/tradition
+- id: honor-cornell-foote-scholarship-2012
+  title: Robert H. Foote Tradition Scholarship · Cornell Tradition Fellowship
+  organization: org-cornell
+  award_date: '2012'
+  award_category: scholarship
+  role: Fellow
+  url: https://commitment.cornell.edu/tradition
+- id: honor-cornell-dreyfus-scholarship-2012
+  title: Dr. Louis A. Dreyfus Scholarship · College of Agriculture and Life Sciences
+  organization: org-cornell
+  award_date: '2012'
+  award_category: scholarship
+  role: Fellow
+  url: https://cals.cornell.edu/
+- id: honor-rackham-merit-fellowship-2018
+  title: Rackham Merit Fellowship
+  organization: org-umich
+  award_date: '2018'
+  award_category: fellowship
+  role: Rackham Merit Fellow
+  url: https://rackham.umich.edu/funding/funding-types/rackham-merit-fellowship-program/
+- id: honor-rackham-masters-award-2016
+  title: Rackham Merit Fellowship
+  organization: org-umich
+  award_date: '2016'
+  award_category: fellowship
+  role: Rackham Master's Award
+  url: https://rackham.umich.edu/funding/funding-types/rackham-merit-fellowship-program/
+- id: honor-boston-sibs-2014
+  title: Summer Institute for Training in Biostatistics (SIBS)
+  organization: org-boston
+  award_date: '2014'
+  award_category: fellowship
+  role: Fellow
+  url: https://www.bu.edu/sph/about/departments/biostatistics/summer-institute-for-training-in-biostatistics/
+- id: honor-cornell-mcnair-2013
+  title: Ronald E. McNair Post-Baccalaureate Achievement Program
+  organization: org-cornell
+  award_date: '2013'
+  award_category: fellowship
+  role: McNair Scholar
+  url: https://oadi.cornell.edu/programs/student-success-programs/mcnair/mcnair-scholars.html
+- id: honor-cornell-tradition-2012
+  title: Cornell Tradition Fellowship
+  organization: org-cornell
+  award_date: '2012'
+  award_category: fellowship
+  role: Tradition Fellow
+  url: https://commitment.cornell.edu/tradition

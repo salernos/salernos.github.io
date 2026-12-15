@@ -1,0 +1,43 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2026aidhi
+title: 'Assessing the Prognostic Utility of Clinical and Radiomic Features for COVID-19:
+  Data, Workflow, Challenges, and Lessons Learned'
+author:
+- Stephen Salerno
+- Yuming Sun
+- Yi Li
+description: AI & Digital Health Innovation Research Data Talk
+presentation-sort: '2026-01-28'
+presentation-year: 2026
+presentation-date: Jan 28, 2026
+categories:
+- Seminar
+editor: source
+aliases:
+- /content/presentations/talks/salerno2026aidhi/index.html
+date: '2026-01-28'
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2026-01-28_AIDHI/2026-01-28_AIDHI.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Yuming Sun, Yi Li
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2026-01-28_AIDHI/2026-01-28_AIDHI.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Assessing the Prognostic Utility of Clinical and Radiomic Features for COVID-19: Data, Workflow, Challenges, and Lessons Learned" data-pdf-src="/content/presentations/talks/2026-01-28_AIDHI/2026-01-28_AIDHI.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

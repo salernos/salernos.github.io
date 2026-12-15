@@ -1,0 +1,37 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2022npc
+title: Dialysis Facility Star Ratings
+author:
+- Stephen Salerno
+description: Kidney Disease Measure Development and Maintenance Contract Kickoff Meeting
+presentation-sort: '2022-10-21'
+presentation-year: 2022
+presentation-date: Oct 21, 2022
+categories:
+- Seminar
+editor: source
+aliases:
+- /content/presentations/talks/salerno2022npc/index.html
+date: '2022-10-21'
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-label: Details
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+<p class="pub-meta presentation-materials-note">Materials for this presentation are not publicly available.</p>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

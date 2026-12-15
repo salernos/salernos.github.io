@@ -1,16 +1,52 @@
 ---
+# Generated metadata: edit data/software.yml; overview prose below stays editable.
 title: pseudoSCR
-description: A Pseudo-Value Approach to Causal Deep Learning of Semi-Competing Risks
-date: 2025-03-03
+aliases:
+- /pages/software/pseudoscr.html
+image: /content/images/software/pseudoscr.png
+description: Pseudo-Value Approach to Causal Deep Learning of Semi-Competing Risks
+software-id: software-pseudoscr
+software-date: '2024'
 categories:
-  - R
-  - Deep Learning
-  - Semi-Competing Risks
-  - Causal Inference
-image: ../images/software/pseudoscr.png
+- Deep Learning
+- Causal Inference
+- Survival Analysis
+- High Dimensional Data
+- Latent Variable Models
+- Biomedical AI
+- Statistical Software
+repository_url: https://github.com/salernos/pseudoSCR
+repository-label: GitHub
+related_publication_url: https://doi.org/10.1007/s40065-025-00501-7
+body-classes: software-detail-page
+parent-title: Software
+parent-url: /content/software.html
+breadcrumb-label: pseudoSCR
+
 ---
 
-### Overview
+<!-- software-header:start -->
+
+::::: {.project-masthead}
+:::: {.project-summary}
+Pseudo-Value Approach to Causal Deep Learning of Semi-Competing Risks
+
+<p class="project-release">Citation year 2024</p>
+
+::: {.project-resources}
+- [GitHub ↗](<https://github.com/salernos/pseudoSCR>)
+- [Related paper ↗](<https://doi.org/10.1007/s40065-025-00501-7>)
+:::
+
+<p class="project-topic-preview">Deep Learning · Causal Inference · Survival Analysis</p>
+<details class="project-topics"><summary>All 7 research topics</summary><p>Deep Learning · Causal Inference · Survival Analysis · High Dimensional Data · Latent Variable Models · Biomedical AI · Statistical Software</p></details>
+::::
+<figure class="project-artwork"><a href="/content/images/software/pseudoscr.png" target="_blank" aria-label="Enlarge pseudoSCR project image"><img src="/content/images/software/pseudoscr.png" alt="pseudoSCR project image" width="320" height="240" decoding="async"/></a><figcaption><a href="/content/images/software/pseudoscr.png" target="_blank">Enlarge image ↗</a></figcaption></figure>
+:::::
+
+<!-- software-header:end -->
+
+## About the project
 
 This project proposes a deep learning approach for estimating the causal effect of treatment on non-fatal outcomes in the presence of dependent censoring and complex covariate relationships. Our three-stage approach involves:
 
@@ -18,7 +54,10 @@ This project proposes a deep learning approach for estimating the causal effect 
 2. Constructing jackknife pseudo-values that estimate pseudo-survival probabilities for the non-fatal event at fixed time points
 3. Fitting a deep neural network (S-learner) to estimate survival average causal effect of treatment
 
-::: {.software-links}
-- GitHub: <https://github.com/salernos/pseudoSCR>
-- Paper: <https://link.springer.com/article/10.1007/s40065-025-00501-7>
-:::
+<!-- software-metadata:start -->
+
+<details class="project-credits"><summary>Authors and contributors (2)</summary><ul><li><span><strong class="owner-name">Stephen Salerno</strong></span><span>Author · Maintainer · Copyright holder</span></li><li><span>Yi Li</span><span>Thesis advisor</span></li></ul></details>
+
+[All software →](/content/software.qmd){.return-link .no-external}
+
+<!-- software-metadata:end -->

@@ -1,127 +1,558 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
-      xmlns:media="http://search.yahoo.com/mrss/" 
-      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
-      xmlns:dc="http://purl.org/dc/elements/1.1/" 
-      version="2.0">
-<channel>
-<title>Stephen Salerno</title>
-<link>https://salernos.github.io/content/presentations/posters.html</link>
-<atom:link href="https://salernos.github.io/content/presentations/posters.xml" rel="self" type="application/rss+xml"/>
-<description>Personal website for Stephen Salerno, PhD</description>
-<image>
-<url>https://salernos.github.io/content/images/pic.jpg</url>
-<title>Stephen Salerno</title>
-<link>https://salernos.github.io/content/presentations/posters.html</link>
-</image>
-<generator>quarto-1.6.42</generator>
-<lastBuildDate>Tue, 28 Oct 2025 04:00:00 GMT</lastBuildDate>
-<item>
-  <title>scorcher</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Carrie Wright</dc:creator>
-  <dc:creator>Ava Hoffman</dc:creator>
-  <dc:creator>Awan Afiaz</dc:creator>
-  <dc:creator>Sean Kross</dc:creator>
-  <dc:creator>Barbara Lam</dc:creator>
-  <dc:creator>Xiaoyu Qu</dc:creator>
-  <dc:creator>Min Fang</dc:creator>
-  <dc:creator>Jeffrey T. Leek</dc:creator>
-  <link>https://salernos.github.io/content/presentations/posters/2025.10.28-Sloan/</link>
-  <description><![CDATA[ 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Stephen Salerno</title>
+    <link>https://salernos.github.io/content/presentations/posters.html</link>
+    <atom:link href="https://salernos.github.io/content/presentations/posters.xml" rel="self" type="application/rss+xml"/>
+    <description>Research posters by Stephen Salerno and collaborators presented at conferences and symposia.</description>
+    <image>
+      <url>https://salernos.github.io/content/images/portrait-1280.jpg</url>
+      <title>Stephen Salerno</title>
+      <link>https://salernos.github.io/content/presentations/posters.html</link>
+    </image>
+    <generator>quarto-1.9.38</generator>
+    <lastBuildDate>Tue, 28 Oct 2025 05:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Multimodal Deep Learning for Pulmonary Embolism Screening Using Chest X-Ray and Electrocardiogram Data</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Awan Afiaz</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Somin Mindy Lee</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Asher Mendelson</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Barret Rush</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Matthew Samuel</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Max Tang</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Takeshi Tohyama</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jennifer Ziegler</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Leo Anthony Celi</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jeffrey T. Leek</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Barbara Lam</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/afiaz2026thsnea/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2025.10.28-Sloan.pdf" src="./2025.10.28-Sloan.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-date">
+Mar 2026
+</p>
+<p><a href="../../../../content/presentations/posters/afiaz2026thsnea/afiaz2026thsnea.pdf" class="action-link" target="_blank">View poster ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview poster · PDF
+</summary>
+<iframe title="Multimodal Deep Learning for Pulmonary Embolism Screening Using Chest X-Ray and Electrocardiogram Data" data-pdf-src="/content/presentations/posters/afiaz2026thsnea/afiaz2026thsnea.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Machine Learning</category>
-  <category>R</category>
-  <category>Torch</category>
-  <guid>https://salernos.github.io/content/presentations/posters/2025.10.28-Sloan/</guid>
-  <pubDate>Tue, 28 Oct 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/posters/2025.10.28-Sloan/img.png" medium="image" type="image/png" height="86" width="144"/>
-</item>
-<item>
-  <title>Inference with Predicted Data</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Jiacheng Miao</dc:creator>
-  <dc:creator>Awan Afiaz</dc:creator>
-  <dc:creator>Kentaro Hoffman</dc:creator>
-  <dc:creator>Jesse Gronsbell</dc:creator>
-  <dc:creator>Jianhui Gao</dc:creator>
-  <dc:creator>David Cheng</dc:creator>
-  <dc:creator>Anna Neufeld</dc:creator>
-  <dc:creator>Qiongshi Lu</dc:creator>
-  <dc:creator>Tyler H. McCormick</dc:creator>
-  <dc:creator>Jeffrey T. Leek</dc:creator>
-  <link>https://salernos.github.io/content/presentations/posters/2025.06.24-GBCC/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Poster</category>
+      <guid>https://salernos.github.io/content/presentations/posters/afiaz2026thsnea/</guid>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/posters/afiaz2026thsnea/img.png" medium="image" type="image/png" height="81" width="144"/>
+      <dc:date xmlns:dc="http://purl.org/dc/elements/1.1/">2026-03</dc:date>
+    </item>
+    <item>
+      <title>scorcher: Democratizing AI/ML for Precision Oncology</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Carrie Wright</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ava Hoffman</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Awan Afiaz</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Sean Kross</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Barbara Lam</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xiaoyu Qu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Min Fang</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jeffrey T. Leek</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/2025-10-28_Sloan/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2025.06.24-GBCC.pdf" src="./2025.06.24-GBCC.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/posters/2025-10-28_Sloan/2025-10-28_Sloan.pdf" class="action-link" target="_blank">View poster ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview poster · PDF
+</summary>
+<iframe title="scorcher: Democratizing AI/ML for Precision Oncology" data-pdf-src="/content/presentations/posters/2025-10-28_Sloan/2025-10-28_Sloan.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Inference with Predicted Data</category>
-  <category>Machine Learning</category>
-  <category>R</category>
-  <guid>https://salernos.github.io/content/presentations/posters/2025.06.24-GBCC/</guid>
-  <pubDate>Tue, 24 Jun 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/posters/2025.06.24-GBCC/img.png" medium="image" type="image/png" height="144" width="144"/>
-</item>
-<item>
-  <title>A New Deep Learning Approach</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Yi Li</dc:creator>
-  <link>https://salernos.github.io/content/presentations/posters/2022.06.07-StJude/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Machine Learning</category>
+      <category>R</category>
+      <category>Torch</category>
+      <guid>https://salernos.github.io/content/presentations/posters/2025-10-28_Sloan/</guid>
+      <pubDate>Tue, 28 Oct 2025 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/posters/2025-10-28_Sloan/img.png" medium="image" type="image/png" height="86" width="144"/>
+    </item>
+    <item>
+      <title>Inference with Predicted Data</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jiacheng Miao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Awan Afiaz</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kentaro Hoffman</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jesse Gronsbell</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jianhui Gao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">David Cheng</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Anna Neufeld</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Qiongshi Lu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tyler H. McCormick</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jeffrey T. Leek</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/2025-06-24_GBCC/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2022.06.07-StJude.pdf" src="./2022.06.07-StJude.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/posters/2025-06-24_GBCC/2025-06-24_GBCC.pdf" class="action-link" target="_blank">View poster ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview poster · PDF
+</summary>
+<iframe title="Inference with Predicted Data" data-pdf-src="/content/presentations/posters/2025-06-24_GBCC/2025-06-24_GBCC.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <guid>https://salernos.github.io/content/presentations/posters/2022.06.07-StJude/</guid>
-  <pubDate>Tue, 07 Jun 2022 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/posters/2022.06.07-StJude/img.png" medium="image" type="image/png" height="132" width="144"/>
-</item>
-<item>
-  <title>A Bayesian Semi-Parametric Copula Factor Model</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Lili Zhao</dc:creator>
-  <dc:creator>Yi Li</dc:creator>
-  <link>https://salernos.github.io/content/presentations/posters/2019.03.24-ENAR/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Inference with Predicted Data</category>
+      <category>Machine Learning</category>
+      <category>R</category>
+      <guid>https://salernos.github.io/content/presentations/posters/2025-06-24_GBCC/</guid>
+      <pubDate>Tue, 24 Jun 2025 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/posters/2025-06-24_GBCC/img.png" medium="image" type="image/png" height="144" width="144"/>
+    </item>
+    <item>
+      <title>A New Deep Learning Approach for Predicting Survival Processes in the Presence of Semi-Competing Risks</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/2022-06-07_StJude/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2019.03.24-ENAR.pdf" src="./2019.03.24-ENAR.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/posters/2022-06-07_StJude/2022-06-07_StJude.pdf" class="action-link" target="_blank">View poster ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview poster · PDF
+</summary>
+<iframe title="A New Deep Learning Approach for Predicting Survival Processes in the Presence of Semi-Competing Risks" data-pdf-src="/content/presentations/posters/2022-06-07_StJude/2022-06-07_StJude.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Factor Model</category>
-  <category>Quality Measurement</category>
-  <guid>https://salernos.github.io/content/presentations/posters/2019.03.24-ENAR/</guid>
-  <pubDate>Sun, 24 Mar 2019 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/posters/2019.03.24-ENAR/img.png" medium="image" type="image/png" height="108" width="144"/>
-</item>
-</channel>
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <guid>https://salernos.github.io/content/presentations/posters/2022-06-07_StJude/</guid>
+      <pubDate>Tue, 07 Jun 2022 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/posters/2022-06-07_StJude/img.png" medium="image" type="image/png" height="132" width="144"/>
+    </item>
+    <item>
+      <title>Understanding the Tradeoffs between Travel Burden and Quality of Care for In-Center Hemodialysis Patients</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Garrett Gremel</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Claudia Dahlerus</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Karen Wisniewski</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lan Tong</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jordan Affholter</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Brandon Frye</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jingya Gao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Peisong Han</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Joseph Messana</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Richard Hirth</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/2020-01-07_ICHPS/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-materials-note">
+Materials for this presentation are not publicly available.
+</p>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Poster</category>
+      <guid>https://salernos.github.io/content/presentations/posters/2020-01-07_ICHPS/</guid>
+      <pubDate>Tue, 07 Jan 2020 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Impact of Missing Quality Measure Values on the Dialysis Facility Compare (DFC) Star Ratings</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Claudia Dahlerus</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Garrett Gremel</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Karen Wisniewski</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lan Tong</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Richard Hirth</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jordan Affholter</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ji Zhu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Elena Balovlenkov</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Joel Andress</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jesse Roach</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/salerno2019ah/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-date">
+Jun 2019
+</p>
+<p class="pub-meta presentation-materials-note">
+Materials for this presentation are not publicly available.
+</p>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Poster</category>
+      <guid>https://salernos.github.io/content/presentations/posters/salerno2019ah/</guid>
+      <dc:date xmlns:dc="http://purl.org/dc/elements/1.1/">2019-06</dc:date>
+    </item>
+    <item>
+      <title>A Bayesian Semi-Parametric Copula Factor Model for Estimating Composite Measures of Quality</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lili Zhao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/2019-03-24_ENAR/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/posters/2019-03-24_ENAR/2019-03-24_ENAR.pdf" class="action-link" target="_blank">View poster ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview poster · PDF
+</summary>
+<iframe title="A Bayesian Semi-Parametric Copula Factor Model for Estimating Composite Measures of Quality" data-pdf-src="/content/presentations/posters/2019-03-24_ENAR/2019-03-24_ENAR.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Factor Model</category>
+      <category>Quality Measurement</category>
+      <guid>https://salernos.github.io/content/presentations/posters/2019-03-24_ENAR/</guid>
+      <pubDate>Sun, 24 Mar 2019 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/posters/2019-03-24_ENAR/img.png" medium="image" type="image/png" height="108" width="144"/>
+    </item>
+    <item>
+      <title>Can Dialysis Facility Compare (DFC) Star Ratings Inform Patient Choice of Dialysis Facility? Geographic Co-Location of Facilities by Star Rating Category</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Garrett Gremel</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Richard Hirth</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ji Zhu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Claudia Dahlerus</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lan Tong</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Karen Wisniewski</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Joseph Messana</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/salerno2018asn/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-date">
+Oct 2018
+</p>
+<p class="pub-meta presentation-materials-note">
+Materials for this presentation are not publicly available.
+</p>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Poster</category>
+      <guid>https://salernos.github.io/content/presentations/posters/salerno2018asn/</guid>
+      <dc:date xmlns:dc="http://purl.org/dc/elements/1.1/">2018-10</dc:date>
+    </item>
+    <item>
+      <title>Evaluating National Trends in Outcomes after Implementation of a Star Rating System: Results from Dialysis Facility Compare</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Claudia Dahlerus</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Joseph Messana</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Karen Wisniewski</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lan Tong</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Richard Hirth</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jordan Affholter</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Garrett Gremel</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">YiFan Wu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ji Zhu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Elena Balovlenkov</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Joel Andress</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/salerno2018ah/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-date">
+Jun 2018
+</p>
+<p class="pub-meta presentation-materials-note">
+Materials for this presentation are not publicly available.
+</p>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Poster</category>
+      <guid>https://salernos.github.io/content/presentations/posters/salerno2018ah/</guid>
+      <dc:date xmlns:dc="http://purl.org/dc/elements/1.1/">2018-06</dc:date>
+    </item>
+    <item>
+      <title>Comparing Original and Updated Dialysis Facility Compare (DFC) Star Ratings</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Christopher Harvey</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Claudia Dahlerus</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Joseph Messana</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ji Zhu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Richard Hirth</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Cindy Liao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jordan Affholter</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Natalie Scholz</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Karen Wisniewski</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Elena Balovlenkov</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Joel Andress</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/posters/harvey2016asn/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-date">
+Nov 2016
+</p>
+<p class="pub-meta presentation-materials-note">
+Materials for this presentation are not publicly available.
+</p>
+<p><a href="../../../../content/presentations/posters.html" class="return-link no-external">All posters →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Poster</category>
+      <guid>https://salernos.github.io/content/presentations/posters/harvey2016asn/</guid>
+      <dc:date xmlns:dc="http://purl.org/dc/elements/1.1/">2016-11</dc:date>
+    </item>
+  </channel>
 </rss>

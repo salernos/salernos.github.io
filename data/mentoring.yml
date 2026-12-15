@@ -1,0 +1,145 @@
+schema_version: 1
+records:
+- id: mentoring-odalis-hernandez
+  trainee_name: Odalis Hernandez
+  institution: org-wustl
+  school: Bursky School of Public Health
+  training_level: doctoral
+  program: PhD in Public Health
+  start_date: 2026-11
+  end_date: ~
+  status: current
+  relationship: formal
+  public_cv: yes
+  roles:
+  - type: dissertation-committee
+    formal_appointment: yes
+    status: current
+  - type: qualifying-exam-committee
+    formal_appointment: yes
+    status: ~
+    end_date: ~
+  research_focus: Health insurance coverage, access to care, and potentially avoidable
+    emergency department utilization.
+  description: Investigation of relationships between health insurance coverage, realized
+    access to health care, and subsequent health care utilization, with particular
+    emphasis on high-cost and potentially avoidable emergency department visits. The
+    research considers the measurement of access to care, classification of emergency
+    department utilization, and statistical approaches for evaluating associations
+    between insurance coverage, access, and utilization outcomes.
+  mentoring_responsibilities:
+  - Doctoral qualifying examination committee participation
+  - Dissertation committee participation
+  - Statistical methodology and research design
+  - Measurement and operationalization of health insurance and access to care
+  - Methodological guidance for health care utilization research
+  - Review of proposed statistical analyses
+  completion_date: ~
+  current_position: ~
+  research_focus_compact: Health insurance, access to care, and emergency department
+    utilization.
+- id: mentoring-campbell-pallera
+  trainee_name: Campbell Pallera
+  institution: org-wustl
+  training_level: undergraduate
+  program: Mathematics
+  planned_minor: Public Health
+  start_date: 2026-10
+  end_date: ~
+  status: current
+  relationship: ~
+  public_cv: yes
+  roles:
+  - type: undergraduate-research-supervisor
+  research_credit:
+    status: pending
+    proposed_course: PUBHLTHSOC 2910
+  research_focus: Generalizability and subgroup performance of artificial intelligence
+    models for mammographic breast cancer screening and risk prediction.
+  description: Investigation of the generalizability, transferability, and reliability
+    of artificial intelligence models for mammographic breast cancer screening and
+    risk prediction. The research examines variation in predictive performance across
+    patient populations, imaging equipment, imaging views, breast density, and clinical
+    characteristics, with an emphasis on methodological approaches for evaluating
+    subgroup performance and model applicability.
+  mentoring_responsibilities:
+  - Structured literature review and evidence synthesis
+  - Research question development
+  - Statistical programming in R and Python
+  - Machine learning and biomedical imaging
+  - Model evaluation and generalizability
+  - Reproducible research practices
+  - Manuscript development
+  completion_date: ~
+  current_position: ~
+  research_focus_compact: Generalizability of AI models for mammographic breast cancer
+    screening.
+- id: mentoring-bella-dai
+  trainee_name: Jinglan (Bella) Dai
+  preferred_name: Bella Dai
+  institution: org-wustl
+  training_level: undergraduate
+  program: Statistics and Economics
+  program_structure: double-major
+  start_date: 2026-09
+  end_date: ~
+  status: current
+  relationship: ~
+  public_cv: yes
+  roles:
+  - type: undergraduate-research-supervisor
+  research_credit:
+    status: pending
+  research_focus: Conformal prediction and uncertainty quantification for semi-competing
+    risks and correlated survival outcomes.
+  description: Development of conformal prediction methods for correlated and censored
+    time-to-event outcomes, with particular emphasis on semi-competing risks and illness–death
+    processes. The research focuses on quantifying uncertainty in predicted event
+    trajectories while accounting for dependencies between event times, censoring,
+    and partially observed event histories.
+  mentoring_responsibilities:
+  - Statistical methodology and survival analysis
+  - Literature review and research question development
+  - Conformal prediction and uncertainty quantification
+  - Simulation study design
+  - Reproducible statistical programming
+  - Manuscript development
+  completion_date: ~
+  current_position: ~
+  research_focus_compact: Conformal prediction for semi-competing risks.
+- id: mentoring-mary-cox
+  trainee_name: Mary Cox
+  institution: org-wustl
+  training_level: doctoral
+  program: PhD in Social Psychology
+  start_date: 2026-09
+  end_date: ~
+  status: current
+  relationship: ~
+  public_cv: yes
+  roles:
+  - type: research-mentor
+  - type: fellowship-co-sponsor
+    mechanism: NIH F31
+    application_status: submitted
+    award_status: ~
+  research_focus: Computational and longitudinal analysis of conversational AI use,
+    loneliness, and social connectedness among older adults.
+  description: Investigation of associations between conversational artificial intelligence
+    use, loneliness, social connectedness, and emotional well-being among older adults.
+    The proposed research combines ecological momentary assessment with computational
+    analysis of conversational transcripts to characterize patterns of AI use and
+    examine their relationships with social and emotional outcomes over time.
+  mentoring_responsibilities:
+  - Quantitative research design
+  - Longitudinal analysis of ecological momentary assessment data
+  - Computational analysis of conversational transcripts
+  - Supervised text classification
+  - Validation of machine-generated measures
+  - Statistical inference with predicted data
+  - Reproducible computational workflows
+  - Methodological training and fellowship development
+  completion_date: ~
+  current_position: ~
+  research_focus_compact: Conversational AI, loneliness, and social connectedness
+    among older adults.

@@ -1,0 +1,30 @@
+# Workshop projects, separate from individual deliveries in presentations.bib.
+# A coming-soon project has no public website link until one is available.
+schema_version: 1
+records:
+  - id: ipd
+    title: Inference with Predicted Data
+    description: Methods and applications for statistical inference with machine-learning predictions.
+    status: available
+    website_url: https://salernos.github.io/ipd-workshop/
+    repository_url: https://github.com/salernos/ipd-workshop
+    image: /content/images/software/ipd.png
+    mark: null
+
+  - id: scorcher
+    title: scorcher
+    description: Deep learning in R with scorcher.
+    status: coming-soon
+    website_url: null
+    repository_url: null
+    image: /content/images/software/scorcher.png
+    mark: null
+
+  - id: high-dimensional-survival
+    title: High-Dimensional Survival Analysis
+    description: null
+    status: coming-soon
+    website_url: null
+    repository_url: null
+    image: null
+    mark: S(t)

@@ -1,0 +1,66 @@
+schema_version: 1
+records:
+- id: teaching-sas-umich-fall-2017-2019
+  title: Introduction to SAS Programming
+  activity_type: university-course
+  institution: org-umich
+  department: Department of Biostatistics
+  location: Ann Arbor, MI
+  start_date: '2017'
+  end_date: '2019'
+  date_label: Fall 2017, 2018, 2019
+  terms:
+  - Fall 2017
+  - Fall 2018
+  - Fall 2019
+  role: instructor
+  role_label: Graduate Student Instructor
+  status: completed
+  course_number: null
+  level: null
+  materials_url: null
+- id: teaching-biological-statistics-ii-cornell-2015
+  title: Biological Statistics II
+  activity_type: university-course
+  institution: org-cornell
+  department: Department of Biological Statistics and Computational Biology
+  location: Ithaca, NY
+  start_date: '2015'
+  end_date: '2015'
+  date_label: Spring 2015
+  term: Spring 2015
+  role: teaching-assistant
+  role_label: Undergraduate Teaching Assistant
+  status: completed
+  course_number: null
+  level: undergraduate
+  materials_url: null
+- id: teaching-statistics-tutor-cornell-2014
+  title: Introductory Statistics
+  activity_type: other-teaching
+  institution: org-cornell
+  department: Office of Academic Diversity Initiatives
+  location: Ithaca, NY
+  start_date: "2014-08"
+  end_date: "2016-05"
+  date_label: August 2014 - May 2016
+  role: tutor
+  role_label: Undergraduate Statistics Tutor
+  status: completed
+  course_number: null
+  level: undergraduate
+  materials_url: null
+
+# Fill-in example (replace values before uncommenting; see the root README.md).
+#   - id: teaching-example
+#     title: Replace with activity title
+#     activity_type: university-course
+#     institution: org-wustl
+#     course_number: null
+#     start_date: "2025-08"
+#     end_date: "2025-12"
+#     role: instructor
+#     level: null
+#     description: null
+#     materials_url: null
+#     status: completed
