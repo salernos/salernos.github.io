@@ -1,0 +1,40 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2026healthierfutures
+title: Responsible AI Use in Biomedical and Population Health Research
+author:
+- Stephen Salerno
+description: Healthier Futures Lab Lunch & Learn
+date: '2026-09-03'
+presentation-sort: '2026-09-03'
+presentation-year: 2026
+presentation-date: Sep 3, 2026
+categories:
+- Seminar
+editor: source
+aliases:
+- /content/presentations/talks/salerno2026healthierfutures/index.html
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2026-09-03_HealthierFutures/2026-09-03_HealthierFutures.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2026-09-03_HealthierFutures/2026-09-03_HealthierFutures.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Responsible AI Use in Biomedical and Population Health Research" data-pdf-src="/content/presentations/talks/2026-09-03_HealthierFutures/2026-09-03_HealthierFutures.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

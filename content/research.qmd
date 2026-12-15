@@ -1,0 +1,165 @@
+---
+title: Research
+description: Research by Stephen Salerno on statistical methods, artificial intelligence, and biomedical and population health.
+subtitle: My research connects statistical methods and AI/ML with the practical challenges of biomedical and population health research
+body-classes: research-page meta-description-only
+execute:
+  freeze: false
+page-layout: full
+format:
+  html:
+    lightbox:
+      match: auto
+      effect: none
+aliases:
+  - /pages/research.html
+---
+
+```{r}
+#| include: false
+previous <- getwd()
+setwd(Sys.getenv("QUARTO_PROJECT_DIR", unset = normalizePath("..")))
+source("scripts/site.R")
+research_store <- cv_read_store()
+setwd(previous)
+```
+
+<nav class="section-nav" aria-label="Research areas">
+<a class="no-external" href="#prediction">Prediction</a>
+<a class="no-external" href="#inference">Inference</a>
+<a class="no-external" href="#collaboration">Collaboration</a>
+<a class="no-external" href="#dissemination">Dissemination</a>
+</nav>
+
+::::: {.research-section}
+:::: {.research-feature}
+::: {.research-narrative}
+## Prediction
+
+### Deep Learning & Survival Analysis
+
+My work combines deep learning with statistical models for high-dimensional 
+biomedical data and correlated time-to-event outcomes. Applications include 
+oncology, chronic disease, and semi-competing risks, where a terminal event 
+can prevent observation of a non-terminal event.
+
+[SemiCompDNN →](software/semicompdnn.qmd) · [pseudoSCR →](software/pseudoscr.qmd)
+:::
+
+::: {.research-figure}
+![](/content/images/software/semicompdnn.png){.lightbox width="878" height="567" loading="lazy" fig-alt="SemiCompDNN architecture linking neural networks with semi-competing risk models"}
+
+[Neural expectation-maximization for semi-competing risks · Select to enlarge]{.research-caption}
+:::
+::::
+
+`r site_selected_work(c("salerno2026deep", "salerno2025pseudo"), research_store)`
+:::::
+
+::::: {.research-section}
+:::: {.research-feature}
+::: {.research-narrative}
+## Inference
+
+### Inference with Predicted Data
+
+Artificial intelligence and machine learning can help fill gaps in scientific 
+data by predicting outcomes that are expensive or difficult to measure. However, 
+treating predictions as observed measurements can lead to biased estimates and 
+misleading conclusions, even when the predictions are accurate.  I develop 
+statistical methods for drawing valid downstream inference with AI/ML-generated
+dataa. Explore [ipd](software/ipd.qmd) and our 
+[workshop materials](https://salernos.github.io/ipd-workshop/).
+
+### Causal Inference & Health Policy
+
+I am also interested in causal inference in complex sampling settings, 
+including methods for covariate balancing, survey weighting, and controlled 
+outcome differences. Explore [svycdiff](software/svycdiff.qmd).
+:::
+
+::: {.research-figure .inference-figures}
+![](/content/images/research/inference-estimation-prediction.png){.lightbox loading="lazy" fig-alt="A comparison of estimation from observed accounts and prediction from skeletal evidence, illustrated with rhinoceroses."}
+
+[Estimation and prediction · Select to enlarge]{.research-caption}
+
+![](/content/images/research/inference-predicted-data.svg){.lightbox loading="lazy" fig-alt="Labeled and unlabeled data with covariates, predictive features, predicted outcomes, and true outcomes available only for labeled observations."}
+
+[Labeled and unlabeled data · Select to enlarge]{.research-caption}
+:::
+::::
+
+`r site_selected_work(c("salerno2025ipd", "salerno2025whats"), research_store)`
+:::::
+
+::::: {.research-section .research-collaboration}
+:::: {.research-feature}
+::: {.research-narrative}
+## Collaboration
+
+### Biomedical AI & Public Health
+
+I apply AI/ML and statistical methods to biomedical and population health 
+research. My collaborative work includes clinical quality measures, public 
+reporting, and health policy in kidney disease and lung cancer.
+
+My ongoing collaboration with the Cancer AI Alliance and the Allen Institute 
+for AI focuses on real-world non-small cell lung cancer outcomes, responsible 
+use of AI-generated predictions, and reproducible research workflows.
+
+[CAIA and Community Collaborations →](good.qmd#cancer-ai-alliance-caia)
+:::
+
+::: {.research-support}
+`r site_selected_work(c("dekker2026enabling", "salerno2021evaluating"), research_store)`
+:::
+::::
+:::::
+
+::::: {.research-section .research-dissemination}
+:::: {.research-feature}
+::: {.research-narrative}
+## Dissemination
+
+### Open-Source Software & Reproducibility
+
+I develop open-source software and educational resources that make statistical 
+methods more usable and reproducible. These span inference with predicted data, 
+deep learning in R, and batch effect correction for `omics data.
+
+My educational work also includes the 
+[Data Science Collaborative](good.qmd#data-science-collaborative) and 
+[Open Case Studies](good.qmd#data-science-collaborative), which develop 
+open-source resources for learning data science through real-world scientific 
+questions.
+
+[Explore software I have contributed to →](software.qmd)
+
+[Democratizing AI: Scorcher project brings statistical tools to cancer researchers ↗](https://www.biostat.washington.edu/news/stories/democratizing-ai-scorcher-project-brings-statistical-tools-cancer-researchers)
+:::
+
+::: {.research-software}
+[![](/content/images/software/scorcher.png){width="500" height="500" loading="lazy" fig-alt="scorcher package"}](software/scorcher.qmd)
+[![](/content/images/software/ipd.png){width="500" height="500" loading="lazy" fig-alt="ipd package"}](software/ipd.qmd)
+[![](/content/images/software/svycdiff.png){width="500" height="500" loading="lazy" fig-alt="svycdiff package"}](software/svycdiff.qmd)
+:::
+::::
+
+::: {.research-resource-index}
+### Writing, Presentations, & Teaching {#writing-presentations}
+
+::: {.research-resource-links}
+[Publications →](research/publications.qmd)
+
+[Conference Papers →](research/conference.qmd)
+
+[Editorials →](research/editorials.qmd)
+
+[Talks →](presentations/talks.qmd)
+
+[Posters →](presentations/posters.qmd)
+
+[Workshops →](presentations/workshops.qmd)
+:::
+:::
+:::::

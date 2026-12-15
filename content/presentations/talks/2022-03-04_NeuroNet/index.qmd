@@ -1,0 +1,42 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/talks/2022.03.04-NeuroNet/index.html
+- /pages/presentations/talks/2022.03.04-NeuroNet/index.html
+presentation-id: salerno2022neuronet
+title: Introduction to R and RStudio
+author:
+- Stephen Salerno
+description: NeuroNetwork for Emerging Therapies (NeuroNet) at Michigan Medicine
+date: '2022-03-04'
+presentation-sort: '2022-03-04'
+presentation-year: 2022
+presentation-date: Mar 4, 2022
+categories:
+- Data Science Education
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2022-03-04_NeuroNet/2022-03-04_NeuroNet.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2022-03-04_NeuroNet/2022-03-04_NeuroNet.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Introduction to R and RStudio" data-pdf-src="/content/presentations/talks/2022-03-04_NeuroNet/2022-03-04_NeuroNet.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

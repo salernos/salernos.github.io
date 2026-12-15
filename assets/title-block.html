@@ -1,0 +1,44 @@
+<header id="title-block-header" class="quarto-title-block default">
+$if(parent-url)$
+<nav class="page-breadcrumb" aria-label="Breadcrumb"><a class="no-external" href="$parent-url$">$parent-title$</a><span aria-hidden="true"> / </span><span aria-current="page">$breadcrumb-label$</span></nav>
+$endif$
+<div class="quarto-title">
+$if(eyebrow)$
+<p class="eyebrow page-eyebrow">$eyebrow$</p>
+$endif$
+$if(title)$
+<h1 class="title">$title$</h1>
+$endif$
+$if(subtitle)$
+<p class="subtitle lead">$subtitle$</p>
+$endif$
+$if(software-id)$
+$elseif(categories)$
+  $if(quarto-template-params.title-block-categories)$
+<div class="quarto-categories">
+  $for(categories)$
+  <div class="quarto-category">$categories$</div>
+  $endfor$
+</div>
+  $endif$
+$endif$
+</div>
+
+$if(software-id)$
+$elseif(hide-description)$
+$elseif(description)$
+<div>
+  <div class="description">
+    $description$
+  </div>
+</div>
+$endif$
+
+$if(software-id)$
+$elseif(presentation-id)$
+<div class="presentation-byline"><div><span class="eyebrow">Authors</span><div class="author-list">$author-html$</div></div><div><span class="eyebrow">Presented</span><div>$presentation-date$</div></div></div>
+$else$
+$title-metadata.html()$
+$endif$
+
+</header>

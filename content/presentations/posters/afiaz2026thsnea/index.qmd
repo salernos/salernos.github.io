@@ -1,0 +1,54 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: afiaz2026thsnea
+title: Multimodal Deep Learning for Pulmonary Embolism Screening Using Chest X-Ray
+  and Electrocardiogram Data
+author:
+- Awan Afiaz
+- Stephen Salerno
+- Somin Mindy Lee
+- Asher Mendelson
+- Barret Rush
+- Matthew Samuel
+- Max Tang
+- Takeshi Tohyama
+- Jennifer Ziegler
+- Leo Anthony Celi
+- Jeffrey T. Leek
+- Barbara Lam
+description: Thrombosis & Hemostasis Summit
+image: img.png
+presentation-sort: 2026-03
+presentation-year: 2026
+presentation-date: Mar 2026
+categories:
+- Poster
+editor: source
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Posters
+parent-url: /content/presentations/posters.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/posters/afiaz2026thsnea/afiaz2026thsnea.pdf
+materials-label: Poster · PDF
+author-html: Awan Afiaz, <strong class="owner-name">Stephen Salerno</strong>, Somin
+  Mindy Lee, Asher Mendelson, Barret Rush, Matthew Samuel, Max Tang, Takeshi Tohyama,
+  Jennifer Ziegler, Leo Anthony Celi, Jeffrey T. Leek, Barbara Lam
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+<p class="pub-meta presentation-date">Mar 2026</p>
+
+[View poster ↗](</content/presentations/posters/afiaz2026thsnea/afiaz2026thsnea.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview poster · PDF</summary><iframe title="Multimodal Deep Learning for Pulmonary Embolism Screening Using Chest X-Ray and Electrocardiogram Data" data-pdf-src="/content/presentations/posters/afiaz2026thsnea/afiaz2026thsnea.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All posters →](/content/presentations/posters.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

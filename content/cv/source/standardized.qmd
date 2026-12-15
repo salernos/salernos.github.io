@@ -1,0 +1,271 @@
+---
+params:
+  include_posters: true
+output-file: SSalerno_CV_Standardized.pdf
+format:
+  billryan-pdf:
+    fontsize: 10pt
+    geometry: [letterpaper, margin=0.5in, includefoot, footskip=0.3in]
+    include-in-header:
+      - text: \newcommand{\CVStandardized}{}
+      - cv-style.tex
+---
+
+```{r}
+full <- FALSE
+knitr::read_chunk("helpers.R")
+```
+
+```{r}
+#| ref.label: cv-records
+#| results: asis
+```
+
+# Education
+
+```{=latex}
+\begingroup
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+```
+
+```{r}
+#| results: asis
+#| tbl-colwidths: [8, 31, 10, 51]
+map_dfr(newest(records$education), function(r) tibble(
+  Date = substr(r$graduation_date, 1, 4), Major = link(r$field, r$field_url),
+  Degree = c("Doctor of Philosophy"="PhD", "Master of Science"="MS", "Bachelor of Science"="BS")[[r$degree]],
+  Institution = org(r$institution)
+)) |> knitr::kable(format = "pipe", align = "l",
+  col.names = c("**Date**", "**Major**", "**Degree**", "**Institution**"))
+```
+
+```{=latex}
+\endgroup
+```
+
+# Postdoctoral Training
+
+```{=latex}
+\begingroup
+\renewcommand{\textbf}[1]{#1}
+```
+
+```{r}
+#| vitae: {style: brief}
+training |> mutate(with = paste(with, sub(", Mentor:.*$", "", why), sep=". "))
+```
+
+```{=latex}
+\endgroup
+```
+
+# Academic Appointments and Professional Experience
+
+```{=latex}
+\begingroup
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+```
+
+```{r}
+#| results: asis
+#| tbl-colwidths: [18, 20, 34, 28]
+appointments |> mutate(title = dplyr::recode(title,
+    `Assistant Professor (tenure track)` = "Assistant Professor",
+    `Graduate Student Research Assistant` = "Research Assistant",
+    `Undergraduate Research Assistant` = "Research Assistant")) |>
+  select(Dates = when, Title = title, `Department/School` = affiliation,
+  Institution = institution) |> knitr::kable(format = "pipe", align = "l",
+    col.names = c("**Dates**", "**Title**", "**Department/School**", "**Institution**"))
+```
+
+```{=latex}
+\endgroup
+```
+
+# Major Research Interests
+
+`r p$research_interests`
+
+# Honors and Distinctions
+
+```{=latex}
+\begingroup
+\renewcommand{\textbf}[1]{#1}
+```
+
+```{r}
+#| vitae: {style: brief}
+honors
+```
+
+```{=latex}
+\endgroup
+```
+
+# Professional Societies
+
+```{=latex}
+\begingroup
+\renewcommand{\textbf}[1]{#1}
+```
+
+```{r}
+#| vitae: {style: brief}
+service |> filter(type %in% c("membership", "professional-society-membership"))
+```
+
+```{=latex}
+\endgroup
+```
+
+# Professional and Institutional Service
+
+## Institutional and Community Service
+
+```{r}
+#| vitae: {style: brief}
+service |> filter(type %in% c("departmental", "school", "university", "leadership", "community", "public-service", "other"))
+```
+
+## Scientific Service
+
+```{r}
+#| vitae: {style: brief}
+service |> filter(type == "editorial") |> mutate(when = sub("-$", "-present", when))
+```
+
+```{=latex}
+\datedline{\textbf{Conference Session Organizer}: ISI World Statistics Congress (2027); Lifetime Data Science Conference (2023, two sessions).}{2023, 2027}
+```
+
+## Journal Review
+
+Ad hoc manuscript reviewer: `r journal_text`.
+
+# Funding Information
+
+```{r}
+#| results: asis
+#| ref.label: cv-funding
+```
+
+# Teaching and Training
+
+## `r org("org-umich", FALSE)`
+
+```{r}
+#| vitae: {style: brief}
+teaching |> filter(institution == "org-umich") |>
+  select(when, what = with, with = what, why) |>
+  mutate(with = paste0("*", with, "*", ifelse(nzchar(why), paste0(". ", why), "")))
+```
+
+## `r org("org-cornell", FALSE)`
+
+```{r}
+#| vitae: {style: brief}
+teaching |> filter(institution == "org-cornell") |>
+  select(when, what = with, with = what, why) |>
+  mutate(with = paste0("*", with, "*", ifelse(nzchar(why), paste0(". ", why), "")))
+```
+
+## Continuing Education and Short Courses
+
+```{=latex}
+\begin{refsection}
+\nocite{*}
+\printbibliography[heading=none,keyword=workshop]
+\end{refsection}
+```
+
+# Advisory and Supervisory Responsibilities
+
+## Doctoral Dissertation and Examination Committees
+
+```{r}
+#| vitae: {style: brief}
+mentoring |> filter(category == "committees")
+```
+
+## Doctoral Research Mentoring
+
+```{r}
+#| vitae: {style: brief}
+mentoring |> filter(category == "doctoral")
+```
+
+## Undergraduate Research Mentoring
+
+```{r}
+#| vitae: {style: brief}
+mentoring |> filter(category == "undergraduate")
+```
+
+# Conference Presentations and Lectures
+
+```{=latex}
+\begin{refsection}
+\nocite{*}
+```
+
+```{=latex}
+\printbibliography[heading=none,filter=lectures]
+```
+
+```{=latex}
+\end{refsection}
+```
+
+# Publications
+
+*\* Authors contributed equally.*
+
+```{=latex}
+\begin{refsection}
+\nocite{*}
+```
+
+## Peer-Reviewed Journal Articles
+
+### Original Research
+
+```{=latex}
+\printbibliography[heading=none,keyword=original-research]
+```
+
+### Reviews, Case Reports, and Other Articles
+
+```{=latex}
+\printbibliography[heading=none,keyword=other-peer-reviewed]
+```
+
+## Peer-Reviewed Conference Papers
+
+```{=latex}
+\printbibliography[heading=none,keyword=peer-reviewed-conference]
+```
+
+## Educational Materials
+
+```{=latex}
+\printbibliography[heading=none,keyword=educational-materials]
+```
+
+## Non-Peer-Reviewed Publications
+
+```{=latex}
+\printbibliography[heading=none,keyword=non-peer-reviewed]
+```
+
+```{=latex}
+\end{refsection}
+```
+
+## Software
+
+```{r}
+#| results: asis
+#| ref.label: cv-software
+```

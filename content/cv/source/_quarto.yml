@@ -1,0 +1,18 @@
+project:
+  type: default
+  output-dir: ../_build
+  render: [full.qmd, standardized.qmd]
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: false
+format:
+  billryan-pdf:
+    papersize: letter
+    geometry: [letterpaper]
+    keep-tex: true
+    latex-auto-install: false
+    include-in-header: cv-style.tex
+    include-before-body:
+      text: '{\ifdefined\CVStandardized\else\centering\small Prepared \today\par\fi}'

@@ -1,0 +1,160 @@
+schema_version: 1
+records:
+
+#=== TEMPLATE ==================================================================
+
+# Fill-in example (replace values before uncommenting; see the root README.md).
+#   - id: grant-example
+#     title: Replace with public project title
+#     funding_agency: Replace with public funding agency
+#     funding_mechanism: null
+#     grant_number: null
+#     institution: org-wustl
+#     start_date: 2025
+#     end_date: 2027
+#     participation_end_date: null
+#     status: active
+#     role: Co-I
+#     project_pi: null
+#     total_award_amount: null
+#     aim_short: null
+#     description: null
+
+#=== ACTIVE GRANTS =============================================================
+
+- id: grant-rapid-r61da063683
+  title: |
+    Reducing Addiction through Prevention Infrastructure Development (RAPID)
+  funding_agency: |
+    National Institutes of Health (NIH), 
+    National Institute on Drug Abuse (NIDA)
+  funding_mechanism: R61
+  grant_number: R61DA063683
+  start_date: 2025-09
+  end_date: 2027-08
+  status: active
+  role: key-personnel
+  project_pi: Eisman
+  institution: org-wustl
+  total_award_amount: 456000
+  description: |
+    This project aims to build sustainable infrastructure for multi-tiered 
+    substance use disorder prevention (SUD) in high schools, among youth 
+    experiencing elevated risk. The RAPID project will adapt and refine an 
+    implementation blueprint, focusing on partnerships, readiness, and resource 
+    access, and then rigorously evaluate its effectiveness and 
+    cost-effectiveness compared to standard technical assistance. Ultimately, 
+    the goal is to create a replicable model for schools nationwide to prevent
+    opioid and other SUDs.
+  aim_short: Adapt and evaluate implementation strategies for sustainable, multi-tiered
+    substance use disorder prevention in high schools, including their effectiveness
+    and cost-effectiveness.
+  award_status: active
+  transfer_initiated: 2026-09
+  funded_effort_start: 2026-11
+
+- id: grant-bio-ocs-r25gm160622
+  title: |
+    Enhancing Data Science Skills Through Bio-OCS - 
+    Biomedical Open Case Studies
+  funding_agency: |
+    National Institutes of Health (NIH), 
+    National Institute of General Medical Sciences (NIGMS)
+  funding_mechanism: R25
+  grant_number: R25GM160622
+  start_date: 2025-07
+  end_date: 2030-04
+  status: active
+  role: subaward-PI
+  project_pi: Wright (Contact), Hoffman
+  institution: org-wustl
+  total_award_amount: 2534658
+  description: |
+    This project aims to address the professional development gap in biomedical 
+    research by creating Biomedical Open Case Studies (Bio-OCS), a series of 
+    free, interactive case studies that teach researchers how to analyze real 
+    biomedical data using modern computational methods. The project targets a 
+    widespread lack of data science training, particularly in under-resourced 
+    institutions, by offering hands-on workshops and in-person "Case-A-Thons" 
+    to reinforce key skills like reproducibility, version control, and software 
+    portability. To enhance learning, the program will also provide 
+    supplementary materials such as videos, games, and puzzles, making complex 
+    topics more accessible. The project has four key aims: (1) expand an 
+    existing Open Case Studies (OCS) project to include emerging biomedical 
+    topics like AI and single-cell transcriptomics, (2) increase engagement 
+    through online workshops and community forums, (3) host annual in-person 
+    Case-A-Thons to further learning and foster collaboration, and (4) create 
+    reciprocal summits for instructors to adapt and teach Bio-OCS at their own 
+    institutions. Ultimately, this initiative will empower researchers across 
+    a broad spectrum to build flexible, responsible data science skills for 
+    biomedical research.
+  aim_short: Develop and disseminate reproducible, interactive biomedical data science
+    case studies and provide hands-on training through workshops, Case-A-Thons, and
+    instructor development.
+  award_status: active
+  subaward_amount: 105746
+  subaward_start_date: 2026-09-01
+  subaward_end_date: 2030-04-30
+  effort_percent: 10
+  subaward_budget_periods:
+  - start_date: 2026-09-01
+    end_date: 2027-04-30
+    total_award_amount: 19721
+    direct_costs: 18260
+
+#=== COMPLETED RESEARCH SUPPORT ================================================
+
+- id: grant-sloan-precision-oncology-2025
+  title: |
+    Scorcher: Democratizing AI/ML Workflows for Precision Oncology
+  funding_agency: Sloan Precision Oncology Institute
+  funding_mechanism: Technology Dissemination Award
+  grant_number: null
+  start_date: 2025-11
+  end_date: 2027-10
+  participation_end_date: 2026-06
+  status: past-support
+  role: co-PI
+  project_pi: Leek (Contact), Salerno
+  institution: org-fred-hutch
+  total_award_amount: 424706
+  description: |
+    Accelerating innovation in precision oncology requires broad access to 
+    artificial intelligence and machine learning (AI/ML). While AI/ML can 
+    transform cancer diagnostics, therapeutics, and care, it remains largely 
+    limited to a few technical experts working in silos, slowing progress and 
+    hindering equity and reproducibility. This project establishes a consortium 
+    model for AI/ML development,documentation, and dissemination. We will pilot 
+    scorcher, a low-code tool created by our co-leads that streamlines model 
+    building, evaluation, and sharing, with two physician-investigator 
+    champions. Guided by feedback and institutional needs, we will refine and 
+    scale scorcher through a workshop, short course, and online community. 
+    By uniting clinical, operational, and educational leaders, we aim to 
+    empower all researchers to integrate AI/ML into their work and foster a 
+    culture of continuous innovation in precision oncology.
+  aim_short: Develop and disseminate scorcher, a low-code deep-learning framework, through
+    collaborative development, clinical pilot projects, and educational workshops to
+    improve access to AI/ML methods in precision oncology.
+  award_status: active
+
+- id: grant-wrf-precision-oncology-2025
+  title: The Application of Deep Learning in Precision Oncology
+  funding_agency: Washington Research Foundation
+  funding_mechanism: Technology Commercialization Grant
+  grant_number: null
+  start_date: 2025-10
+  end_date: 2026-04
+  status: completed
+  role: key-personnel
+  project_pi: Qu (Contact), Fang
+  institution: org-fred-hutch
+  total_award_amount: 125000
+  description: |
+    Cytogenetics is a standard-of-care test for hematologic disorders and 
+    malignancies that is reimbursed by insurance. Our goal is to automate this 
+    gold-standard test with deep learning to improve quality, speed, and 
+    accessibility.
+  aim_short: Develop deep-learning methods to automate cytogenetic testing for hematologic
+    disorders and malignancies, improving testing quality, efficiency, and accessibility.
+  award_status: completed
+

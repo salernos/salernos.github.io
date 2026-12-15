@@ -1,28 +1,54 @@
 ---
 title: Workshops
-subtitle: |
-  Select workshops are given below. A full listing is available on my
-  **[CV](/content/CV.pdf)**.
+description: Workshops and teaching materials on modern statistical and computational methods.
+subtitle: Hands-on materials for learning modern statistical and computational methods.
+body-classes: workshops-page meta-description-only
+execute:
+  freeze: false
+format:
+  html:
+    anchor-sections: false
 listing:
-  sort: "date desc"
-  feed: true
-  categories: true
-  sort-ui: true
-  filter-ui: true
+  id: workshop-deliveries
+  template: ../../assets/presentations.ejs
+  template-params:
+    year-heading: 3
+  page-size: 1000
+  sort: "presentation-sort desc"
+  feed:
+    items: 1000
+  categories: false
+  sort-ui: false
+  filter-ui: false
   max-description-length: 200
-  fields: [image, title, description, categories]
+  fields: [date, title, subtitle, author, author-html, description, presentation-date, presentation-sort, presentation-year, materials-link, materials-label]
   contents:
-    - path: https://salernos.github.io/ipdworkshop/
-      title: "Inference with Predicted Data (IPD) Workshop"
-      date: 2025-06-07
-      categories:
-        - Inference with Predicted Data
-        - Machine Learning
-        - R
-      image: /content/images/workshops/ipdworkshop.png
-      description: |
-        In this workshop, we explore the consequences of inference with 
-        predicted data across several biomedical applications.
+    - workshops
 page-layout: full
 search: true
+aliases:
+  - /pages/presentations/workshops.html
 ---
+
+[View delivery history ↓](#workshop-history){.action-btn .no-external}
+
+## Workshop collection
+
+```{r}
+#| echo: false
+#| results: asis
+local({
+  previous <- getwd()
+  on.exit(setwd(previous))
+  setwd(Sys.getenv("QUARTO_PROJECT_DIR", unset = normalizePath("../..")))
+  source("scripts/site.R")
+  site_workshops()
+})
+```
+
+## Workshop history
+
+Individual deliveries, venues, dates, and materials. A full academic record is available on my [CV](/content/cv/SSalerno_CV_Standardized.pdf).
+
+::: {#workshop-deliveries}
+:::

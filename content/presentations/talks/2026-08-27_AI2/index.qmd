@@ -1,0 +1,43 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: flaxman2026ai2
+title: 'Amplified Inquiry: How Scientists Can Collaborate Effectively With AI'
+author:
+- Abraham Flaxman
+- Hoifung Poon
+- Stephen Salerno
+- Sasha Stanton
+- Kyle Travaglini
+description: Allen Institute for Artificial Intelligence
+date: '2026-08-27'
+presentation-sort: '2026-08-27'
+presentation-year: 2026
+presentation-date: Aug 27, 2026
+categories:
+- Seminar
+editor: source
+aliases:
+- /content/presentations/talks/flaxman2026ai2/index.html
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: https://www.youtube.com/watch?v=0QXt5Y84Y7Q
+materials-label: Recording
+author-html: Abraham Flaxman, Hoifung Poon, <strong class="owner-name">Stephen Salerno</strong>,
+  Sasha Stanton, Kyle Travaglini
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[Watch recording ↗](<https://www.youtube.com/watch?v=0QXt5Y84Y7Q>){.action-link target="_blank"}
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

@@ -1,61 +1,89 @@
 [
   {
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/content/presentations/talks.html",
+    "items": [
+      "/content/presentations/talks/2026-09-15_I2DB/index.html",
+      "/content/presentations/talks/2026-09-14_CancerPrevention/index.html",
+      "/content/presentations/talks/2026-09-03_HealthierFutures/index.html",
+      "/content/presentations/talks/2026-08-27_AI2/index.html",
+      "/content/presentations/talks/2026-07-17_HPSS/index.html",
+      "/content/presentations/talks/2026-07-14_KPWHRI/index.html",
+      "/content/presentations/talks/2026-05-14_BEACON/index.html",
+      "/content/presentations/talks/2026-05-08_WHI/index.html",
+      "/content/presentations/talks/2026-04-01_WASHU/index.html",
+      "/content/presentations/talks/2026-03-16_ENAR/index.html",
+      "/content/presentations/talks/2026-01-28_AIDHI/index.html",
+      "/content/presentations/talks/2025-10-15_Wayne/index.html",
+      "/content/presentations/talks/2025-08-22_EcoSta/index.html",
+      "/content/presentations/talks/2025-06-26_GBCC/index.html",
+      "/content/presentations/talks/2025-05-30_LiDS/index.html",
+      "/content/presentations/talks/2025-02-14_AAAS/index.html",
+      "/content/presentations/talks/2024-12-16_CFE-CMStatistics/index.html",
+      "/content/presentations/talks/2024-08-04_JSM/index.html",
+      "/content/presentations/talks/2023-09-26_Etzioni/index.html",
+      "/content/presentations/talks/2023-08-03_JSM/index.html",
+      "/content/presentations/talks/2023-04-11_DaSL/index.html",
+      "/content/presentations/talks/2023-03-22_ENAR/index.html",
+      "/content/presentations/talks/2022-11-05_PSD/index.html",
+      "/content/presentations/talks/2022-10-21_NPC/index.html",
+      "/content/presentations/talks/2022-07-15_MIDAS/index.html",
+      "/content/presentations/talks/2022-06-21_MtSinai/index.html",
+      "/content/presentations/talks/2022-04-13_MiCHAMP/index.html",
+      "/content/presentations/talks/2022-03-29_ENAR/index.html",
+      "/content/presentations/talks/2022-03-04_NeuroNet/index.html",
+      "/content/presentations/talks/2021-10-14_NPC/index.html",
+      "/content/presentations/talks/2021-07-27_NxtGen/index.html",
+      "/content/presentations/talks/2021-02-26_D4PG/index.html",
+      "/content/presentations/talks/2020-08-06_JSM/index.html",
+      "/content/presentations/talks/2020-06-04_SDSS/index.html",
+      "/content/presentations/talks/salerno2020ashe/index.html",
+      "/content/presentations/talks/2020-03-19_ENAR/index.html",
+      "/content/presentations/talks/2018-09-16_D4DX/index.html",
+      "/content/presentations/talks/2018-03-14_MSKCC/index.html"
+    ]
+  },
+  {
+    "listing": "/content/presentations/posters.html",
+    "items": [
+      "/content/presentations/posters/afiaz2026thsnea/index.html",
+      "/content/presentations/posters/2025-10-28_Sloan/index.html",
+      "/content/presentations/posters/2025-06-24_GBCC/index.html",
+      "/content/presentations/posters/2022-06-07_StJude/index.html",
+      "/content/presentations/posters/2020-01-07_ICHPS/index.html",
+      "/content/presentations/posters/salerno2019ah/index.html",
+      "/content/presentations/posters/2019-03-24_ENAR/index.html",
+      "/content/presentations/posters/salerno2018asn/index.html",
+      "/content/presentations/posters/salerno2018ah/index.html",
+      "/content/presentations/posters/harvey2016asn/index.html"
+    ]
+  },
+  {
+    "listing": "/content/presentations/workshops.html",
+    "items": [
+      "/content/presentations/workshops/2026-08-28_NISS/index.html",
+      "/content/presentations/workshops/2026-03-17_ENAR/index.html",
+      "/content/presentations/workshops/2025-06-24_GBCC/index.html"
+    ]
+  },
+  {
     "listing": "/content/recipes.html",
     "items": [
       "/content/recipes/2025-12-15_Nanas-Cookies/2025-12-15_Nanas-Cookies.html"
     ]
   },
   {
-    "listing": "/content/presentations/talks.html",
-    "items": [
-      "/content/presentations/talks/2025.10.15-Wayne/index.html",
-      "/content/presentations/talks/2025.08.22-EcoSta/index.html",
-      "/content/presentations/talks/2025.06.26-GBCC/index.html",
-      "/content/presentations/talks/2025.05.30-LiDS/index.html",
-      "/content/presentations/talks/2025.02.14-AAAS/index.html",
-      "/content/presentations/talks/2024.12.16-CFE-CMStatistics/index.html",
-      "/content/presentations/talks/2024.08.04-JSM/index.html",
-      "/content/presentations/talks/2023.09.26-Etzioni/index.html",
-      "/content/presentations/talks/2023.08.03-JSM/index.html",
-      "/content/presentations/talks/2023.04.11-DaSL/index.html",
-      "/content/presentations/talks/2023.03.22-ENAR/index.html",
-      "/content/presentations/talks/2022.11.05-PSD/index.html",
-      "/content/presentations/talks/2022.07.15-Camp/index.html",
-      "/content/presentations/talks/2022.07.15-MIDAS/index.html",
-      "/content/presentations/talks/2022.06.21-MtSinai/index.html",
-      "/content/presentations/talks/2022.04.13-MiCHAMP/index.html",
-      "/content/presentations/talks/2022.03.29-ENAR/index.html",
-      "/content/presentations/talks/2022.03.04-NeuroNet/index.html",
-      "/content/presentations/talks/2021.07.27-NxtGen/index.html",
-      "/content/presentations/talks/2021.02.26-D4PG/index.html",
-      "/content/presentations/talks/2020.08.06-JSM/index.html",
-      "/content/presentations/talks/2020.06.04-SDSS/index.html",
-      "/content/presentations/talks/2020.03.19-ENAR/index.html",
-      "/content/presentations/talks/2018.03.14-MSKCC/index.html"
-    ]
-  },
-  {
-    "listing": "/content/presentations/posters.html",
-    "items": [
-      "/content/presentations/posters/2025.10.28-Sloan/index.html",
-      "/content/presentations/posters/2025.06.24-GBCC/index.html",
-      "/content/presentations/posters/2022.06.07-StJude/index.html",
-      "/content/presentations/posters/2019.03.24-ENAR/index.html"
-    ]
-  },
-  {
-    "listing": "/content/presentations/workshops.html",
-    "items": []
-  },
-  {
     "listing": "/content/software.html",
     "items": [
-      "/content/software/scorcher.html",
+      "/content/software/rrmix.html",
       "/content/software/semicompdnn.html",
-      "/content/software/svycdiff.html",
-      "/content/software/pseudoscr.html",
       "/content/software/ipd.html",
-      "/content/software/rrmix.html"
+      "/content/software/pseudoscr.html",
+      "/content/software/scorcher.html",
+      "/content/software/svycdiff.html"
     ]
   }
 ]

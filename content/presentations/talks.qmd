@@ -1,15 +1,22 @@
 ---
-title: Presentations
-subtitle: |
-  Select presentations are given below. A full listing is available on my
-  **[CV](/content/CV.pdf)**.
+title: Talks
+description: Talks and seminars by Stephen Salerno about statistics, artificial intelligence, and health research.
+body-classes: archive-page meta-description-only talks-page
 listing:
+  template: ../../assets/presentations.ejs
+  template-params:
+    browse-search: true
+  page-size: 1000
+  fields: [date, title, subtitle, author, author-html, description, image, presentation-id, presentation-date, presentation-sort, presentation-year, materials-link, materials-label]
   contents: "talks"
-  feed: true
-  sort: "date desc"
-  categories: true
-  sort-ui: true
-  filter-ui: true
+  feed:
+    items: 1000
+  sort: "presentation-sort desc"
+  categories: false
+  sort-ui: false
+  filter-ui: false
 page-layout: full
 search: true
+aliases:
+  - /pages/presentations/talks.html
 ---

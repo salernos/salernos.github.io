@@ -1,0 +1,44 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2025valid
+title: Valid Statistical Inference on AI/ML Predicted Outcomes
+author:
+- Stephen Salerno
+categories:
+- Inference with Predicted Data
+- Machine Learning
+- R
+description: AAAS 2025 Annual Meeting
+date: '2025-02-14'
+image: img.png
+editor: source
+aliases:
+- /pages/presentations/talks/2025.02.14-AAAS/index.html
+- /content/presentations/talks/2025.02.14-AAAS/index.html
+presentation-sort: '2025-02-14'
+presentation-year: 2025
+presentation-date: Feb 14, 2025
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2025-02-14_AAAS/2025-02-14_AAAS.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2025-02-14_AAAS/2025-02-14_AAAS.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Valid Statistical Inference on AI/ML Predicted Outcomes" data-pdf-src="/content/presentations/talks/2025-02-14_AAAS/2025-02-14_AAAS.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

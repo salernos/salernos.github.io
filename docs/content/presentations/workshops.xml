@@ -1,33 +1,144 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
-      xmlns:media="http://search.yahoo.com/mrss/" 
-      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
-      xmlns:dc="http://purl.org/dc/elements/1.1/" 
-      version="2.0">
-<channel>
-<title>Stephen Salerno</title>
-<link>https://salernos.github.io/content/presentations/workshops.html</link>
-<atom:link href="https://salernos.github.io/content/presentations/workshops.xml" rel="self" type="application/rss+xml"/>
-<description>Personal website for Stephen Salerno, PhD</description>
-<image>
-<url>https://salernos.github.io/content/images/pic.jpg</url>
-<title>Stephen Salerno</title>
-<link>https://salernos.github.io/content/presentations/workshops.html</link>
-</image>
-<generator>quarto-1.6.42</generator>
-<lastBuildDate>Sat, 07 Jun 2025 04:00:00 GMT</lastBuildDate>
-<item>
-  <title>Inference with Predicted Data (IPD) Workshop</title>
-  <link>https://salernos.github.io/</link>
-  <description>In this workshop, we explore the consequences of inference with
-predicted data across several biomedical applications.
-</description>
-  <category>Inference with Predicted Data</category>
-  <category>Machine Learning</category>
-  <category>R</category>
-  <guid>https://salernos.github.io/</guid>
-  <pubDate>Sat, 07 Jun 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/images/workshops/ipdworkshop.png" medium="image" type="image/png" height="144" width="144"/>
-</item>
-</channel>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Stephen Salerno</title>
+    <link>https://salernos.github.io/content/presentations/workshops.html</link>
+    <atom:link href="https://salernos.github.io/content/presentations/workshops.xml" rel="self" type="application/rss+xml"/>
+    <description>Workshops and teaching materials on modern statistical and computational methods.</description>
+    <image>
+      <url>https://salernos.github.io/content/images/portrait-1280.jpg</url>
+      <title>Stephen Salerno</title>
+      <link>https://salernos.github.io/content/presentations/workshops.html</link>
+    </image>
+    <generator>quarto-1.9.38</generator>
+    <lastBuildDate>Fri, 28 Aug 2026 05:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Prediction-Based Inference: Methods &amp; Applications</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jesse Gronsbell</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jianhui Gao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/workshops/2026-08-28_NISS/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="https://salernos.github.io/ipd-workshop/" class="action-link" target="_blank">Workshop materials ↗</a></p>
+<p><a href="https://github.com/salernos/ipd-workshop" class="action-link" target="_blank">GitHub repository ↗</a></p>
+<p><a href="../../../../content/presentations/workshops.html" class="return-link no-external">All workshops →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Workshop</category>
+      <guid>https://salernos.github.io/content/presentations/workshops/2026-08-28_NISS/</guid>
+      <pubDate>Fri, 28 Aug 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Prediction-Based Inference: Methods &amp; Applications</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jesse Gronsbell</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jianhui Gao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/workshops/2026-03-17_ENAR/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="https://salernos.github.io/ipd-workshop/" class="action-link" target="_blank">Workshop materials ↗</a></p>
+<p><a href="https://github.com/salernos/ipd-workshop" class="action-link" target="_blank">GitHub repository ↗</a></p>
+<p><a href="../../../../content/presentations/workshops.html" class="return-link no-external">All workshops →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Workshop</category>
+      <guid>https://salernos.github.io/content/presentations/workshops/2026-03-17_ENAR/</guid>
+      <pubDate>Tue, 17 Mar 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inference with Predicted Data</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jiacheng Miao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Awan Afiaz</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kentaro Hoffman</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jesse Gronsbell</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jianhui Gao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">David Cheng</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Anna Neufeld</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Qiongshi Lu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tyler H. McCormick</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jeffrey T. Leek</dc:creator>
+      <link>https://salernos.github.io/content/presentations/workshops/2025-06-24_GBCC/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="https://salernos.github.io/ipdworkshop/" class="action-link" target="_blank">Workshop materials ↗</a></p>
+<p><a href="https://github.com/salernos/ipdworkshop/" class="action-link" target="_blank">GitHub repository ↗</a></p>
+<p><a href="../../../../content/presentations/workshops.html" class="return-link no-external">All workshops →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Workshop</category>
+      <guid>https://salernos.github.io/content/presentations/workshops/2025-06-24_GBCC/</guid>
+      <pubDate>Tue, 24 Jun 2025 05:00:00 GMT</pubDate>
+    </item>
+  </channel>
 </rss>

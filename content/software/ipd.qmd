@@ -1,20 +1,62 @@
 ---
+# Generated metadata: edit data/software.yml; overview prose below stays editable.
 title: ipd
+aliases:
+- /pages/software/ipd.html
+image: /content/images/software/ipd.png
 description: Inference with Predicted Data
-date: 2025-01-07
+software-id: software-ipd
+version: 0.4.1
+software-date: Mar 11, 2026
+date: '2026-03-11'
 categories:
-  - R
-  - Inference with Predicted Data
-  - Machine Learning
-image: ../images/software/ipd.png
+- Inference with Predicted Data
+- Statistical Software
+repository_url: https://github.com/ipd-tools/ipd
+repository-label: GitHub
+documentation_url: https://ipd-tools.github.io/ipd/
+registry_url: https://cran.r-project.org/web/packages/ipd/index.html
+registry-label: CRAN
+software_doi_url: https://doi.org/10.32614/cran.package.ipd
+related_publication_url: https://doi.org/10.1093/bioinformatics/btaf055
+body-classes: software-detail-page
+parent-title: Software
+parent-url: /content/software.html
+breadcrumb-label: ipd
+
 ---
 
-### Overview
+<!-- software-header:start -->
+
+::::: {.project-masthead}
+:::: {.project-summary}
+Inference with Predicted Data
+
+<p class="project-release">v0.4.1 · Released Mar 11, 2026</p>
+
+::: {.project-resources}
+- [GitHub ↗](<https://github.com/ipd-tools/ipd>)
+- [Documentation ↗](<https://ipd-tools.github.io/ipd/>)
+- [CRAN ↗](<https://cran.r-project.org/web/packages/ipd/index.html>)
+- [Software DOI ↗](<https://doi.org/10.32614/cran.package.ipd>)
+- [Related paper ↗](<https://doi.org/10.1093/bioinformatics/btaf055>)
+:::
+
+<p class="project-topic-preview">Inference with Predicted Data · Statistical Software</p>
+::::
+<figure class="project-artwork"><a href="/content/images/software/ipd.png" target="_blank" aria-label="Enlarge ipd project image"><img src="/content/images/software/ipd.png" alt="ipd project image" width="320" height="240" decoding="async"/></a><figcaption><a href="/content/images/software/ipd.png" target="_blank">Enlarge image ↗</a></figcaption></figure>
+:::::
+
+<!-- software-header:end -->
+
+## About the project
 
 `ipd` is an open-source `R` software package for the downstream modeling of an outcome and its associated features where a potentially sizable portion of the outcome data has been imputed by an artificial intelligence or machine learning (AI/ML) prediction algorithm. The package implements several recent proposed methods for inference on predicted data (IPD) with a single, user-friendly wrapper function, `ipd`. The package also provides custom `print`, `summary`, `tidy`, `glance`, and `augment` methods to facilitate easy model inspection.
 
-::: {.software-links}
-- GitHub: <https://github.com/ipd-tools/ipd>
-- CRAN: <https://cran.r-project.org/web/packages/ipd/index.html>
-- Paper: <https://academic.oup.com/bioinformatics/article/41/2/btaf055/7997267>
-:::
+<!-- software-metadata:start -->
+
+<details class="project-credits"><summary>Authors and contributors (11)</summary><ul><li><span><strong class="owner-name">Stephen Salerno</strong></span><span>Author · Maintainer · Copyright holder</span></li><li><span>Jiacheng Miao</span><span>Author</span></li><li><span>Awan Afiaz</span><span>Author</span></li><li><span>Kentaro Hoffman</span><span>Author</span></li><li><span>Jesse Gronsbell</span><span>Author</span></li><li><span>Jianhui Gao</span><span>Author</span></li><li><span>David Cheng</span><span>Author</span></li><li><span>Anna Neufeld</span><span>Author</span></li><li><span>Qiongshi Lu</span><span>Author</span></li><li><span>Tyler H McCormick</span><span>Author</span></li><li><span>Jeffrey T Leek</span><span>Author</span></li></ul></details>
+
+[All software →](/content/software.qmd){.return-link .no-external}
+
+<!-- software-metadata:end -->

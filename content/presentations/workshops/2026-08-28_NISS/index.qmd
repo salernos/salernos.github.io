@@ -1,0 +1,42 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: gronsbell2026nissworkshop
+title: 'Prediction-Based Inference: Methods & Applications'
+author:
+- Jesse Gronsbell
+- Jianhui Gao
+- Stephen Salerno
+description: National Institute of Statistical Sciences
+presentation-sort: '2026-08-28'
+presentation-year: 2026
+presentation-date: Aug 28, 2026
+categories:
+- Workshop
+editor: source
+aliases:
+- /content/presentations/workshops/gronsbell2026nissworkshop/index.html
+date: '2026-08-28'
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Workshops
+parent-url: /content/presentations/workshops.html
+breadcrumb-label: Presentation
+materials-link: https://salernos.github.io/ipd-workshop/
+materials-label: Workshop materials
+author-html: Jesse Gronsbell, Jianhui Gao, <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[Workshop materials ↗](<https://salernos.github.io/ipd-workshop/>){.action-link target="_blank"}
+
+[GitHub repository ↗](<https://github.com/salernos/ipd-workshop>){.action-link target="_blank"}
+
+[All workshops →](/content/presentations/workshops.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

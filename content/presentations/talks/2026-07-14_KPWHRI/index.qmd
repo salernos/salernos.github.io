@@ -1,0 +1,40 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2026kpwhri
+title: Responsible AI Use in Biomedical and Population Health Research
+author:
+- Stephen Salerno
+description: Kaiser Permanente Washington Research Institute Seminar Series
+date: '2026-07-14'
+presentation-sort: '2026-07-14'
+presentation-year: 2026
+presentation-date: Jul 14, 2026
+categories:
+- Seminar
+editor: source
+aliases:
+- /content/presentations/talks/salerno2026kpwhri/index.html
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2026-07-14_KPWHRI/2026-07-14_KPWHRI.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2026-07-14_KPWHRI/2026-07-14_KPWHRI.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Responsible AI Use in Biomedical and Population Health Research" data-pdf-src="/content/presentations/talks/2026-07-14_KPWHRI/2026-07-14_KPWHRI.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

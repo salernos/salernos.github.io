@@ -1,0 +1,5 @@
+# Explicit public announcements that have their own dates. Publications,
+# presentations, and dated software releases are projected from their records.
+# Announcement dates are independent of software release dates.
+- software_id: software-scorcher
+  date: 2025-12-01

@@ -1,0 +1,43 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2026hpss
+title: What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys
+  for Health Disparities Research
+author:
+- Stephen Salerno
+description: 'American Statistical Association Survey Research Methods Section x Health
+  Policy Statistics Section Webinar: INTERSECTIONS - NHANES - Perspectives of Survey
+  Methodology and Health Policy'
+date: '2026-07-17'
+presentation-sort: '2026-07-17'
+presentation-year: 2026
+presentation-date: Jul 17, 2026
+categories:
+- Seminar
+editor: source
+aliases:
+- /content/presentations/talks/salerno2026hpss/index.html
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: https://salernos.github.io/2026-hpss-srms-webinar/#/title-slide
+materials-label: Web slides
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](<https://salernos.github.io/2026-hpss-srms-webinar/#/title-slide>){.action-link target="_blank"}
+
+[GitHub repository ↗](<https://github.com/salernos/2026-hpss-srms-webinar/>){.action-link target="_blank"}
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

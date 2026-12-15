@@ -1,0 +1,50 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2020ashe
+title: Understanding the Tradeoffs between Travel Burden and Quality of Care for In-Center
+  Hemodialysis Patients
+author:
+- Stephen Salerno
+- Garrett Gremel
+- Claudia Dahlerus
+- Karen Wisniewski
+- Lan Tong
+- Jordan Affholter
+- Brandon Frye
+- Jingya Gao
+- Peisong Han
+- Joseph Messana
+- Yi Li
+- Richard Hirth
+description: The Annual Conference of the American Society of Health Economists
+presentation-sort: 2020-06
+presentation-year: 2020
+presentation-date: Jun 2020
+categories:
+- Contributed talk
+editor: source
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-label: Details
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Garrett Gremel,
+  Claudia Dahlerus, Karen Wisniewski, Lan Tong, Jordan Affholter, Brandon Frye, Jingya
+  Gao, Peisong Han, Joseph Messana, Yi Li, Richard Hirth
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+<p class="pub-meta presentation-date">Jun 2020</p>
+
+<p class="pub-meta presentation-materials-note">Materials for this presentation are not publicly available.</p>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

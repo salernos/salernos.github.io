@@ -1,15 +1,23 @@
 ---
 title: Posters
-subtitle: | 
-  Select posters are given below. A full listing is available on my
-  **[CV](/content/CV.pdf)**.
+description: Research posters by Stephen Salerno and collaborators presented at conferences and symposia.
+body-classes: archive-page meta-description-only posters-page
 listing:
+  template: ../../assets/presentations.ejs
+  template-params:
+    poster-previews: true
+    browse-search: true
+  page-size: 1000
+  fields: [date, title, subtitle, author, author-html, description, image, presentation-date, presentation-sort, presentation-year, materials-link, materials-label]
   contents: "posters"
-  feed: true
-  sort: "date desc"
-  categories: true
-  sort-ui: true
-  filter-ui: true
+  feed:
+    items: 1000
+  sort: "presentation-sort desc"
+  categories: false
+  sort-ui: false
+  filter-ui: false
 page-layout: full
 search: true
+aliases:
+  - /pages/presentations/posters.html
 ---

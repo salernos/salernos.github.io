@@ -1,0 +1,46 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/talks/2022.04.13-MiCHAMP/index.html
+- /pages/presentations/talks/2022.04.13-MiCHAMP/index.html
+presentation-id: salerno2022michamp
+title: Use of Machine Learning and Michigan EHR Data to Assess the Prognostic Utility
+  of Radiomic Features in Predicting the Survival of Hospitalized Patient with COVID-19
+author:
+- Stephen Salerno
+- Yuming Sun
+description: MiCHAMP Seminar Series
+date: '2022-04-13'
+presentation-sort: '2022-04-13'
+presentation-year: 2022
+presentation-date: Apr 13, 2022
+categories:
+- Survival Analysis
+- Machine Learning
+- Imaging
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2022-04-13_MiCHAMP/2022-04-13_MiCHAMP.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Yuming Sun
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2022-04-13_MiCHAMP/2022-04-13_MiCHAMP.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Use of Machine Learning and Michigan EHR Data to Assess the Prognostic Utility of Radiomic Features in Predicting the Survival of Hospitalized Patient with COVID-19" data-pdf-src="/content/presentations/talks/2022-04-13_MiCHAMP/2022-04-13_MiCHAMP.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

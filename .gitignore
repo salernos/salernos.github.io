@@ -5,3 +5,31 @@
 
 /.quarto/
 .positai
+
+**/*.quarto_ipynb
+
+# Retired legacy path; keep local notes in /private/ instead.
+/data/unpublished.bib
+
+# Local research notes: excluded from Git and Quarto output.
+/private/
+
+# Retired legacy path; prevent accidental reintroduction.
+/data/submitted.bib
+
+# Generated review PDFs/reports and activity listing input stay local.
+/content/cv/_build/
+/content/activity/listing.yml
+/content/cv/source/build/
+/content/cv/source/_build/
+/content/cv/source/.quarto/
+/content/cv/source/*_files/
+/content/cv/source/full.tex
+/content/cv/source/standardized.tex
+/content/cv/source/resume.cls
+
+# Finder metadata.
+.DS_Store
+
+# Retired worksheets path; active academic YAML/BibTeX lives directly in data/.
+/content/cv/source/worksheets/

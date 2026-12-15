@@ -1,0 +1,44 @@
+schema_version: 1
+records:
+- id: education-phd-umich-2023
+  degree: Doctor of Philosophy
+  field: Biostatistics
+  institution: org-umich
+  school: Rackham Graduate School
+  location: Ann Arbor, MI
+  start_date: 2018-08
+  graduation_date: 2023-04
+  date_label: August 2018 - April 2023
+  advisor: Yi Li
+  thesis_title: Novel Deep Learning Approaches for Semi-Competing Risk Prediction
+  distinctions: []
+  field_url: https://sph.umich.edu/biostat/
+- id: education-ms-umich-2018
+  degree: Master of Science
+  field: Biostatistics
+  institution: org-umich
+  school: Rackham Graduate School
+  location: Ann Arbor, MI
+  start_date: 2016-08
+  graduation_date: 2018-04
+  date_label: August 2016 - April 2018
+  distinctions: []
+  field_url: https://sph.umich.edu/biostat/
+- id: education-bs-cornell-2016
+  degree: Bachelor of Science
+  field: Biometry and Statistics
+  institution: org-cornell
+  school: College of Agriculture and Life Sciences
+  location: Ithaca, NY
+  start_date: 2012-08
+  graduation_date: 2016-05
+  date_label: August 2012 - May 2016
+  minor: Health Policy
+  distinctions:
+  - magna cum laude
+  - Distinction in Research
+  advisor: Martin T. Wells
+  thesis_title: Batch Effect Correction and Standardization of Metabolomics Data in
+    the Absence of Internal Standards
+  field_url: https://bscb.cornell.edu/
+  minor_url: http://www.human.cornell.edu/pam/

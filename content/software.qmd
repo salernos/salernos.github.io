@@ -1,26 +1,23 @@
 ---
 title: "Software"
+description: Open-source software by Stephen Salerno and collaborators for statistical inference, machine learning, and biomedical research.
 page-layout: full
+body-classes: software-page meta-description-only
 toc: false
 search: true
 
 listing:
+  id: software-listing
   contents: "software/"
   feed: true
-  sort: "date desc"
-  categories: true
-  sort-ui: true
-  filter-ui: true
-  # fields: [title, description, categories, GitHub, CRAN, Paper, doi]
-  # image-align: left
-  grid-columns: 3
-  # card-style: default
-  # card-border: true
-  # card-padding: 1.0
+  sort: "title asc"
+  categories: false
+  sort-ui: false
+  filter-ui: [title, description, categories]
+  template: ../assets/software.ejs
+  fields: [image, title, description, categories, version, software-date, repository_url, documentation_url, registry_url, software_doi_url, related_publication_url, registry-label, repository-label]
+  page-size: 1000
+aliases:
+  - /pages/software.html
 ---
 
-::: {.software-intro}
-
-I build open-source tools at the intersection of statistics, machine learning, biomedicine, and public health. Below are packages, libraries, and tools I currently maintain or actively contribute to.
-
-:::

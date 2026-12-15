@@ -1,211 +1,118 @@
 ---
+pagetitle: Stephen Salerno's Personal Website
+description: Stephen Salerno is an Assistant Professor at Washington University in St. Louis, developing statistical methods for reliable AI in health.
+execute:
+  freeze: false
 toc: false
+page-layout: full
+body-classes: home-page
+aliases:
+  - /content/activity.html
+back-to-top-navigation: false
+repo-actions: false
+listing:
+  id: activity-list
+  contents:
+    - content/activity/listing.yml
+  template: assets/activity.ejs
+  sort: "date desc"
+  date-format: "MMM D, YYYY"
+  fields: [date, title, subtitle, description, activity-type, date-label, action-label, action-url]
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  max-items: 3
+  page-size: 3
 format:
   html:
-    sidebar: false
     anchor-sections: false
-execute: 
-  echo: false
-brand: _brand.yml
+    html-math-method: plain
 ---
 
-<!-- HERO SECTION -->
+```{r}
+#| include: false
+source("scripts/site.R")
+home_store <- cv_read_store()
+home_appointment <- Filter(function(r) identical(r$id, home_store$person$profile$current_appointment), home_store$records$appointments)[[1]]
+home_institution <- Filter(function(r) identical(r$id, home_appointment$institution), home_store$records$organizations)[[1]]
+```
 
-::: {.column-screen style="min-height: calc(100vh - 36px); display: flex; align-items: stretch; margin: 0; padding: 0;"}
-::: {.grid style="flex: 1; margin: 0; padding: 0; width: 100%; height: 100%; align-items: stretch;"}
+::: {.home-composition}
+::: {#intro .home-hero}
+::: {.home-hero-copy}
 
-::: {.g-col-12 .g-col-md-4 style="background-image: url('content/images/hero-pic.png'); background-size: cover; background-position: center; min-height: 320px;"}
+::: {.home-heading role="heading" aria-level="1"}
+Biostatistics, AI/ML, and Public Health
 :::
 
-::: {.g-col-12 .g-col-md-7 style="display: flex; flex-direction: column; justify-content: center; padding: 1.5rem 2rem;"}
-
-### Hello, my name is
-
-# Stephen Salerno
-
-I am a postdoctoral fellow in Biostatistics at the Fred Hutchinson Cancer Center, working with Jeff Leek. I received my PhD and MS in Biostatistics from the University of Michigan under the supervision of Yi Li, and a BS in Biometry and Statistics from Cornell University.  
-
-My research focuses on:
-
-- Statistical methods for drawing inference on AI/ML-generated data  
-- Deep learning for high-dimensional data and correlated survival endpoints  
-- Survival analysis for oncology and chronic disease  
-- Causal inference in settings of complex sampling
-
-I also work on clinical quality measure development, public reporting, and health policy, especially in kidney disease and lung cancer, and I am committed to building user-friendly software and contributing to data-for-good initiatives.
-
+::: {.home-appointment}
+`r home_appointment$title`<br>
+`r home_appointment$school`<br>
+`r gsub("St. Louis", "St.\u00a0Louis", home_institution$name, fixed = TRUE)`
 :::
 
-::: {.g-col-0 .g-col-md-1}
+::: {.home-introduction}
+I develop statistical and deep learning methods for trustworthy biomedical and 
+public health research, and open-source tools to make these methods accessible 
+and reproducible in practice
 :::
 
+[Explore my research <span aria-hidden="true">→</span>](content/research.qmd){.home-action}
+:::
+
+::: {.home-portrait}
+<picture>
+  <source type="image/webp" srcset="/content/images/portrait-640.webp 640w, /content/images/portrait-1280.webp 1280w" sizes="(max-width: 767px) 100vw, 55vw">
+  <img src="/content/images/pic.jpg" width="3000" height="2000" alt="Stephen Salerno" fetchpriority="high" decoding="async">
+</picture>
 :::
 :::
 
-<!--
+::: {.home-overview}
+::: {.home-research}
+## Research at a Glance
 
-
-<!-- RESEARCH AT A GLANCE --
-
-::: {.column-screen style="min-height: 80vh; display: flex; flex-direction: column; justify-content: center; background: #ffffff; text-align: center; margin: 0; padding: 3rem 1.5rem;"}
-
-# My Research At a Glance
-
-I think about the full pipeline: **learning from complex data, using predictions as inputs, and still doing valid statistical inference.**
-
+::: {.home-topics}
+  [
+    [
+      [Prediction]{.home-topic-title}
+      [Deep learning and statistical models for high-dimensional data and complex time-to-event outcomes.]{.home-topic-description}
+    ]{.home-topic-copy}
+    [↗]{.home-topic-arrow aria-hidden="true"}
+  ](/content/research.html#prediction){.home-topic}
+  [
+    [
+      [Inference]{.home-topic-title}
+      [Valid statistical inference with predicted data and complex samples.]{.home-topic-description}
+    ]{.home-topic-copy}
+    [↗]{.home-topic-arrow aria-hidden="true"}
+  ](/content/research.html#inference){.home-topic}
+  [
+    [
+      [Collaboration]{.home-topic-title}
+      [Biomedical AI, clinical research, and population health.]{.home-topic-description}
+    ]{.home-topic-copy}
+    [↗]{.home-topic-arrow aria-hidden="true"}
+  ](/content/research.html#collaboration){.home-topic}
+  [
+    [
+      [Dissemination]{.home-topic-title}
+      [Open-source statistical software, reproducible research, and accessible education.]{.home-topic-description}
+    ]{.home-topic-copy}
+    [↗]{.home-topic-arrow aria-hidden="true"}
+  ](/content/research.html#dissemination){.home-topic}
 :::
-
-<!-- RESEARCH OVERVIEW --
-
-::: {#research .column-screen style="padding: 3rem 1.5rem; max-width: 900px; margin: 0 auto;"}
-
-## Research Overview
-
-I currently focus on three main areas:
-
-* **Inference with Predicted Data**
-  Developing methods like PPI, PPI++, PSPA, and related frameworks to enable valid downstream inference when key variables are imputed or predicted by complex models (e.g., deep neural networks, random forests).
-
-* **Deep Learning and High-Dimensional Modeling**
-  Building and deploying deep learning models — often in R via <code>torch</code> and transformer architectures — for imaging and other high-dimensional biomedical data, with an emphasis on interpretability and integration with classical statistical models.
-
-* **Survey Methods, Quality Measures, and Health Policy**
-  Methods for stratified and cluster sampling, bias correction, and variance estimation, with applications to clinical quality measure development, public reporting, and health policy in oncology and nephrology.
-
-I aim to bridge **modern machine learning** with **rigorous statistical inference**, and to release open-source software so others can use these tools in applied research.
-
-:::
-
-<!-- QUICK LINKS + NEWS (FLOATING CARDS) --
-
-::: {.column-screen style="border-top: 3px solid #444; border-bottom: 3px solid #444; padding: 3rem 1.5rem; max-width: 1100px; margin: 0 auto;"}
-
-## Quick Links
-
-::: {.home-card-grid}
-
-::: {.home-card}
-::: {.home-card-media style="background-image: url('content/images/card-research.jpg');"}
-::: {.home-card-media-overlay}
-#### Research {.home-card-label}
-### Methodology &amp; Applications {.home-card-title}
-:::
-:::
-::: {.home-card-body}
-Publications and projects on inference with predicted data, deep learning for biomedical data, and precision oncology.
-:::
-[Learn more →](research.qmd){.home-card-link}
 :::
 
-::: {.home-card}
-::: {.home-card-media style="background-image: url('content/images/card-software.jpg');"}
-::: {.home-card-media-overlay}
-#### Software {.home-card-label}
-### Open-Source Tools {.home-card-title}
-:::
-:::
-::: {.home-card-body}
-R packages and tools for post-prediction inference, survey methods, and deep learning in R (including <code>scorcher</code> and <code>ipd</code>).
-:::
-[View software →](software.qmd){.home-card-link}
+::: {.home-activity}
+## Recent Activity
+
+\
+
+::: {#activity-list}
 :::
 
-::: {.home-card}
-::: {.home-card-media style="background-image: url('content/images/card-blog.jpg');"}
-::: {.home-card-media-overlay}
-#### Presentations {.home-card-label}
-### Notes &amp; Tutorials {.home-card-title}
+[Explore my publications and talks →](content/research.qmd#writing-presentations){.home-more}
 :::
 :::
-::: {.home-card-body}
-Short posts on statistics, machine learning, reproducible research, and data-for-good projects.
 :::
-[Read the blog →](blog.qmd){.home-card-link}
-:::
-
-::: {.home-card}
-::: {.home-card-media style="background-image: url('content/images/card-cv.jpg');"}
-::: {.home-card-media-overlay}
-#### Data for Good {.home-card-label}
-### Academic CV {.home-card-title}
-:::
-:::
-::: {.home-card-body}
-Full record of my training, positions, publications, talks, teaching, and service.
-:::
-[View CV (PDF) →](cv.pdf){.home-card-link target="_blank" rel="noopener"}
-:::
-
-::: {.home-card}
-::: {.home-card-media style="background-image: url('content/images/card-cv.jpg');"}
-::: {.home-card-media-overlay}
-#### Recipes {.home-card-label}
-### Academic CV {.home-card-title}
-:::
-:::
-::: {.home-card-body}
-Full record of my training, positions, publications, talks, teaching, and service.
-:::
-[View CV (PDF) →](cv.pdf){.home-card-link target="_blank" rel="noopener"}
-:::
-
-::: {.home-card}
-::: {.home-card-media style="background-image: url('content/images/card-cv.jpg');"}
-::: {.home-card-media-overlay}
-#### CV {.home-card-label}
-### Academic CV {.home-card-title}
-:::
-:::
-::: {.home-card-body}
-Full record of my training, positions, publications, talks, teaching, and service.
-:::
-[View CV (PDF) →](content/CV.pdf){.home-card-link target="_blank" rel="noopener"}
-:::
-
-:::
-
-
-## Latest News & Updates {#news}
-
-::: {.home-card-grid .home-news-grid}
-
-::: {.home-card .home-card-compact}
-::: {.home-card-media style="background-image: url('content/images/card-karyotype.jpg');"}
-::: {.home-card-media-overlay}
-#### Oct&nbsp;2025 {.home-card-label}
-### Karyotyping AI project update {.home-card-title}
-:::
-:::
-::: {.home-card-body}
-We’re building an end-to-end pipeline for automated metaphase karyotyping, linking deep learning outputs to rigorous downstream inference.
-:::
-[Read project overview →](blog/karyotyping-pipeline.qmd){.home-card-link}
-:::
-
-::: {.home-card .home-card-compact}
-::: {.home-card-media style="background-image: url('content/images/card-ipd.jpg');"}
-::: {.home-card-media-overlay}
-#### Sep&nbsp;2025 {.home-card-label}
-### New paper on inference with predicted data {.home-card-title}
-:::
-:::
-::: {.home-card-body}
-A new manuscript reviewing inference with predicted data.
-:::
-[See details →](research.ipd-paper.qmd){.home-card-link}
-:::
-
-::: {.home-card .home-card-compact}
-::: {.home-card-media style="background-image: url('content/images/card-software-update.jpg');"}
-::: {.home-card-media-overlay}
-#### Aug&nbsp;2025 {.home-card-label}
-### Software updates {.home-card-title}
-:::
-:::
-::: {.home-card-body}
-Major updates to the <code>ipd</code> and <code>scorcher</code> packages, including new APIs and improved documentation.
-:::
-[View release notes →](software.qmd#packages){.home-card-link}
-:::
-
-<!--- END --------------------------------------------------------------------->

@@ -1,0 +1,46 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: necamp2018d4dx
+title: 'Data for Good in Your Neighborhood: A Case Study on How Data Can Benefit Your
+  Local Community'
+author:
+- Timothy NeCamp
+- Emily Morris
+- Evan Reynolds
+- Stephen Salerno
+description: Bloomberg Data for Good Exchange
+presentation-sort: '2018-09-16'
+presentation-year: 2018
+presentation-date: Sep 16, 2018
+categories:
+- Contributed talk
+editor: source
+aliases:
+- /content/presentations/talks/necamp2018d4dx/index.html
+- /content/presentations/talks/2018-09-18_D4DX/index.html
+date: '2018-09-16'
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2018-09-16_D4DX/2018-09-16_D4DX.pdf
+materials-label: Slides · PDF
+author-html: Timothy NeCamp, Emily Morris, Evan Reynolds, <strong class="owner-name">Stephen
+  Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2018-09-16_D4DX/2018-09-16_D4DX.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Data for Good in Your Neighborhood: A Case Study on How Data Can Benefit Your Local Community" data-pdf-src="/content/presentations/talks/2018-09-16_D4DX/2018-09-16_D4DX.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

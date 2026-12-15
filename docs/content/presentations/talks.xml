@@ -1,499 +1,1840 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
-      xmlns:media="http://search.yahoo.com/mrss/" 
-      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
-      xmlns:dc="http://purl.org/dc/elements/1.1/" 
-      version="2.0">
-<channel>
-<title>Stephen Salerno</title>
-<link>https://salernos.github.io/content/presentations/talks.html</link>
-<atom:link href="https://salernos.github.io/content/presentations/talks.xml" rel="self" type="application/rss+xml"/>
-<description>Personal website for Stephen Salerno, PhD</description>
-<image>
-<url>https://salernos.github.io/content/images/pic.jpg</url>
-<title>Stephen Salerno</title>
-<link>https://salernos.github.io/content/presentations/talks.html</link>
-</image>
-<generator>quarto-1.6.42</generator>
-<lastBuildDate>Wed, 15 Oct 2025 04:00:00 GMT</lastBuildDate>
-<item>
-  <title>Inference with Predicted Data</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2025.10.15-Wayne/</link>
-  <description><![CDATA[ 
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>Stephen Salerno</title>
+    <link>https://salernos.github.io/content/presentations/talks.html</link>
+    <atom:link href="https://salernos.github.io/content/presentations/talks.xml" rel="self" type="application/rss+xml"/>
+    <description>Talks and seminars by Stephen Salerno about statistics, artificial intelligence, and health research.</description>
+    <image>
+      <url>https://salernos.github.io/content/images/portrait-1280.jpg</url>
+      <title>Stephen Salerno</title>
+      <link>https://salernos.github.io/content/presentations/talks.html</link>
+    </image>
+    <generator>quarto-1.9.38</generator>
+    <lastBuildDate>Tue, 15 Sep 2026 05:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Public Health in a World Where We Can Predict Anything</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-09-15_I2DB/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2025.10.15-Wayne.pdf" src="./2025.10.15-Wayne.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="https://salernos.github.io/2026-I2DB/#/title-slide" class="action-link" target="_blank">View slides ↗</a></p>
+<p><a href="https://github.com/salernos/2026-I2DB" class="action-link" target="_blank">GitHub repository ↗</a></p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-09-15_I2DB/</guid>
+      <pubDate>Tue, 15 Sep 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Responsible AI Use in Biomedical and Population Health Research</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-09-14_CancerPrevention/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2026-09-14_CancerPrevention/2026-09-14_CancerPrevention.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Responsible AI Use in Biomedical and Population Health Research" data-pdf-src="/content/presentations/talks/2026-09-14_CancerPrevention/2026-09-14_CancerPrevention.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Inference with Predicted Data</category>
-  <category>Machine Learning</category>
-  <category>R</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2025.10.15-Wayne/</guid>
-  <pubDate>Wed, 15 Oct 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2025.10.15-Wayne/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>What’s the Weight?</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Emily K Roberts</dc:creator>
-  <dc:creator>Belinda L. Needham</dc:creator>
-  <dc:creator>Tyler H. McCormick</dc:creator>
-  <dc:creator>Fan Li</dc:creator>
-  <dc:creator>Bhramar Mukherjee</dc:creator>
-  <dc:creator>Xu Shi</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2025.08.22-EcoSta/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-09-14_CancerPrevention/</guid>
+      <pubDate>Mon, 14 Sep 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Responsible AI Use in Biomedical and Population Health Research</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-09-03_HealthierFutures/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2025.08.22-EcoSta.pdf" src="./2025.08.22-EcoSta.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2026-09-03_HealthierFutures/2026-09-03_HealthierFutures.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Responsible AI Use in Biomedical and Population Health Research" data-pdf-src="/content/presentations/talks/2026-09-03_HealthierFutures/2026-09-03_HealthierFutures.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Causal Inference</category>
-  <category>Complex Surveys</category>
-  <category>Average Controlled Difference</category>
-  <category>NHANES</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2025.08.22-EcoSta/</guid>
-  <pubDate>Fri, 22 Aug 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2025.08.22-EcoSta/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>Inference with Predicted Data</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Jiacheng Miao</dc:creator>
-  <dc:creator>Awan Afiaz</dc:creator>
-  <dc:creator>Kentaro Hoffman</dc:creator>
-  <dc:creator>Jesse Gronsbell</dc:creator>
-  <dc:creator>Jianhui Gao</dc:creator>
-  <dc:creator>David Cheng</dc:creator>
-  <dc:creator>Anna Neufeld</dc:creator>
-  <dc:creator>Qiongshi Lu</dc:creator>
-  <dc:creator>Tyler H. McCormick</dc:creator>
-  <dc:creator>Jeffrey T. Leek</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2025.06.26-GBCC/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-09-03_HealthierFutures/</guid>
+      <pubDate>Thu, 03 Sep 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Amplified Inquiry: How Scientists Can Collaborate Effectively With AI</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Abraham Flaxman</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Hoifung Poon</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Sasha Stanton</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kyle Travaglini</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-08-27_AI2/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2025.06.26-GBCC.pdf" src="./2025.06.26-GBCC.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="https://www.youtube.com/watch?v=0QXt5Y84Y7Q" class="action-link" target="_blank">Watch recording ↗</a></p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-08-27_AI2/</guid>
+      <pubDate>Thu, 27 Aug 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys for Health Disparities Research</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-07-17_HPSS/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="https://salernos.github.io/2026-hpss-srms-webinar/#/title-slide" class="action-link" target="_blank">View slides ↗</a></p>
+<p><a href="https://github.com/salernos/2026-hpss-srms-webinar/" class="action-link" target="_blank">GitHub repository ↗</a></p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-07-17_HPSS/</guid>
+      <pubDate>Fri, 17 Jul 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Responsible AI Use in Biomedical and Population Health Research</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-07-14_KPWHRI/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2026-07-14_KPWHRI/2026-07-14_KPWHRI.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Responsible AI Use in Biomedical and Population Health Research" data-pdf-src="/content/presentations/talks/2026-07-14_KPWHRI/2026-07-14_KPWHRI.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Inference with Predicted Data</category>
-  <category>Machine Learning</category>
-  <category>R</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2025.06.26-GBCC/</guid>
-  <pubDate>Thu, 26 Jun 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2025.06.26-GBCC/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>A Pseudo-Value Approach</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Yi Li</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2025.05.30-LiDS/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-07-14_KPWHRI/</guid>
+      <pubDate>Tue, 14 Jul 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>scorcher: Democratizing AI/ML Workflows for Precision Oncology</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-05-14_BEACON/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2025.05.30-LiDS.pdf" src="./2025.05.30-LiDS.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="https://salernos.github.io/2026-beacons/" class="action-link" target="_blank">View slides ↗</a></p>
+<p><a href="https://github.com/salernos/2026-beacons/" class="action-link" target="_blank">GitHub repository ↗</a></p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-05-14_BEACON/</guid>
+      <pubDate>Thu, 14 May 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Responsible AI with the WHI Data Resource</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-05-08_WHI/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2026-05-08_WHI/2026-05-08_WHI.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Responsible AI with the WHI Data Resource" data-pdf-src="/content/presentations/talks/2026-05-08_WHI/2026-05-08_WHI.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <category>Survival Analysis</category>
-  <category>Causal Inference</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2025.05.30-LiDS/</guid>
-  <pubDate>Fri, 30 May 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2025.05.30-LiDS/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>Valid Statistical Inference</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Jiacheng Miao</dc:creator>
-  <dc:creator>Awan Afiaz</dc:creator>
-  <dc:creator>Kentaro Hoffman</dc:creator>
-  <dc:creator>Jesse Gronsbell</dc:creator>
-  <dc:creator>Jianhui Gao</dc:creator>
-  <dc:creator>David Cheng</dc:creator>
-  <dc:creator>Anna Neufeld</dc:creator>
-  <dc:creator>Qiongshi Lu</dc:creator>
-  <dc:creator>Tyler H. McCormick</dc:creator>
-  <dc:creator>Jeffrey T. Leek</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2025.02.14-AAAS/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Invited talk</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-05-08_WHI/</guid>
+      <pubDate>Fri, 08 May 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Public Health in a World Where We Can Predict Anything</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-04-01_WASHU/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2025.02.14-AAAS.pdf" src="./2025.02.14-AAAS.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="https://salernos.github.io/2026-washu-talking-public-health/#/title-slide" class="action-link" target="_blank">View slides ↗</a></p>
+<p><a href="https://github.com/salernos/2026-washu-talking-public-health" class="action-link" target="_blank">GitHub repository ↗</a></p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-04-01_WASHU/</guid>
+      <pubDate>Wed, 01 Apr 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>scorcher: An R Package to Democratize Building and Fitting Torch Deep Learning Models</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Awan Afiaz</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jeffrey T Leek</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-03-16_ENAR/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="https://salernos.github.io/2026-enar-scorcher/#/title-slide" class="action-link" target="_blank">View slides ↗</a></p>
+<p><a href="https://github.com/salernos/2026-enar-scorcher" class="action-link" target="_blank">GitHub repository ↗</a></p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Contributed talk</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-03-16_ENAR/</guid>
+      <pubDate>Mon, 16 Mar 2026 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Assessing the Prognostic Utility of Clinical and Radiomic Features for COVID-19: Data, Workflow, Challenges, and Lessons Learned</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yuming Sun</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2026-01-28_AIDHI/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2026-01-28_AIDHI/2026-01-28_AIDHI.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Assessing the Prognostic Utility of Clinical and Radiomic Features for COVID-19: Data, Workflow, Challenges, and Lessons Learned" data-pdf-src="/content/presentations/talks/2026-01-28_AIDHI/2026-01-28_AIDHI.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Inference with Predicted Data</category>
-  <category>Machine Learning</category>
-  <category>R</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2025.02.14-AAAS/</guid>
-  <pubDate>Fri, 14 Feb 2025 05:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2025.02.14-AAAS/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>A Pseudo-Value Approach</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Yi Li</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2024.12.16-CFE-CMStatistics/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2026-01-28_AIDHI/</guid>
+      <pubDate>Wed, 28 Jan 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Inference with Predicted Data: What Do We Do after We Have Machine Learned (or AI’d?) Everything?</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2025-10-15_Wayne/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2024.12.16-CFE-CMStatistics.pdf" src="./2024.12.16-CFE-CMStatistics.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2025-10-15_Wayne/2025-10-15_Wayne.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Inference with Predicted Data: What Do We Do after We Have Machine Learned (or AI’d?) Everything?" data-pdf-src="/content/presentations/talks/2025-10-15_Wayne/2025-10-15_Wayne.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <category>Survival Analysis</category>
-  <category>Causal Inference</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2024.12.16-CFE-CMStatistics/</guid>
-  <pubDate>Mon, 16 Dec 2024 05:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2024.12.16-CFE-CMStatistics/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>What’s the Weight?</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Emily K Roberts</dc:creator>
-  <dc:creator>Belinda L. Needham</dc:creator>
-  <dc:creator>Tyler H. McCormick</dc:creator>
-  <dc:creator>Bhramar Mukherjee</dc:creator>
-  <dc:creator>Xu Shi</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2024.08.04-JSM/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Inference with Predicted Data</category>
+      <category>Machine Learning</category>
+      <category>R</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2025-10-15_Wayne/</guid>
+      <pubDate>Wed, 15 Oct 2025 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2025-10-15_Wayne/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys for Health Disparities Research</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Emily K Roberts</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Belinda L Needham</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tyler H McCormick</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Fan Li</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Bhramar Mukherjee</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xu Shi</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2025-08-22_EcoSta/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2024.08.04-JSM.pdf" src="./2024.08.04-JSM.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2025-08-22_EcoSta/2025-08-22_EcoSta.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys for Health Disparities Research" data-pdf-src="/content/presentations/talks/2025-08-22_EcoSta/2025-08-22_EcoSta.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Causal Inference</category>
-  <category>Complex Surveys</category>
-  <category>Average Controlled Difference</category>
-  <category>NHANES</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2024.08.04-JSM/</guid>
-  <pubDate>Sun, 04 Aug 2024 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2024.08.04-JSM/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>A Brief Introduction to Survival Analysis</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2023.09.26-Etzioni/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Causal Inference</category>
+      <category>Complex Surveys</category>
+      <category>Average Controlled Difference</category>
+      <category>NHANES</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2025-08-22_EcoSta/</guid>
+      <pubDate>Fri, 22 Aug 2025 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2025-08-22_EcoSta/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>Inference with Predicted Data: What Do We Do after We Have Machine Learned Everything?</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jiacheng Miao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Awan Afiaz</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kentaro Hoffman</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jesse Gronsbell</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jianhui Gao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">David Cheng</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Anna Neufeld</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Qiongshi Lu</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tyler H. McCormick</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jeffrey T. Leek</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2025-06-26_GBCC/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2023.09.26-Etzioni.pdf" src="./2023.09.26-Etzioni.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2025-06-26_GBCC/2025-06-26_GBCC.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Inference with Predicted Data: What Do We Do after We Have Machine Learned Everything?" data-pdf-src="/content/presentations/talks/2025-06-26_GBCC/2025-06-26_GBCC.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Survival Analysis</category>
-  <category>Semi-Competing Risks</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2023.09.26-Etzioni/</guid>
-  <pubDate>Tue, 26 Sep 2023 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2023.09.26-Etzioni/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>Deep Learning of Semi-Competing Risk Data</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Yi Li</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2023.08.03-JSM/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Inference with Predicted Data</category>
+      <category>Machine Learning</category>
+      <category>R</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2025-06-26_GBCC/</guid>
+      <pubDate>Thu, 26 Jun 2025 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2025-06-26_GBCC/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>A Pseudo-Value Approach to Causal Deep Learning of Semi-Competing Risks</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2025-05-30_LiDS/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2023.08.03-JSM.pdf" src="./2023.08.03-JSM.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2025-05-30_LiDS/2025-05-30_LiDS.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="A Pseudo-Value Approach to Causal Deep Learning of Semi-Competing Risks" data-pdf-src="/content/presentations/talks/2025-05-30_LiDS/2025-05-30_LiDS.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <category>Survival Analysis</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2023.08.03-JSM/</guid>
-  <pubDate>Thu, 03 Aug 2023 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2023.08.03-JSM/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>Deep Learning for Semi-Competing Risks and Statistics in the Community</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2023.04.11-DaSL/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <category>Survival Analysis</category>
+      <category>Causal Inference</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2025-05-30_LiDS/</guid>
+      <pubDate>Fri, 30 May 2025 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2025-05-30_LiDS/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>Valid Statistical Inference on AI/ML Predicted Outcomes</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2025-02-14_AAAS/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2023.04.11-DaSL.pdf" src="./2023.04.11-DaSL.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2025-02-14_AAAS/2025-02-14_AAAS.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Valid Statistical Inference on AI/ML Predicted Outcomes" data-pdf-src="/content/presentations/talks/2025-02-14_AAAS/2025-02-14_AAAS.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <category>Survival Analysis</category>
-  <category>Data for Good</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2023.04.11-DaSL/</guid>
-  <pubDate>Tue, 11 Apr 2023 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2023.04.11-DaSL/img.png" medium="image" type="image/png" height="80" width="144"/>
-</item>
-<item>
-  <title>Deep Learning of Semi-Competing Risk Data</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Yi Li</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2023.03.22-ENAR/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Inference with Predicted Data</category>
+      <category>Machine Learning</category>
+      <category>R</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2025-02-14_AAAS/</guid>
+      <pubDate>Fri, 14 Feb 2025 06:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2025-02-14_AAAS/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>A Pseudo-Value Approach to Causal Deep Learning of Semi-Competing Risks</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2024-12-16_CFE-CMStatistics/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2023.03.22-ENAR.pdf" src="./2023.03.22-ENAR.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2024-12-16_CFE-CMStatistics/2024-12-16_CFE-CMStatistics.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="A Pseudo-Value Approach to Causal Deep Learning of Semi-Competing Risks" data-pdf-src="/content/presentations/talks/2024-12-16_CFE-CMStatistics/2024-12-16_CFE-CMStatistics.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <category>Survival Analysis</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2023.03.22-ENAR/</guid>
-  <pubDate>Wed, 22 Mar 2023 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2023.03.22-ENAR/img.png" medium="image" type="image/png" height="108" width="144"/>
-</item>
-<item>
-  <title>Prospective Student Day</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2022.11.05-PSD/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <category>Survival Analysis</category>
+      <category>Causal Inference</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2024-12-16_CFE-CMStatistics/</guid>
+      <pubDate>Mon, 16 Dec 2024 06:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2024-12-16_CFE-CMStatistics/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys for Health Disparities Research</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Emily K Roberts</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Belinda L Needham</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tyler H McCormick</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Bhramar Mukherjee</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xu Shi</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2024-08-04_JSM/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2022.11.05-PSD.pdf" src="./2022.11.05-PSD.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2024-08-04_JSM/2024-08-04_JSM.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys for Health Disparities Research" data-pdf-src="/content/presentations/talks/2024-08-04_JSM/2024-08-04_JSM.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <category>Survival Analysis</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2022.11.05-PSD/</guid>
-  <pubDate>Sat, 05 Nov 2022 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2022.11.05-PSD/img.png" medium="image" type="image/png" height="108" width="144"/>
-</item>
-<item>
-  <title>Data Science Journey</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2022.07.15-Camp/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Causal Inference</category>
+      <category>Complex Surveys</category>
+      <category>Average Controlled Difference</category>
+      <category>NHANES</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2024-08-04_JSM/</guid>
+      <pubDate>Sun, 04 Aug 2024 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2024-08-04_JSM/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>A Brief Introduction to Survival Analysis &amp; (Semi-) Competing Risks</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2023-09-26_Etzioni/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2022.07.15-Camp.pdf" src="./2022.07.15-Camp.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2023-09-26_Etzioni/2023-09-26_Etzioni.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="A Brief Introduction to Survival Analysis &amp; (Semi-) Competing Risks" data-pdf-src="/content/presentations/talks/2023-09-26_Etzioni/2023-09-26_Etzioni.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Data for Good</category>
-  <category>Data Science Education</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2022.07.15-Camp/</guid>
-  <pubDate>Fri, 15 Jul 2022 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2022.07.15-Camp/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>Data Science Journey</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2022.07.15-MIDAS/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Survival Analysis</category>
+      <category>Semi-Competing Risks</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2023-09-26_Etzioni/</guid>
+      <pubDate>Tue, 26 Sep 2023 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2023-09-26_Etzioni/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>Deep Learning of Semi-Competing Risk Data via a Neural Expectation-Maximization Algorithm (LiDS Student Paper Award)</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2023-08-03_JSM/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2022.07.15-DataScienceSummerCamp.pdf" src="./2022.07.15-DataScienceSummerCamp.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2023-08-03_JSM/2023-08-03_JSM.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Deep Learning of Semi-Competing Risk Data via a Neural Expectation-Maximization Algorithm (LiDS Student Paper Award)" data-pdf-src="/content/presentations/talks/2023-08-03_JSM/2023-08-03_JSM.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Data for Good</category>
-  <category>Data Science Education</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2022.07.15-MIDAS/</guid>
-  <pubDate>Fri, 15 Jul 2022 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2022.07.15-MIDAS/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>A New Deep Learning Approach</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Yi Li</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2022.06.21-MtSinai/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <category>Survival Analysis</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2023-08-03_JSM/</guid>
+      <pubDate>Thu, 03 Aug 2023 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2023-08-03_JSM/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>Deep Learning for Semi-Competing Risks and Statistics in the Community: Some Thoughts, Current Work, and Future Directions</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2023-04-11_DaSL/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2022.06.21-MtSinai.pdf" src="./2022.06.21-MtSinai.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2023-04-11_DaSL/2023-04-11_DaSL.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Deep Learning for Semi-Competing Risks and Statistics in the Community: Some Thoughts, Current Work, and Future Directions" data-pdf-src="/content/presentations/talks/2023-04-11_DaSL/2023-04-11_DaSL.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <category>Survival Analysis</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2022.06.21-MtSinai/</guid>
-  <pubDate>Tue, 21 Jun 2022 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2022.06.21-MtSinai/img.png" medium="image" type="image/png" height="108" width="144"/>
-</item>
-<item>
-  <title>Use of Machine Learning and Michigan EHR Data</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Yuming Sun</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2022.04.13-MiCHAMP/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <category>Survival Analysis</category>
+      <category>Data for Good</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2023-04-11_DaSL/</guid>
+      <pubDate>Tue, 11 Apr 2023 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2023-04-11_DaSL/img.png" medium="image" type="image/png" height="80" width="144"/>
+    </item>
+    <item>
+      <title>Deep Learning of Semi-Competing Risk Data via a Neural Expectation-Maximization Algorithm</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2023-03-22_ENAR/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2022.04.13-MiCHAMP.pdf" src="./2022.04.13-MiCHAMP.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2023-03-22_ENAR/2023-03-22_ENAR.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Deep Learning of Semi-Competing Risk Data via a Neural Expectation-Maximization Algorithm" data-pdf-src="/content/presentations/talks/2023-03-22_ENAR/2023-03-22_ENAR.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Survival Analysis</category>
-  <category>Machine Learning</category>
-  <category>Imaging</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2022.04.13-MiCHAMP/</guid>
-  <pubDate>Wed, 13 Apr 2022 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2022.04.13-MiCHAMP/img.png" medium="image" type="image/png" height="108" width="144"/>
-</item>
-<item>
-  <title>A New Deep Learning Approach</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Yi Li</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2022.03.29-ENAR/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <category>Survival Analysis</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2023-03-22_ENAR/</guid>
+      <pubDate>Wed, 22 Mar 2023 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2023-03-22_ENAR/img.png" medium="image" type="image/png" height="108" width="144"/>
+    </item>
+    <item>
+      <title>Prospective Student Day: An Overview of My Research</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2022-11-05_PSD/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2022.03.29-ENAR.pdf" src="./2022.03.29-ENAR.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2022-11-05_PSD/2022-11-05_PSD.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Prospective Student Day: An Overview of My Research" data-pdf-src="/content/presentations/talks/2022-11-05_PSD/2022-11-05_PSD.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Deep Learning</category>
-  <category>Semi-Competing Risks</category>
-  <category>Survival Analysis</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2022.03.29-ENAR/</guid>
-  <pubDate>Tue, 29 Mar 2022 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2022.03.29-ENAR/img.png" medium="image" type="image/png" height="108" width="144"/>
-</item>
-<item>
-  <title>Introduction to R and RStudio</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2022.03.04-NeuroNet/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <category>Survival Analysis</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2022-11-05_PSD/</guid>
+      <pubDate>Sat, 05 Nov 2022 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2022-11-05_PSD/img.png" medium="image" type="image/png" height="108" width="144"/>
+    </item>
+    <item>
+      <title>Dialysis Facility Star Ratings</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2022-10-21_NPC/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2022.03.04-NeuroNet.pdf" src="./2022.03.04-NeuroNet.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-materials-note">
+Materials for this presentation are not publicly available.
+</p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2022-10-21_NPC/</guid>
+      <pubDate>Fri, 21 Oct 2022 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Data Science Journey</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2022-07-15_MIDAS/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2022-07-15_MIDAS/2022-07-15_MIDAS.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Data Science Journey" data-pdf-src="/content/presentations/talks/2022-07-15_MIDAS/2022-07-15_MIDAS.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Data Science Education</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2022.03.04-NeuroNet/</guid>
-  <pubDate>Fri, 04 Mar 2022 05:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2022.03.04-NeuroNet/img.png" medium="image" type="image/png" height="107" width="144"/>
-</item>
-<item>
-  <title>Data Science for Good</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <dc:creator>Ani Madurkar</dc:creator>
-  <dc:creator>Katie Nicholson</dc:creator>
-  <dc:creator>Gauri Kambhatla</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2021.07.27-NxtGen/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Data for Good</category>
+      <category>Data Science Education</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2022-07-15_MIDAS/</guid>
+      <pubDate>Fri, 15 Jul 2022 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2022-07-15_MIDAS/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>A New Deep Learning Approach for Predicting Survival Processes in the Presence of Semi-Competing Risks</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2022-06-21_MtSinai/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2021.07.27-NxtGenSummerAcademy.pdf" src="./2021.07.27-NxtGenSummerAcademy.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2022-06-21_MtSinai/2022-06-21_MtSinai.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="A New Deep Learning Approach for Predicting Survival Processes in the Presence of Semi-Competing Risks" data-pdf-src="/content/presentations/talks/2022-06-21_MtSinai/2022-06-21_MtSinai.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Data for Good</category>
-  <category>Data Science Education</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2021.07.27-NxtGen/</guid>
-  <pubDate>Tue, 27 Jul 2021 04:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2021.07.27-NxtGen/img.png" medium="image" type="image/png" height="80" width="144"/>
-</item>
-<item>
-  <title>How to Create Data Visualizations Using Best Practices</title>
-  <dc:creator>Stephen Salerno</dc:creator>
-  <link>https://salernos.github.io/content/presentations/talks/2021.02.26-D4PG/</link>
-  <description><![CDATA[ 
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <category>Survival Analysis</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2022-06-21_MtSinai/</guid>
+      <pubDate>Tue, 21 Jun 2022 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2022-06-21_MtSinai/img.png" medium="image" type="image/png" height="108" width="144"/>
+    </item>
+    <item>
+      <title>Use of Machine Learning and Michigan EHR Data to Assess the Prognostic Utility of Radiomic Features in Predicting the Survival of Hospitalized Patient with COVID-19</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yuming Sun</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2022-04-13_MiCHAMP/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
 
 
 
 
-<iframe id="2021.02.26-D4PG.pdf" src="./2021.02.26-D4PG.pdf" frameborder="0" scrolling="no" style="margin: 0; border-radius: 0px !important; background-color: transparent; height: 500px; width: 100%;">
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2022-04-13_MiCHAMP/2022-04-13_MiCHAMP.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Use of Machine Learning and Michigan EHR Data to Assess the Prognostic Utility of Radiomic Features in Predicting the Survival of Hospitalized Patient with COVID-19" data-pdf-src="/content/presentations/talks/2022-04-13_MiCHAMP/2022-04-13_MiCHAMP.pdf" loading="lazy">
 </iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
 
 
 
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>Data for Good</category>
-  <category>Data Science Education</category>
-  <guid>https://salernos.github.io/content/presentations/talks/2021.02.26-D4PG/</guid>
-  <pubDate>Fri, 26 Feb 2021 05:00:00 GMT</pubDate>
-  <media:content url="https://salernos.github.io/content/presentations/talks/2021.02.26-D4PG/img.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-</channel>
+ ]]></description>
+      <category>Survival Analysis</category>
+      <category>Machine Learning</category>
+      <category>Imaging</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2022-04-13_MiCHAMP/</guid>
+      <pubDate>Wed, 13 Apr 2022 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2022-04-13_MiCHAMP/img.png" medium="image" type="image/png" height="108" width="144"/>
+    </item>
+    <item>
+      <title>A New Deep Learning Approach for Predicting Survival Processes in the Presence of Semi-Competing Risks</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2022-03-29_ENAR/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2022-03-29_ENAR/2022-03-29_ENAR.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="A New Deep Learning Approach for Predicting Survival Processes in the Presence of Semi-Competing Risks" data-pdf-src="/content/presentations/talks/2022-03-29_ENAR/2022-03-29_ENAR.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Deep Learning</category>
+      <category>Semi-Competing Risks</category>
+      <category>Survival Analysis</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2022-03-29_ENAR/</guid>
+      <pubDate>Tue, 29 Mar 2022 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2022-03-29_ENAR/img.png" medium="image" type="image/png" height="108" width="144"/>
+    </item>
+    <item>
+      <title>Introduction to R and RStudio</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2022-03-04_NeuroNet/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2022-03-04_NeuroNet/2022-03-04_NeuroNet.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Introduction to R and RStudio" data-pdf-src="/content/presentations/talks/2022-03-04_NeuroNet/2022-03-04_NeuroNet.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Data Science Education</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2022-03-04_NeuroNet/</guid>
+      <pubDate>Fri, 04 Mar 2022 06:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2022-03-04_NeuroNet/img.png" medium="image" type="image/png" height="107" width="144"/>
+    </item>
+    <item>
+      <title>Dialysis Facility Star Ratings</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2021-10-14_NPC/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-materials-note">
+Materials for this presentation are not publicly available.
+</p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Seminar</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2021-10-14_NPC/</guid>
+      <pubDate>Thu, 14 Oct 2021 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Data Science for Good</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2021-07-27_NxtGen/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2021-07-27_NxtGen/2021-07-27_NxtGen.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Data Science for Good" data-pdf-src="/content/presentations/talks/2021-07-27_NxtGen/2021-07-27_NxtGen.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Data for Good</category>
+      <category>Data Science Education</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2021-07-27_NxtGen/</guid>
+      <pubDate>Tue, 27 Jul 2021 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2021-07-27_NxtGen/img.png" medium="image" type="image/png" height="80" width="144"/>
+    </item>
+    <item>
+      <title>How to Create Data Visualizations Using Best Practices</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2021-02-26_D4PG/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2021-02-26_D4PG/2021-02-26_D4PG.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="How to Create Data Visualizations Using Best Practices" data-pdf-src="/content/presentations/talks/2021-02-26_D4PG/2021-02-26_D4PG.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Data for Good</category>
+      <category>Data Science Education</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2021-02-26_D4PG/</guid>
+      <pubDate>Fri, 26 Feb 2021 06:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2021-02-26_D4PG/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>Data for Good in Your Neighborhood: How Graduate Students and Local Communities Benefit from Collaborative Partnerships</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2020-08-06_JSM/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2020-08-06_JSM/2020-08-06_JSM.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Data for Good in Your Neighborhood: How Graduate Students and Local Communities Benefit from Collaborative Partnerships" data-pdf-src="/content/presentations/talks/2020-08-06_JSM/2020-08-06_JSM.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Data for Good</category>
+      <category>STATCOM</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2020-08-06_JSM/</guid>
+      <pubDate>Thu, 06 Aug 2020 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2020-08-06_JSM/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>Statistics in the Community: Community-University Partnerships Fostering Data Science Education</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2020-06-04_SDSS/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2020-06-04_SDSS/2020-06-04_SDSS.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Statistics in the Community: Community-University Partnerships Fostering Data Science Education" data-pdf-src="/content/presentations/talks/2020-06-04_SDSS/2020-06-04_SDSS.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Data for Good</category>
+      <category>STATCOM</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2020-06-04_SDSS/</guid>
+      <pubDate>Thu, 04 Jun 2020 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2020-06-04_SDSS/img.png" medium="image" type="image/png" height="81" width="144"/>
+    </item>
+    <item>
+      <title>Understanding the Tradeoffs between Travel Burden and Quality of Care for In-Center Hemodialysis Patients</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Garrett Gremel</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Claudia Dahlerus</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Karen Wisniewski</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lan Tong</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jordan Affholter</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Brandon Frye</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jingya Gao</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Peisong Han</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Joseph Messana</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Richard Hirth</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/salerno2020ashe/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p class="pub-meta presentation-date">
+Jun 2020
+</p>
+<p class="pub-meta presentation-materials-note">
+Materials for this presentation are not publicly available.
+</p>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Contributed talk</category>
+      <guid>https://salernos.github.io/content/presentations/talks/salerno2020ashe/</guid>
+      <dc:date xmlns:dc="http://purl.org/dc/elements/1.1/">2020-06</dc:date>
+    </item>
+    <item>
+      <title>Selection and Estimation of Conditional Graphical Models</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Li</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2020-03-19_ENAR/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2020-03-19_ENAR/2020-03-19_ENAR.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Selection and Estimation of Conditional Graphical Models" data-pdf-src="/content/presentations/talks/2020-03-19_ENAR/2020-03-19_ENAR.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Graphical Models</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2020-03-19_ENAR/</guid>
+      <pubDate>Thu, 19 Mar 2020 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2020-03-19_ENAR/img.png" medium="image" type="image/png" height="108" width="144"/>
+    </item>
+    <item>
+      <title>Data for Good in Your Neighborhood: A Case Study on How Data Can Benefit Your Local Community</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Timothy NeCamp</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Emily Morris</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Evan Reynolds</dc:creator>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2018-09-16_D4DX/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2018-09-16_D4DX/2018-09-16_D4DX.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="Data for Good in Your Neighborhood: A Case Study on How Data Can Benefit Your Local Community" data-pdf-src="/content/presentations/talks/2018-09-16_D4DX/2018-09-16_D4DX.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Contributed talk</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2018-09-16_D4DX/</guid>
+      <pubDate>Sun, 16 Sep 2018 05:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A Method for Simultaneous Batch Effect Correction and Analysis of Metabolomics Data in the Absence of Internal Standards</title>
+      <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Stephen Salerno</dc:creator>
+      <link>https://salernos.github.io/content/presentations/talks/2018-03-14_MSKCC/</link>
+      <description><![CDATA[ 
+
+<aside class="site-sidebar" id="site-sidebar" aria-label="Site navigation">
+  <div class="sidebar-top"><button class="sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="true" aria-label="Collapse sidebar"></button></div>
+  <a class="sidebar-identity" href="../../../../" aria-label="Stephen Salerno, home">
+    <img class="sidebar-mark" src="https://salernos.github.io/assets/brand/brand-mark.svg" alt="" width="160" height="64">
+    <img class="sidebar-mark-compact" src="https://salernos.github.io/assets/brand/brand-mark-compact.svg" alt="" width="48" height="24">
+    <span class="sidebar-name">Stephen<br>Salerno</span>
+    <span class="sidebar-discipline">Biostatistics · AI · Health</span>
+  </a>
+  
+  <div class="sidebar-search" id="sidebar-search"></div>
+  <div class="sidebar-bottom"><span>Washington University<br>in St. Louis</span><a href="mailto:salerno.s@wustl.edu">Contact ↗</a></div>
+</aside>
+<header class="mobile-site-header"><a href="../../../../">Stephen Salerno</a><button class="mobile-menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" aria-label="Open navigation"></button></header>
+<button class="sidebar-backdrop" type="button" aria-label="Close navigation" tabindex="-1"></button>
+Skip to content
+
+
+
+
+<!-- presentation-materials:start -->
+<p><a href="../../../../content/presentations/talks/2018-03-14_MSKCC/2018-03-14_MSKCC.pdf" class="action-link" target="_blank">View slides ↗</a></p>
+<details class="presentation-preview">
+<summary>
+Preview slides · PDF
+</summary>
+<iframe title="A Method for Simultaneous Batch Effect Correction and Analysis of Metabolomics Data in the Absence of Internal Standards" data-pdf-src="/content/presentations/talks/2018-03-14_MSKCC/2018-03-14_MSKCC.pdf" loading="lazy">
+</iframe>
+<p>
+For the full-size document, use the direct PDF link above.
+</p>
+</details>
+<p><a href="../../../../content/presentations/talks.html" class="return-link no-external">All talks →</a></p>
+<!-- presentation-materials:end -->
+
+
+
+ ]]></description>
+      <category>Batch Effects</category>
+      <category>Factor Models</category>
+      <guid>https://salernos.github.io/content/presentations/talks/2018-03-14_MSKCC/</guid>
+      <pubDate>Wed, 14 Mar 2018 05:00:00 GMT</pubDate>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://salernos.github.io/content/presentations/talks/2018-03-14_MSKCC/img.png" medium="image" type="image/png" height="108" width="144"/>
+    </item>
+  </channel>
 </rss>

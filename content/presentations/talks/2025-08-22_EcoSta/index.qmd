@@ -1,0 +1,53 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+presentation-id: salerno2025ecosta
+title: What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys
+  for Health Disparities Research
+author:
+- Stephen Salerno
+- Emily K Roberts
+- Belinda L Needham
+- Tyler H McCormick
+- Fan Li
+- Bhramar Mukherjee
+- Xu Shi
+description: EcoSta
+date: '2025-08-22'
+presentation-sort: '2025-08-22'
+presentation-year: 2025
+presentation-date: Aug 22, 2025
+categories:
+- Causal Inference
+- Complex Surveys
+- Average Controlled Difference
+- NHANES
+editor: source
+aliases:
+- /content/presentations/talks/2025.08.22-EcoSta/index.html
+- /pages/presentations/talks/2025.08.22-EcoSta/index.html
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2025-08-22_EcoSta/2025-08-22_EcoSta.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Emily K Roberts,
+  Belinda L Needham, Tyler H McCormick, Fan Li, Bhramar Mukherjee, Xu Shi
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2025-08-22_EcoSta/2025-08-22_EcoSta.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="What’s the Weight? Estimating Controlled Outcome Differences in Complex Surveys for Health Disparities Research" data-pdf-src="/content/presentations/talks/2025-08-22_EcoSta/2025-08-22_EcoSta.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

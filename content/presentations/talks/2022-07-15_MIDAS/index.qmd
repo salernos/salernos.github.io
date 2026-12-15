@@ -1,0 +1,45 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/talks/2022.07.15-MIDAS/index.html
+- /pages/presentations/talks/2022.07.15-MIDAS/index.html
+- /content/presentations/talks/2022.07.15-Camp/index.html
+- /pages/presentations/talks/2022.07.15-Camp/index.html
+presentation-id: salerno2021summer
+title: Data Science Journey
+author:
+- Stephen Salerno
+description: MIDAS Data Science Summer Camp
+date: '2022-07-15'
+presentation-sort: '2022-07-15'
+presentation-year: 2022
+presentation-date: Jul 15, 2022
+categories:
+- Data for Good
+- Data Science Education
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Talks
+parent-url: /content/presentations/talks.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/talks/2022-07-15_MIDAS/2022-07-15_MIDAS.pdf
+materials-label: Slides · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View slides ↗](</content/presentations/talks/2022-07-15_MIDAS/2022-07-15_MIDAS.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview slides · PDF</summary><iframe title="Data Science Journey" data-pdf-src="/content/presentations/talks/2022-07-15_MIDAS/2022-07-15_MIDAS.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All talks →](/content/presentations/talks.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

@@ -1,0 +1,17 @@
+```{=html}
+<%
+const publicItems = items.filter(item => item.public !== false && item.draft !== true && item.published !== false && !['private','draft','unpublished'].includes(String(item.status || '').toLowerCase()));
+%>
+<div class="home-activity-list">
+<% publicItems.forEach(item => {
+  const date = item['date-label'] || item.date;
+  const title = item.path.includes('/posters/') && item.subtitle ? `${item.title}: ${item.subtitle}` : item.title;
+  const destination = item['action-url'] || item.path;
+%>
+  <article class="home-activity-entry">
+    <span class="home-activity-date"><%= date %></span>
+    <div class="home-activity-copy"><h3><a href="<%- destination %>"><%= title %></a></h3><p><%= item['activity-type'] || 'Activity' %><% if (item.description) { %> · <%= item.description %><% } %></p></div>
+  </article>
+<% }); %>
+</div>
+```

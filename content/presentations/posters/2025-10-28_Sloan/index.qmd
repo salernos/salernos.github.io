@@ -1,0 +1,53 @@
+---
+# Metadata and materials links come from data/presentations.bib.
+aliases:
+- /content/presentations/posters/2025.10.28-Sloan/index.html
+- /pages/presentations/posters/2025.10.28-Sloan/index.html
+presentation-id: salerno2025sloan
+title: 'scorcher: Democratizing AI/ML for Precision Oncology'
+author:
+- Stephen Salerno
+- Carrie Wright
+- Ava Hoffman
+- Awan Afiaz
+- Sean Kross
+- Barbara Lam
+- Xiaoyu Qu
+- Min Fang
+- Jeffrey T. Leek
+description: Sloan Precision Oncology Symposium
+date: '2025-10-28'
+presentation-sort: '2025-10-28'
+presentation-year: 2025
+presentation-date: Oct 28, 2025
+categories:
+- Machine Learning
+- R
+- Torch
+editor: source
+image: img.png
+date-format: long
+language:
+  title-block-published: Presented
+body-classes: presentation-page
+parent-title: Posters
+parent-url: /content/presentations/posters.html
+breadcrumb-label: Presentation
+materials-link: /content/presentations/posters/2025-10-28_Sloan/2025-10-28_Sloan.pdf
+materials-label: Poster · PDF
+author-html: <strong class="owner-name">Stephen Salerno</strong>, Carrie Wright, Ava
+  Hoffman, Awan Afiaz, Sean Kross, Barbara Lam, Xiaoyu Qu, Min Fang, Jeffrey T. Leek
+
+---
+
+
+
+<!-- presentation-materials:start -->
+
+[View poster ↗](</content/presentations/posters/2025-10-28_Sloan/2025-10-28_Sloan.pdf>){.action-link target="_blank"}
+
+<details class="presentation-preview"><summary>Preview poster · PDF</summary><iframe title="scorcher: Democratizing AI/ML for Precision Oncology" data-pdf-src="/content/presentations/posters/2025-10-28_Sloan/2025-10-28_Sloan.pdf" loading="lazy"></iframe><p>For the full-size document, use the direct PDF link above.</p></details>
+
+[All posters →](/content/presentations/posters.html){.return-link .no-external}
+
+<!-- presentation-materials:end -->

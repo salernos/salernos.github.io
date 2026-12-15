@@ -1,0 +1,115 @@
+% Shared native typesetting adjustments. The upstream Bill Ryan class is unchanged.
+\usepackage[backend=biber,style=vancouver,sorting=ydnt,defernumbers=true,
+  maxbibnames=999,maxcitenames=999,isbn=false,doi=false,url=false,eprint=false]{biblatex}
+\addbibresource{_build/records.bib}
+\DeclareSortingTemplate{ydmd}{
+  \sort[direction=descending]{\field{sortyear}\field{year}}
+  \sort[direction=descending]{\field{month}\literal{0}}
+  \sort[direction=descending]{\field{day}\literal{0}}
+  \sort{\field{sortname}\field{author}}\sort{\field{title}}}
+\ExecuteBibliographyOptions{sorting=ydmd}
+\AtEveryBibitem{\ifkeyword{publications}{\clearfield{month}\clearfield{day}}{}}
+% Allow the longer webinar label to wrap within the existing page layout.
+\AtEveryBibitem{\ifdefined\CVStandardized\spaceskip=0pt\iffieldequalstr{entrykey}{salerno2026hpss}{\spaceskip=.8\fontdimen2\font plus .1em minus .1em}{}\fi}
+\DeclareNameAlias{default}{given-family}
+\DeclareNameAlias{author}{given-family}
+\AtEndPreamble{\ifdefined\CVStandardized
+  \DeclareNameAlias{default}{family-given}
+  \ExecuteBibliographyOptions{giveninits=true}
+  \DeclareNameAlias{author}{family-given}
+\else\ExecuteBibliographyOptions{giveninits=false}\fi}
+\DeclareNameAlias{editor}{author}
+\DeclareNameAlias{namea}{author}
+\renewcommand*{\revsdnamepunct}{\addspace}
+\renewcommand*{\bibinitperiod}{}\renewcommand*{\bibinitdelim}{}
+\renewcommand*{\finalnamedelim}{\addcomma\space}
+\DeclareFieldFormat{journaltitle}{\mkbibemph{#1}}
+\DeclareFieldFormat{booktitle}{\mkbibemph{#1}}
+\DeclareFieldFormat{pages}{:#1}
+% Vancouver omits the standard issue-number field; retain it with a native macro.
+\renewbibmacro*{volume+number+eid}{\printfield{volume}\printfield[parens]{number}\printfield{eid}}
+\setlength{\bibitemsep}{0pt}
+% Keep individual references intact, while allowing sections to flow freely.
+\AtBeginBibliography{\raggedright\interlinepenalty=10000\clubpenalty=5000\widowpenalty=5000}
+\newcommand{\cvowner}[1]{\ifboolexpr{test {\ifdefstring{\namepartfamily}{Salerno}} or test {\ifdefstring{\namepartfamily}{Salerno*}}}{\textbf{#1}}{#1}}
+\ExplSyntaxOn
+\NewDocumentCommand{\cvgivenstar}{}{
+  \tl_set:Nx \l_tmpa_tl {\namepartfamily}
+  \exp_args:NnV \regex_match:nnTF { \* \Z } \l_tmpa_tl {*}{}
+}
+\NewDocumentCommand{\cvstandardfamily}{}{
+  \tl_set:Nx \l_tmpa_tl {\namepartfamily}
+  \regex_replace_once:nnN { \* \Z } {} \l_tmpa_tl
+  \cvowner{\tl_use:N \l_tmpa_tl}
+}
+\ExplSyntaxOff
+\renewcommand*{\mkbibnamegiven}[1]{\cvowner{#1}\ifdefined\CVStandardized\cvgivenstar\fi}
+\renewcommand*{\mkbibnamefamily}[1]{\ifdefined\CVStandardized\cvstandardfamily\else\cvowner{#1}\fi}
+\renewcommand*{\mkbibcompletename}[1]{#1\ifdefstring{\namepartfamily}{Salerno}{\ifcsvoid{cvsoftwareroles}{}{\space\mkbibparens{\cvsoftwareroles}}}{}}
+\defbibfilter{lectures}{keyword=presentations and not keyword=workshop}
+\defbibfilter{otherlectures}{keyword=panel or keyword=webinar or keyword=guest-lecture or keyword=oral-presentation}
+\DeclareFieldFormat{doi}{\href{https://doi.org/#1}{DOI}}
+\DeclareFieldFormat{url}{\href{#1}{Record}}
+\DeclareFieldFormat{verba}{\href{#1}{Repository}}
+\DeclareFieldFormat{verbb}{\href{#1}{Materials}}
+\DeclareFieldFormat{verbc}{\href{#1}{Related record}}
+\DeclareFieldFormat{eprint}{\href{#1}{Full text}}
+\renewbibmacro*{finentry}{%
+  \setunit{\addspace}\printfield{entrysubtype}%
+  \ifboolexpr{not test {\iffieldundef{doi}} or not test {\iffieldundef{url}} or
+    not test {\iffieldundef{verba}} or not test {\iffieldundef{verbb}} or
+    not test {\iffieldundef{verbc}} or not test {\iffieldundef{eprint}}}{%
+    \setunit{\addspace}\printtext[brackets]{%
+      \printfield{doi}\setunit*{\addspace/\space}\printfield{url}%
+      \setunit*{\addspace/\space}\printfield{verba}%
+      \setunit*{\addspace/\space}\printfield{verbb}%
+      \setunit*{\addspace/\space}\printfield{verbc}%
+      \setunit*{\addspace/\space}\printfield{eprint}}}{}\finentry}
+% Native XeTeX text mapping avoids the font punctuation workarounds in R.
+\XeTeXgenerateactualtext=1
+\DefineBibliographyExtras{english}{\protected\def\bibrangedash{-}\protected\def\bibdatedash{-}}
+
+% Print-readable, clickable contact details; Standardized uses the main serif.
+\usepackage{tabularx,fancyhdr}
+\AtBeginDocument{\ifdefined\CVStandardized\renewcommand{\normalsize}{\fontsize{9.5}{11.4}\selectfont}\normalsize\fi}
+\let\cvnativename\name
+\renewcommand{\name}[1]{\gdef\CVName{#1}\cvnativename{#1}}
+\newcommand{\cvcontactlabel}[1]{}
+\renewcommand{\ressocial}[3]{\ifx\relax#2\relax\mbox{\cvcontactlabel{#1}#3}\else\href{#2}{\mbox{\cvcontactlabel{#1}#3}}\fi}
+\renewcommand{\rescontactsep}{\ifdefined\CVStandardized\enspace\textperiodcentered\enspace\else\quad\fi}
+\renewcommand{\basicInfo}[1]{\ifdefined\CVStandardized\vspace{-0.4ex}\fi{\centering\ifdefined\CVStandardized\rmfamily\normalsize\else\sffamily\large\fi #1\par}\ifdefined\CVStandardized\vspace{-0.5ex}\else\vspace{1.5ex}\fi}
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}
+\fancyfoot[L]{\small\CVName}\fancyfoot[C]{\ifdefined\CVStandardized\small Prepared \today\fi}\fancyfoot[R]{\small\thepage}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[L]{\small\CVName}\fancyfoot[C]{\ifdefined\CVStandardized\small Prepared \today\fi}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% Replace only the stock hfill mechanism with independent, naturally sized columns.
+\newcommand{\cvdatecolumns}[2]{%
+  \ifdefined\CVStandardized
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{1.18in}@{\hspace{.12in}}>{\raggedright\arraybackslash}X@{}}#2 & #1\end{tabularx}%
+  \else
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{.18in}}>{\raggedleft\arraybackslash}p{1.5in}@{}}#1 & #2\end{tabularx}%
+  \fi}
+\renewcommand{\datedsubsection}[2]{\subsection[#1]{\texorpdfstring{\cvdatecolumns{#1}{#2}}{#1}}}
+% Standardized brief entries retain normal spacing after headings, with compact rows.
+\renewcommand{\datedline}[2]{\par\begingroup\ifboolexpr{test {\ifcsdef{CVStandardized}} and bool {@nobreak}}{}{\setlength{\parskip}{0pt}}\noindent\cvdatecolumns{#1}{#2}\par\endgroup\ifdefined\CVStandardized\addvspace{2pt}\else\addvspace{3pt}\fi}
+
+% Native Quarto tables: borderless, with space beneath the bold header row.
+\setlength{\lightrulewidth}{0pt}\setlength{\heavyrulewidth}{0pt}
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{4pt}
+\setlength{\LTpre}{.4\baselineskip}\setlength{\LTpost}{.3\baselineskip}
+\setcounter{secnumdepth}{0}
+\ifdefined\CVStandardized
+  \titlespacing*{\section}{0pt}{-3pt}{10pt}
+  \titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 1pt}{10pt}
+\else
+  \titlespacing*{\section}{0pt}{12pt plus 2pt minus 1pt}{10pt}
+  \titlespacing*{\subsection}{0pt}{8pt plus 2pt minus 1pt}{4pt}
+\fi
+\titlespacing*{\subsubsection}{0pt}{7pt plus 1pt minus 1pt}{3pt}
+\renewcommand{\bottomtitlespace}{3\baselineskip}
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[{\color{accent}\nobreak\hrule height .4pt}]
+\setlist[itemize]{beginpenalty=10000}
+% Prefer wider word spacing to arbitrary word breaks, without changing fonts/margins.
+\hyphenpenalty=1500\exhyphenpenalty=300\emergencystretch=2em
+\clubpenalty=5000\widowpenalty=5000\raggedbottom
